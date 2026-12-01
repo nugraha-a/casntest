@@ -199,6 +199,9 @@ try {
             $response.ContentType = $mime
             $response.ContentLength64 = $bytes.Length
             $response.AddHeader('Access-Control-Allow-Origin', '*')
+            $response.AddHeader('X-Robots-Tag', 'noindex, nofollow, noarchive, nosnippet, noimageindex, nocache, noai, noimageai')
+            $response.AddHeader('TDM-Reservation', '1')
+            $response.AddHeader('X-Content-Type-Options', 'nosniff')
             $response.OutputStream.Write($bytes, 0, $bytes.Length)
         } else {
             $response.StatusCode = 404
