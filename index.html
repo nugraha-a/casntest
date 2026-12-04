@@ -31,7 +31,7 @@
   <meta name="pinterest" content="nopin">
   <title>CAT Assessment System - SKD CASN</title>
   <meta name="description" content="Sistem Simulasi CAT Terpadu - Seleksi Kompetensi Dasar (SKD) CASN CPNS & PPPK dengan Mode Simulasi Ujian Terkunci, Mode Belajar Mandiri, dan Riwayat Evaluasi Sesi.">
-  <link rel="stylesheet" href="css/style.css?v=20261126d">
+  <link rel="stylesheet" href="css/style.css?v=20261204a">
   <style>
     /* Critical Auth Gate CSS (mencegah konten bocor / cache lama) */
     body.auth-locked { overflow: hidden !important; }
@@ -120,7 +120,7 @@
           CAT ASSESSMENT <span class="badge-cat">CASN</span>
         </div>
         <div class="brand-title-sub">
-          SELEKSI KOMPETENSI DASAR • CPNS & PPPK
+          SELEKSI KOMPETENSI DASAR &amp; BIDANG (SKD + SKB) • CPNS
         </div>
       </div>
     </div>
@@ -132,10 +132,10 @@
         <div class="candidate-status-dot" title="Kamera Pengawas Terhubung"></div>
       </div>
       <div class="candidate-info-text">
-        <div class="candidate-name" id="candidate-name">CALON ASN INDONESIA</div>
+        <div class="candidate-name" id="candidate-name">PRANATA KOMPUTER AHLI PERTAMA</div>
         <div class="candidate-meta">
-          <span class="candidate-badge-no" id="candidate-id">24-00123-CAT</span>
-          <span class="candidate-pin">PIN: <strong id="candidate-pin">SKD-2026</strong></span>
+          <span class="candidate-badge-no" id="candidate-id">BKN-BANDUNG</span>
+          <span class="candidate-pin">UNIT: <strong id="candidate-pin">KEMENTAN • BPLIP I</strong></span>
         </div>
       </div>
     </div>
@@ -195,15 +195,31 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <polyline points="20 6 9 17 4 12"></polyline>
           </svg>
-          <span>Standar Resmi KepmenPAN-RB No. 674 Tahun 2026</span>
+          <span>Standar Resmi KepmenPAN-RB No. 674/2026 &amp; PermenPAN-RB No. 32/2020 (SKB)</span>
         </div>
-        <h1 class="landing-hero-title">Portal Simulasi & Latihan Mandiri CAT SKD</h1>
+        <h1 class="landing-hero-title">Portal Simulasi &amp; Latihan Mandiri CAT SKD + SKB</h1>
         <p class="landing-hero-desc">
-          Platform terpadu persiapan Seleksi Kompetensi Dasar CASN (CPNS & PPPK) dengan 240 butir soal resmi (termasuk 110 soal + gambar asli Simulasi CAT BKN v2.0 & kisi-kisi KepmenPAN-RB No. 674/2026), pembahasan tuntas seluruh opsi, trik cepat, video materi, dan pencatatan riwayat sesi SQLite.
+          Platform terpadu persiapan <strong>SKD (240 soal)</strong> &amp; <strong>SKB Pranata Komputer Ahli Pertama (100 soal)</strong> dengan total <strong>340 butir soal</strong>, simulasi terintegrasi bobot 40% SKD + 60% SKB, pembahasan tuntas opsi A–E, dan pencatatan riwayat SQLite.
         </p>
+
+        <!-- Target Formasi Terdaftar (SSCASN Submitted) -->
+        <div class="target-formasi-banner" id="target-formasi-banner">
+          <div class="formasi-banner-header">
+            <span class="formasi-status-pill">STATUS: SUDAH SUBMIT SSCASN</span>
+            <span class="formasi-lokasi-pill">Lokasi Ujian: BKN Bandung</span>
+          </div>
+          <div class="formasi-title-main">Pranata Komputer Ahli Pertama (Kebutuhan Umum)</div>
+          <div class="formasi-org-trail">
+            <span><strong>Kementerian Pertanian</strong></span>
+            <span class="trail-sep">&rsaquo;</span>
+            <span>Direktorat Jenderal Lahan dan Irigasi Pertanian</span>
+            <span class="trail-sep">&rsaquo;</span>
+            <span><strong>Balai Pengelolaan Lahan dan Irigasi Pertanian Kelas I Bandung</strong></span>
+          </div>
+        </div>
       </section>
 
-      <!-- 3 Mode Selection Cards -->
+      <!-- 4 Main Mode Selection Cards -->
       <div class="landing-cards-grid">
         
         <!-- Card 1: Mode Belajar Mandiri -->
@@ -217,12 +233,12 @@
           </div>
           <h2 class="portal-card-title">Mode Belajar Mandiri</h2>
           <p class="portal-card-desc">
-            Eksplorasi soal satu per satu dengan pembahasan langsung. Begitu Anda memilih opsi, kunci jawaban, analisis mendalam setiap opsi (A-E), tips cepat, dan video YouTube akan terbuka seketika.
+            Eksplorasi soal SKD &amp; SKB dengan pembahasan langsung. Begitu memilih opsi, kunci jawaban, analisis opsi (A-E), tips cepat, dan video YouTube akan terbuka seketika.
           </p>
           <ul class="portal-card-features">
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Feedback instan per nomor soal</span>
+              <span>Feedback instan per nomor (SKD &amp; SKB)</span>
             </li>
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -230,17 +246,19 @@
             </li>
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Playable video YouTube untuk numerik/logika</span>
+              <span>Diagram topologi/UML SVG &amp; materi Kementan</span>
             </li>
           </ul>
           <div class="portal-config-box">
             <div class="portal-config-row">
               <label class="portal-config-label" for="study-package-select">Pilih Paket Soal Belajar:</label>
               <select class="portal-select" id="study-package-select">
-                <option value="all">Semua Bank Soal Aktif (240 Soal)</option>
-                <option value="standar_2026_pool">Pool Resmi 674/2026 (236 Soal)</option>
-                <option value="fokus_2026">Fokus Kisi-Kisi Baru 2026 — ID 1–130 (130 Soal)</option>
-                <option value="bkn_v2">Arsip Resmi CAT BKN v2.0 (110 Soal)</option>
+                <option value="all">Semua Bank Soal Aktif (340 Soal: SKD + SKB)</option>
+                <option value="skb_prakom">SKB Pranata Komputer Ahli Pertama &amp; BPLIP (100 Soal)</option>
+                <option value="skd_skb_210">Gabungan Lengkap SKD 674/2026 + SKB (210 Soal)</option>
+                <option value="standar_2026_pool">SKD Pool Resmi 674/2026 (236 Soal)</option>
+                <option value="fokus_2026">SKD Fokus Kisi-Kisi Baru 2026 — ID 1–130 (130 Soal)</option>
+                <option value="bkn_v2">SKD Arsip Resmi CAT BKN v2.0 (110 Soal)</option>
               </select>
             </div>
           </div>
@@ -261,12 +279,12 @@
           </div>
           <h2 class="portal-card-title">Simulasi Ujian CAT</h2>
           <p class="portal-card-desc">
-            Replikasi persis ujian riil dengan timer &amp; auto-submit wajib. Pilih paket ujian (Standar 674/2026 atau Arsip BKN v2.0), jalur kebutuhan (Umum, Cum Laude/Diaspora, Disabilitas/Papua), serta durasi resmi.
+            Replikasi persis ujian riil CAT BKN untuk <strong>SKD (110 soal)</strong>, <strong>SKB Pranata Komputer (100 soal)</strong>, maupun <strong>Paket Lengkap SKD+SKB (210 soal)</strong> dengan auto-submit wajib.
           </p>
           <ul class="portal-card-features">
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Komposisi resmi 110 Soal (30 TWK, 35 TIU, 45 TKP)</span>
+              <span>SKD (100 mnt), SKB (90 mnt), atau Gabungan (190 mnt)</span>
             </li>
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -274,17 +292,20 @@
             </li>
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Evaluasi Passing Grade sesuai Lampiran II</span>
+              <span>Evaluasi PG Lampiran II + Integrasi 40%/60%</span>
             </li>
           </ul>
           <div class="portal-config-box">
             <div class="portal-config-row">
               <label class="portal-config-label" for="sim-package-select">Paket Soal Simulasi:</label>
               <select class="portal-select" id="sim-package-select">
-                <option value="standar_2026">Standar 674/2026 (110 Soal: 30 TWK, 35 TIU, 45 TKP)</option>
-                <option value="standar_2026_random">Standar 674/2026 Acak (110 Soal dari Pool 236)</option>
-                <option value="bkn_v2">Arsip Resmi CAT BKN v2.0 (110 Soal Asli)</option>
-                <option value="all">Marathon Bank Soal Lengkap (240 Soal Aktif)</option>
+                <option value="standar_2026">SKD Standar 674/2026 (110 Soal: 30 TWK, 35 TIU, 45 TKP)</option>
+                <option value="standar_2026_random">SKD Standar 674/2026 Acak (110 Soal dari Pool 236)</option>
+                <option value="bkn_v2">SKD Arsip Resmi CAT BKN v2.0 (110 Soal Asli)</option>
+                <option value="skb_prakom">SKB Pranata Komputer Ahli Pertama (100 Soal CAT BKN)</option>
+                <option value="skb_prakom_random">SKB Pranata Komputer Acak (100 Soal CAT BKN)</option>
+                <option value="skd_skb_210">Simulasi Lengkap SKD + SKB (210 Soal: 110 SKD + 100 SKB)</option>
+                <option value="all">Marathon Bank Soal Lengkap (340 Soal Aktif)</option>
               </select>
             </div>
             <div class="portal-config-split">
@@ -299,9 +320,12 @@
               <div class="portal-config-row">
                 <label class="portal-config-label" for="sim-duration-select">Durasi Timer:</label>
                 <select class="portal-select" id="sim-duration-select">
-                  <option value="6000">100 Menit (Standar)</option>
-                  <option value="7800">130 Menit (Sensorik Netra)</option>
-                  <option value="13200">220 Menit (Marathon 240)</option>
+                  <option value="5400">90 Menit (Standar SKB)</option>
+                  <option value="6000" selected>100 Menit (Standar SKD)</option>
+                  <option value="7200">120 Menit (SKB Netra)</option>
+                  <option value="7800">130 Menit (SKD Netra)</option>
+                  <option value="11400">190 Menit (SKD+SKB 210)</option>
+                  <option value="18000">300 Menit (Marathon 340)</option>
                 </select>
               </div>
             </div>
@@ -378,6 +402,93 @@
         </article>
 
       </div>
+
+      <!-- NEW SECTION: SKB PRANATA KOMPUTER & INTEGRASI SKD + SKB -->
+      <section class="landing-skb-section" id="landing-skb-section">
+        <div class="skb-section-grid">
+          <!-- Kolom Kiri: Fokus SKB Prakom & BPLIP Kelas I Bandung -->
+          <div class="skb-focus-panel">
+            <div class="skb-panel-header">
+              <span class="portal-card-badge" style="background: #ede9fe; color: #5b21b6;">SKB • KEMENTAN • BPLIP BANDUNG</span>
+              <h2 class="skb-panel-title">Persiapan SKB Pranata Komputer Ahli Pertama &amp; Paket SKD+SKB</h2>
+              <p class="skb-panel-desc">
+                100 butir soal khusus memetakan <strong>6 klaster Materi Pokok SKB KemenPAN-RB (PermenPAN-RB 32/2020)</strong> ditambah studi kasus teknis <strong>Ditjen Lahan &amp; Irigasi Pertanian / BPLIP Kelas I Bandung</strong> (WebGIS irigasi tersier, SID, Satu Data Pertanian, dan SPBE).
+              </p>
+            </div>
+
+            <div class="skb-cluster-pills">
+              <span class="skb-cluster-chip">IT Enterprise &amp; SPBE (15)</span>
+              <span class="skb-cluster-chip">Manajemen Layanan TI / ITIL (12)</span>
+              <span class="skb-cluster-chip">Pengelolaan Data, SQL &amp; GIS (20)</span>
+              <span class="skb-cluster-chip">Risiko &amp; Keamanan ISO 27001/PDP (15)</span>
+              <span class="skb-cluster-chip">Jaringan, Subnetting &amp; Cloud (18)</span>
+              <span class="skb-cluster-chip">SDLC, UML, API &amp; Multimedia (12)</span>
+              <span class="skb-cluster-chip highlight">Tusi Ditjen LIP &amp; BPLIP Bandung (8)</span>
+            </div>
+
+            <div class="skb-quick-actions">
+              <button type="button" class="btn-portal-action btn-skb-primary" id="btn-quick-sim-skb">
+                <span>Simulasi SKB CAT BKN (100 Soal • 90 Mnt) &rarr;</span>
+              </button>
+              <button type="button" class="btn-portal-action btn-skb-combo" id="btn-quick-sim-skd-skb">
+                <span>Simulasi Gabungan SKD+SKB (210 Soal • 190 Mnt) &rarr;</span>
+              </button>
+              <button type="button" class="btn-portal-action btn-skb-study" id="btn-quick-study-skb">
+                <span>Belajar Materi SKB (100 Soal) &rarr;</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Kalkulator Integrasi SKD (40%) + SKB (60%) -->
+          <div class="skb-integrasi-panel">
+            <div class="integrasi-header">
+              <div>
+                <h3 class="integrasi-title">Simulasi Integrasi SKD (40%) + SKB (60%)</h3>
+                <p class="integrasi-sub">Sesuai KepmenPAN-RB No. 674/2026 &amp; PermenPAN-RB No. 18/2026</p>
+              </div>
+              <button type="button" class="btn-nav btn-pull-scores" id="btn-pull-latest-scores" title="Isi otomatis dari nilai SKD &amp; SKB terakhir di SQLite">
+                Ambil Skor Riwayat
+              </button>
+            </div>
+
+            <div class="integrasi-inputs-grid">
+              <div class="integrasi-input-item">
+                <label for="calc-skd-raw">Skor Total SKD (Maks 550)</label>
+                <input type="number" id="calc-skd-raw" min="0" max="550" value="410">
+              </div>
+              <div class="integrasi-input-item">
+                <label for="calc-skb-cat">Skor SKB CAT BKN (Maks 500)</label>
+                <input type="number" id="calc-skb-cat" min="0" max="500" value="400">
+              </div>
+              <div class="integrasi-input-item">
+                <label for="calc-skb-cat-weight">Bobot SKB CAT di Instansi (%)</label>
+                <input type="number" id="calc-skb-cat-weight" min="50" max="100" value="100" title="100% jika murni CAT BKN; misal 75% jika instansi menggelar praktik/wawancara 25%">
+              </div>
+              <div class="integrasi-input-item">
+                <label for="calc-skb-extra">Skor Tambahan Non-CAT (0–100)</label>
+                <input type="number" id="calc-skb-extra" min="0" max="100" value="0">
+              </div>
+            </div>
+
+            <div class="integrasi-result-box">
+              <div class="integrasi-breakdown">
+                <div class="int-row">
+                  <span>Kontribusi SKD (40% &times; Skala 100):</span>
+                  <strong id="calc-out-skd-contrib">29.82</strong>
+                </div>
+                <div class="int-row">
+                  <span>Kontribusi SKB (60% &times; Skala 100):</span>
+                  <strong id="calc-out-skb-contrib">48.00</strong>
+                </div>
+              </div>
+              <div class="integrasi-final-score">
+                <span class="final-score-lbl">NILAI INTEGRASI AKHIR</span>
+                <strong class="final-score-val" id="calc-out-final">77.82</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <!-- Passing Grade Quick Info Bar -->
       <aside class="landing-pg-info-bar">
@@ -464,14 +575,16 @@
           </button>
 
           <select class="subnav-package-select study-mode-only" id="study-subnav-package" aria-label="Pilih Paket Soal Mode Belajar" title="Ganti paket soal belajar">
-            <option value="all">Paket: Semua (240)</option>
-            <option value="standar_2026_pool">Paket: 674/2026 (236)</option>
-            <option value="fokus_2026">Paket: Fokus Baru (130)</option>
-            <option value="bkn_v2">Paket: CAT BKN v2.0 (110)</option>
+            <option value="all">Paket: Semua (340)</option>
+            <option value="skb_prakom">Paket: SKB Prakom (100)</option>
+            <option value="skd_skb_210">Paket: SKD+SKB (210)</option>
+            <option value="standar_2026_pool">Paket: SKD 674/2026 (236)</option>
+            <option value="fokus_2026">Paket: SKD Baru (130)</option>
+            <option value="bkn_v2">Paket: SKD BKN v2.0 (110)</option>
           </select>
 
-          <button type="button" class="btn-subnav-guide study-mode-only" id="btn-exam-open-kisi" title="Buka Panduan Kisi-Kisi &amp; Indikator KepmenPAN-RB 674/2026">
-            <span>Indikator 674/2026</span>
+          <button type="button" class="btn-subnav-guide study-mode-only" id="btn-exam-open-kisi" title="Buka Panduan Kisi-Kisi SKD &amp; SKB Prakom">
+            <span>Kisi-Kisi SKD+SKB</span>
           </button>
 
           <button type="button" class="mode-tab-btn" id="tab-mode-review" data-mode="review" role="tab" aria-selected="false" style="display: none;">
@@ -491,7 +604,7 @@
       <div class="category-filter-wrap">
         <button type="button" class="filter-badge-btn active" data-category-filter="all">
           <span>Semua</span>
-          <span class="badge-count" id="count-filter-all">240</span>
+          <span class="badge-count" id="count-filter-all">340</span>
         </button>
         <button type="button" class="filter-badge-btn" data-category-filter="TWK">
           <span>TWK</span>
@@ -504,6 +617,10 @@
         <button type="button" class="filter-badge-btn" data-category-filter="TKP">
           <span>TKP</span>
           <span class="badge-count" id="count-filter-tkp">97</span>
+        </button>
+        <button type="button" class="filter-badge-btn" data-category-filter="SKB">
+          <span>SKB</span>
+          <span class="badge-count" id="count-filter-skb">100</span>
         </button>
       </div>
 
@@ -805,6 +922,7 @@
               <button type="button" class="chip-btn" data-review-filter="TWK">TWK</button>
               <button type="button" class="chip-btn" data-review-filter="TIU">TIU</button>
               <button type="button" class="chip-btn" data-review-filter="TKP">TKP</button>
+              <button type="button" class="chip-btn" data-review-filter="SKB">SKB</button>
             </div>
             <button type="button" class="btn-nav" id="btn-back-to-exam-from-review">
               &larr; Tampilan Navigasi Soal
@@ -877,6 +995,7 @@
             <button type="button" class="subfilter-tab" data-grid-range="TWK">TWK</button>
             <button type="button" class="subfilter-tab" data-grid-range="TIU">TIU</button>
             <button type="button" class="subfilter-tab" data-grid-range="TKP">TKP</button>
+            <button type="button" class="subfilter-tab" data-grid-range="SKB">SKB</button>
           </div>
 
           <div class="question-grid-container">
@@ -1011,6 +1130,7 @@
               <th>TWK</th>
               <th>TIU</th>
               <th>TKP</th>
+              <th>SKB</th>
               <th>Total Skor</th>
               <th>Status Kelulusan</th>
               <th>Aksi Evaluasi</th>
@@ -1102,10 +1222,11 @@
 
         <div class="bank-soal-filter-group">
           <select class="select-filter" id="bank-soal-filter-cat">
-            <option value="all">Semua Kategori (TWK/TIU/TKP)</option>
+            <option value="all">Semua Kategori (TWK/TIU/TKP/SKB)</option>
             <option value="TWK">Hanya TWK</option>
             <option value="TIU">Hanya TIU</option>
             <option value="TKP">Hanya TKP</option>
+            <option value="SKB">Hanya SKB</option>
           </select>
 
           <select class="select-filter" id="bank-soal-filter-status">
@@ -1226,22 +1347,22 @@
             <path d="M26 33L30 37L39 27" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
           <div class="cert-instansi">COMPUTER ASSISTED TEST ASSESSMENT SYSTEM</div>
-          <h2 class="cert-title" id="result-modal-title">SERTIFIKAT HASIL SIMULASI CAT SKD</h2>
-          <div class="cert-subtitle">Seleksi Kompetensi Dasar Pengadaan Calon Aparatur Sipil Negara (CASN)</div>
+          <h2 class="cert-title" id="result-modal-title">SERTIFIKAT HASIL SIMULASI CAT SKD / SKB</h2>
+          <div class="cert-subtitle">Seleksi Pengadaan CPNS &bull; Kementerian Pertanian &bull; Ditjen LIP (BPLIP Kelas I Bandung)</div>
         </header>
 
         <div class="cert-candidate-info">
           <div class="cert-info-item">
-            <span class="cert-info-label">Nama Peserta:</span>
-            <span class="cert-info-val" id="cert-candidate-name">CALON ASN INDONESIA</span>
+            <span class="cert-info-label">Formasi Jabatan:</span>
+            <span class="cert-info-val" id="cert-candidate-name">PRANATA KOMPUTER AHLI PERTAMA (UMUM)</span>
           </div>
           <div class="cert-info-item">
-            <span class="cert-info-label">Nomor Peserta:</span>
-            <span class="cert-info-val" id="cert-candidate-id">24-00123-CAT</span>
+            <span class="cert-info-label">Penempatan / Lokasi:</span>
+            <span class="cert-info-val" id="cert-candidate-id">BPLIP Kelas I Bandung • Lokasi BKN Bandung</span>
           </div>
           <div class="cert-info-item">
             <span class="cert-info-label">Tanggal Ujian:</span>
-            <span class="cert-info-val" id="cert-exam-date">16 November 2024</span>
+            <span class="cert-info-val" id="cert-exam-date">4 Desember 2026</span>
           </div>
           <div class="cert-info-item">
             <span class="cert-info-label">Durasi Ujian:</span>
@@ -1249,7 +1370,7 @@
           </div>
           <div class="cert-info-item">
             <span class="cert-info-label">Jalur &amp; Paket Ujian:</span>
-            <span class="cert-info-val" id="cert-exam-track">Kebutuhan Umum • Standar 674/2026</span>
+            <span class="cert-info-val" id="cert-exam-track">Kebutuhan Umum • SKD Standar 674/2026</span>
           </div>
         </div>
 
@@ -1257,7 +1378,7 @@
           <table class="score-table">
             <thead>
               <tr>
-                <th>Mata Uji SKD</th>
+                <th>Mata Uji / Materi</th>
                 <th>Jumlah Soal</th>
                 <th>Nilai Ambang Batas (PG)</th>
                 <th>Nilai Perolehan</th>
@@ -1265,7 +1386,7 @@
               </tr>
             </thead>
             <tbody>
-              <tr>
+              <tr id="score-row-twk">
                 <td style="text-align: left; padding-left: 1rem;">
                   <strong>Tes Wawasan Kebangsaan (TWK)</strong>
                 </td>
@@ -1274,7 +1395,7 @@
                 <td><span id="score-val-twk" style="font-size: 1.1rem; font-weight: 800;">0</span></td>
                 <td><span class="score-badge-status fail" id="badge-status-twk">TIDAK LULUS</span></td>
               </tr>
-              <tr>
+              <tr id="score-row-tiu">
                 <td style="text-align: left; padding-left: 1rem;">
                   <strong>Tes Inteligensi Umum (TIU)</strong>
                 </td>
@@ -1283,7 +1404,7 @@
                 <td><span id="score-val-tiu" style="font-size: 1.1rem; font-weight: 800;">0</span></td>
                 <td><span class="score-badge-status fail" id="badge-status-tiu">TIDAK LULUS</span></td>
               </tr>
-              <tr>
+              <tr id="score-row-tkp">
                 <td style="text-align: left; padding-left: 1rem;">
                   <strong>Tes Karakteristik Pribadi (TKP)</strong>
                 </td>
@@ -1292,9 +1413,18 @@
                 <td><span id="score-val-tkp" style="font-size: 1.1rem; font-weight: 800;">0</span></td>
                 <td><span class="score-badge-status fail" id="badge-status-tkp">TIDAK LULUS</span></td>
               </tr>
+              <tr id="score-row-skb" style="display: none;">
+                <td style="text-align: left; padding-left: 1rem;">
+                  <strong>Tes Kompetensi Bidang (SKB — Pranata Komputer)</strong>
+                </td>
+                <td id="score-cnt-skb">100 Soal</td>
+                <td><strong id="score-pg-skb">Skala 0–100 (Bobot 60%)</strong></td>
+                <td><span id="score-val-skb" style="font-size: 1.1rem; font-weight: 800;">0</span></td>
+                <td><span class="score-badge-status pass" id="badge-status-skb">NILAI 0.00</span></td>
+              </tr>
               <tr class="total-row">
                 <td style="text-align: left; padding-left: 1rem;">
-                  <strong>TOTAL SKOR SKD</strong>
+                  <strong id="score-total-label">TOTAL SKOR SKD</strong>
                 </td>
                 <td><strong id="score-cnt-total">110 Soal</strong></td>
                 <td><strong id="score-pg-total">311 (Kumulatif)</strong></td>
@@ -1379,6 +1509,7 @@
                 <option value="TWK">TWK (Tes Wawasan Kebangsaan)</option>
                 <option value="TIU">TIU (Tes Inteligensi Umum)</option>
                 <option value="TKP">TKP (Tes Karakteristik Pribadi)</option>
+                <option value="SKB">SKB (Pranata Komputer Ahli Pertama)</option>
               </select>
             </div>
             <div class="form-group">
@@ -1808,6 +1939,17 @@
             <li><strong>Nilai SKD TA 2024:</strong> Boleh dipakai kembali pada SKD 2026 apabila NIK sama, kualifikasi jenjang pendidikan sama, memenuhi Passing Grade 2026 sesuai jenis kebutuhan, lulus seleksi administrasi 2026, dan tidak mengikuti SKD 2026.</li>
           </ul>
         </div>
+
+        <div class="kisi-section-card" style="border-color: #ddd6fe; background: #faf5ff;">
+          <div class="kisi-section-title" style="color: #5b21b6;">E. SKB Pranata Komputer Ahli Pertama (PermenPAN-RB 32/2020) &amp; Integrasi Nilai (40% + 60%)</div>
+          <ul class="kisi-list">
+            <li><strong>Formasi Penempatan:</strong> Pranata Komputer Ahli Pertama (Umum) &bull; Kementerian Pertanian &bull; Ditjen Lahan dan Irigasi Pertanian &bull; Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) Kelas I Bandung &bull; Lokasi Ujian BKN Bandung.</li>
+            <li><strong>Format &amp; Durasi SKB CAT BKN:</strong> 100 butir soal pilihan ganda, waktu <strong>90 menit</strong> (120 menit disabilitas sensorik netra), skala nilai 0–500 (konversi 0–100).</li>
+            <li><strong>6 Klaster Materi Pokok SKB Prakom Ahli Pertama:</strong> (1) IT Enterprise (SPBE Perpres 95/2018 &amp; 132/2022, TOGAF, COBIT 2019); (2) Manajemen Layanan TI (ITIL 4, Incident vs Problem, SLA/OLA/UC, CMDB); (3) Pengelolaan Data (Normalisasi 1NF–BCNF, SQL, ACID, Star Schema, Satu Data Perpres 39/2019, Geospasial CRS/PostGIS); (4) Manajemen Risiko &amp; Keamanan (ISO 27001, UU PDP 27/2022, OWASP Top 10, DRP RTO/RPO); (5) Infrastruktur TI (Subnetting IPv4/IPv6, VLAN, DMZ, Linux, RAID, Docker/K8s, Cloud); (6) Sistem Informasi &amp; Multimedia (SDLC, Agile/Scrum, UML, REST API, Struktur Data, SVG/WebP).</li>
+            <li><strong>Konteks Teknis BPLIP Kelas I Bandung:</strong> Digitalisasi pengelolaan &amp; pengembangan lahan serta irigasi tersier, data geospasial jaringan irigasi, SID (Survei Investigasi Desain), konservasi sumber air, aplikasi survei offline-first, dan monev BI Kementan.</li>
+            <li><strong>Rumus Integrasi Nilai Akhir (PermenPAN-RB 18/2026 &amp; KepmenPAN-RB 674/2026):</strong> Nilai Akhir = <strong>40% &times; (Skor SKD / 550 &times; 100)</strong> + <strong>60% &times; (Nilai SKB skala 100)</strong>.</li>
+          </ul>
+        </div>
       </div>
 
       <footer class="form-modal-footer">
@@ -1825,6 +1967,6 @@
   </script>
 
   <!-- Application Engine (questions.js lazy-loaded only if SQLite fallback needed) -->
-  <script src="js/app.js?v=20261126d"></script>
+  <script src="js/app.js?v=20261204a"></script>
 </body>
 </html>

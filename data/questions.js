@@ -1,9 +1,8 @@
 /**
- * BANK SOAL RESMI SKD CASN / CPNS (TWK, TIU, TKP)
- * Standar Simulasi CAT BKN & KepmenPAN-RB No. 674 Tahun 2026
- * Diperkaya dengan Materi & Pembahasan dari bahan_soal1 & bahan_soal2
- * Serta Paket Lengkap 110 Soal + 36 Gambar Asli Simulasi CAT BKN v2.0 (cat.bkn.go.id)
- * Total: 240 Soal
+ * BANK SOAL RESMI SKD & SKB CASN / CPNS (TWK, TIU, TKP, SKB)
+ * Standar Simulasi CAT BKN, KepmenPAN-RB No. 674/2026 & PermenPAN-RB No. 32/2020
+ * SKD: 240 Soal (ID 1-240) | SKB Pranata Komputer Ahli Pertama (Kementan - Ditjen LIP / BPLIP): 100 Soal (ID 241-340)
+ * Total: 340 Soal
  */
 
 window.SKD_QUESTIONS = [
@@ -12046,5 +12045,3609 @@ window.SKD_QUESTIONS = [
     "youtube": null,
     "video": null,
     "is_active": 1
+  },
+  {
+    "id": 241,
+    "no": 241,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Arsitektur SPBE (Perpres 95/2018)",
+    "soal": "Berdasarkan Perpres No. 95 Tahun 2018 dan Perpres No. 132 Tahun 2022 tentang Sistem Pemerintahan Berbasis Elektronik (SPBE), berikut ini yang termasuk enam domain penyusun Arsitektur SPBE Nasional secara tepat adalah...",
+    "opsi": {
+      "A": "Proses Bisnis, Data dan Informasi, Infrastruktur SPBE, Aplikasi SPBE, Keamanan SPBE, dan Layanan SPBE",
+      "B": "Perencanaan Strategis, Penganggaran TI, Pengadaan Barang/Jasa, Audit Internal, Helpdesk, dan Pelaporan",
+      "C": "Perangkat Keras, Perangkat Lunak, Jaringan Internet, Pusat Data, SDM TIK, dan SOP Operasional",
+      "D": "Strategi Bisnis, Model Operasional, Struktur Organisasi, Tata Kelola Data, Cloud Publik, dan Evaluasi",
+      "E": "Infrastruktur Fisik, Sistem Operasi, Basis Data Relasional, Firewall Perimeter, Antarmuka Web, dan Arsip"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam Arsitektur SPBE Nasional (Perpres 95/2018 Pasal 5 dan Perpres 132/2022), terdapat 6 domain utama: (1) Domain Proses Bisnis, (2) Domain Data dan Informasi, (3) Domain Infrastruktur SPBE, (4) Domain Aplikasi SPBE, (5) Domain Keamanan SPBE, dan (6) Domain Layanan SPBE.",
+    "analisis_opsi": {
+      "A": "Tepat, mencantumkan keenam domain resmi Arsitektur SPBE Nasional secara lengkap.",
+      "B": "Keliru, itu merupakan siklus manajemen proyek dan administrasi umum instansi.",
+      "C": "Keliru, hanya mencampur komponen infrastruktur fisik dan SDM.",
+      "D": "Keliru, bukan enam domain baku Arsitektur SPBE dalam Perpres 95/2018.",
+      "E": "Keliru, hanya menyebut komponen teknis lapisan infrastruktur dan sistem."
+    },
+    "tips": "Hafalkan urutan logis SPBE dari atas ke bawah: Proses Bisnis -> Data & Informasi -> Layanan -> Aplikasi -> Infrastruktur -> Keamanan.",
+    "sumber_nama": "Perpres No. 95 Tahun 2018 & Perpres No. 132 Tahun 2022 tentang SPBE",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-001"
+  },
+  {
+    "id": 242,
+    "no": 242,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - TOGAF ADM",
+    "soal": "Dalam kerangka kerja Arsitektur Enterprise TOGAF ADM (Architecture Development Method), fase yang berfokus pada perancangan arsitektur Data dan Aplikasi setelah perumusan Arsitektur Bisnis adalah...",
+    "opsi": {
+      "A": "Phase A: Architecture Vision",
+      "B": "Phase C: Information Systems Architectures",
+      "C": "Phase B: Business Architecture",
+      "D": "Phase D: Technology Architecture",
+      "E": "Phase F: Migration Planning"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pada TOGAF ADM: Preliminary -> Phase A (Architecture Vision) -> Phase B (Business Architecture) -> Phase C (Information Systems Architectures: mencakup Data Architecture dan Application Architecture) -> Phase D (Technology Architecture).",
+    "analisis_opsi": {
+      "A": "Phase A menetapkan ruang lingkup, visi, dan pemangku kepentingan di awal siklus.",
+      "B": "Tepat! Phase C (Information Systems Architectures) mendefinisikan Data Architecture dan Application Architecture.",
+      "C": "Phase B memodelkan strategi bisnis, tata kelola, organisasi, dan proses bisnis inti.",
+      "D": "Phase D merancang infrastruktur perangkat lunak, perangkat keras, dan jaringan pendukung.",
+      "E": "Phase F menyusun rencana migrasi terperinci dari kondisi baseline ke target architecture."
+    },
+    "tips": "Ingat singkatan B-D/A-T di TOGAF ADM: Business (B), Information Systems = Data & Application (C), Technology (D).",
+    "sumber_nama": "The Open Group TOGAF Standard - ADM Phases",
+    "sumber_url": "https://www.opengroup.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-002"
+  },
+  {
+    "id": 243,
+    "no": 243,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - COBIT 2019 Governance vs Management",
+    "soal": "Dalam kerangka kerja tata kelola TI COBIT 2019, proses evaluasi kebutuhan pemangku kepentingan, penetapan arah (direct), dan pemantauan kesesuaian tujuan organisasi (monitor) berada pada domain...",
+    "opsi": {
+      "A": "APO (Align, Plan, and Organize)",
+      "B": "MEA (Monitor, Evaluate, and Assess)",
+      "C": "BAI (Build, Acquire, and Implement)",
+      "D": "DSS (Deliver, Service, and Support)",
+      "E": "EDM (Evaluate, Direct, and Monitor)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "COBIT 2019 memisahkan secara tegas Tata Kelola (Governance) dan Manajemen (Management). Domain Governance tunggal adalah EDM (Evaluate, Direct, and Monitor), sedangkan 4 domain Management adalah APO, BAI, DSS, dan MEA.",
+    "analisis_opsi": {
+      "A": "APO adalah domain manajemen untuk penyelarasan strategi dan perencanaan organisasi TI.",
+      "B": "MEA merupakan domain manajemen untuk pemantauan kinerja dan kepatuhan internal.",
+      "C": "BAI berfokus pada pembangunan, pengadaan, dan implementasi solusi TI.",
+      "D": "DSS menangani pengiriman layanan operasional dan dukungan teknis sehari-hari.",
+      "E": "Tepat! EDM adalah satu-satunya domain Governance untuk mengevaluasi, mengarahkan, dan memantau nilai TI."
+    },
+    "tips": "Kata kunci 'Governance' di COBIT = EDM (Evaluate, Direct, Monitor). Empat lainnya (APO, BAI, DSS, MEA) adalah Management.",
+    "sumber_nama": "ISACA COBIT 2019 Framework & Governance Objectives",
+    "sumber_url": "https://www.isaca.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-003"
+  },
+  {
+    "id": 244,
+    "no": 244,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Aplikasi Umum vs Aplikasi Khusus SPBE",
+    "soal": "Sebuah instansi pemerintah pusat ingin mengembangkan sistem persuratan elektronik dan sistem kepegawaian sendiri menggunakan APBN. Berdasarkan ketentuan Perpres No. 95 Tahun 2018 tentang SPBE, kebijakan yang tepat adalah...",
+    "opsi": {
+      "A": "Instansi boleh langsung membangun aplikasi sendiri tanpa koordinasi asalkan menggunakan framework open source",
+      "B": "Persuratan dan kepegawaian termasuk Aplikasi Umum SPBE sehingga instansi wajib menggunakan Aplikasi Umum yang ditetapkan nasional kecuali mendapat pertimbangan kementerian terkait",
+      "C": "Aplikasi tersebut masuk kategori Aplikasi Khusus sehingga bebas dibangun oleh tiap unit kerja teknis",
+      "D": "Setiap balai daerah wajib memiliki server dan aplikasi persuratan terpisah untuk mencegah penumpukan traffic",
+      "E": "Aplikasi cukup didaftarkan setelah selesai dibangun ke Dinas Kominfo Provinsi setempat"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Menurut Perpres 95/2018 Pasal 35–38, Aplikasi SPBE dibagi menjadi Aplikasi Umum (seperti persuratan/SRIKANDI, kepegawaian, perencanaan) yang berlaku sama dan bagi pakai secara nasional, serta Aplikasi Khusus untuk tugas spesifik instansi. Instansi pemerintah wajib menggunakan Aplikasi Umum yang ditetapkan agar tidak terjadi pemborosan anggaran dan silo data.",
+    "analisis_opsi": {
+      "A": "Keliru, pembangunan aplikasi baru yang duplikatif melanggar efisiensi belanja TIK SPBE.",
+      "B": "Tepat, penggunaan Aplikasi Umum SPBE mencegah duplikasi anggaran dan mempermudah integrasi nasional.",
+      "C": "Keliru, persuratan dan kepegawaian sifatnya generik lintas instansi (Aplikasi Umum).",
+      "D": "Keliru, infrastruktur diarahkan menggunakan Pusat Data Nasional (PDN).",
+      "E": "Keliru, evaluasi clearance anggaran dan rekomendasi arsitektur SPBE dilakukan sejak tahap perencanaan."
+    },
+    "tips": "Aplikasi Umum = dipakai semua instansi (e-office/SRIKANDI, kepegawaian). Aplikasi Khusus = spesifik tusi instansi (misal WebGIS irigasi pertanian).",
+    "sumber_nama": "Perpres No. 95 Tahun 2018 Pasal 35–38 tentang Aplikasi SPBE",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-004"
+  },
+  {
+    "id": 245,
+    "no": 245,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - PermenPAN-RB 32/2020 Jabatan Fungsional Prakom",
+    "soal": "Sesuai PermenPAN-RB Nomor 32 Tahun 2020 tentang Jabatan Fungsional Pranata Komputer, jenjang jabatan Pranata Komputer Ahli Pertama berada pada kategori...",
+    "opsi": {
+      "A": "Keterampilan dengan fokus pengoperasian perangkat lunak dasar dan entri data",
+      "B": "Jabatan Pimpinan Tinggi Pratama bidang transformasi digital instansi",
+      "C": "Keahlian tingkat awal yang melaksanakan tata kelola data, sistem informasi, infrastruktur TI, dan layanan TI",
+      "D": "Pelaksana Administrasi Tata Usaha yang merangkap operator aplikasi keuangan",
+      "E": "Keahlian tingkat madya yang menetapkan kebijakan strategis nasional SPBE"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "PermenPAN-RB No. 32 Tahun 2020 membagi JF Pranata Komputer menjadi kategori Keterampilan (Terampil, Mahir, Penyelia) dan kategori Keahlian (Ahli Pertama, Ahli Muda, Ahli Madya, Ahli Utama). Ahli Pertama merupakan jenjang awal kategori Keahlian.",
+    "analisis_opsi": {
+      "A": "Itu adalah deskripsi kategori Keterampilan (Terampil s.d. Penyelia).",
+      "B": "Keliru, JPT Pratama adalah jabatan struktural Eselon II.",
+      "C": "Tepat! Ahli Pertama adalah jenjang pembuka kategori Keahlian dengan tugas analisis dan perancangan teknis TI.",
+      "D": "Keliru, operator administrasi bukan rumpun tugas fungsional Pranata Komputer Ahli Pertama.",
+      "E": "Penetapan kebijakan strategis tingkat tinggi berada pada Ahli Madya / Ahli Utama atau pejabat pembina."
+    },
+    "tips": "Bedakan Keterampilan (Terampil-Mahir-Penyelia) vs Keahlian (Ahli Pertama-Muda-Madya-Utama) pada PermenPAN-RB 32/2020.",
+    "sumber_nama": "PermenPAN-RB No. 32 Tahun 2020 tentang JF Pranata Komputer",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-005"
+  },
+  {
+    "id": 246,
+    "no": 246,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - RACI Matrix Tata Kelola",
+    "soal": "Pada penyusunan matriks tanggung jawab RACI untuk proyek implementasi portal data balai, seorang Pranata Komputer Ahli Pertama ditugaskan langsung mengerjakan perancangan database serta kode integrasi API, sedangkan Kepala Balai hanya memberi persetujuan akhir. Peran Pranata Komputer tersebut adalah...",
+    "opsi": {
+      "A": "Accountable (A)",
+      "B": "Consulted (C)",
+      "C": "Informed (I)",
+      "D": "Sponsor (S)",
+      "E": "Responsible (R)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam RACI Matrix: R (Responsible) adalah pelaksana teknis yang mengerjakan tugas secara langsung; A (Accountable) adalah pihak pemilik keputusan/persetujuan akhir (hanya satu per aktivitas); C (Consulted) memberi masukan dua arah; I (Informed) menerima informasi progres.",
+    "analisis_opsi": {
+      "A": "Accountable (A) dimiliki Kepala Balai sebagai penanggung jawab dan pemberi persetujuan akhir.",
+      "B": "Consulted (C) berperan sebagai narasumber atau pemberi masukan sebelum eksekusi.",
+      "C": "Informed (I) hanya mendapat pembaruan status satu arah setelah keputusan diambil.",
+      "D": "Sponsor (S) bukan bagian dari empat huruf standar RACI.",
+      "E": "Tepat! Responsible (R) adalah pihak yang mengeksekusi pekerjaan teknis secara langsung."
+    },
+    "tips": "Ingat: R = pelaksana tugas (Doer), A = pemilik otoritas/ketok palu akhir (hanya boleh 1 orang per baris).",
+    "sumber_nama": "ISACA COBIT 2019 / RACI Chart Methodology",
+    "sumber_url": "https://www.isaca.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-006"
+  },
+  {
+    "id": 247,
+    "no": 247,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Strategi & Tata Kelola TI (SAM)",
+    "soal": "Menurut model Strategic Alignment Model (SAM) oleh Henderson dan Venkatraman, keselarasan antara strategi bisnis organisasi dan strategi TI dibangun melalui empat domain utama, yaitu...",
+    "opsi": {
+      "A": "Visi Bisnis, Infrastruktur Fisik, Anggaran Tahunan, dan SDM Pengadaan",
+      "B": "Business Strategy, IT Strategy, Organizational Infrastructure & Processes, dan IS Infrastructure & Processes",
+      "C": "Perencanaan Aplikasi, Keamanan Siber, Manajemen Insiden, dan Audit Kepatuhan",
+      "D": "Domain Layanan, Domain Aplikasi, Domain Data, dan Domain Jaringan",
+      "E": "Hardware, Software, Brainware, dan Network Infrastructure"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Henderson & Venkatraman Strategic Alignment Model (SAM) menghubungkan ranah eksternal (Business Strategy & IT Strategy) dengan ranah internal (Organizational Infrastructure & Processes serta I/S Infrastructure & Processes) secara fungsional maupun strategis.",
+    "analisis_opsi": {
+      "A": "Keliru, bukan komponen resmi empat kuadran SAM.",
+      "B": "Tepat! Keempat domain SAM mencerminkan kecocokan strategis (strategic fit) dan integrasi fungsional.",
+      "C": "Keliru, hal tersebut adalah aktivitas operasional dan pengendalian TI.",
+      "D": "Keliru, istilah tersebut merujuk sebagian domain arsitektur SPBE.",
+      "E": "Keliru, itu elemen komponen komputer klasik."
+    },
+    "tips": "SAM memetakan 2 sumbu: Bisnis vs TI (kolom) dan Strategi Eksternal vs Infrastruktur Internal (baris).",
+    "sumber_nama": "Henderson & Venkatraman - Strategic Alignment Model (MIT)",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-007"
+  },
+  {
+    "id": 248,
+    "no": 248,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Evaluasi Indeks SPBE (PermenPAN-RB 59/2020)",
+    "soal": "Dalam pemantauan dan evaluasi SPBE sesuai PermenPAN-RB Nomor 59 Tahun 2020, tingkatan kematangan kapabilitas proses (Level 1 hingga Level 5) yang menunjukkan proses tata kelola telah diukur kinerjanya secara kuantitatif, dievaluasi berkala, dan diperbaiki secara berkesinambungan masing-masing adalah...",
+    "opsi": {
+      "A": "Level 1 (Rintisan) dan Level 2 (Terkelola)",
+      "B": "Level 2 (Terkelola) dan Level 3 (Terstandarisasi)",
+      "C": "Level 3 (Terstandarisasi) dan Level 4 (Terintegrasi)",
+      "D": "Level 4 (Terintegrasi dan Terukur) dan Level 5 (Optimum)",
+      "E": "Level 0 (Tidak Ada) dan Level 1 (Ad-hoc)"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Skala tingkat kematangan kapabilitas proses SPBE (PermenPAN-RB 59/2020): 1 = Rintisan, 2 = Terkelola, 3 = Terstandarisasi, 4 = Terintegrasi dan Terukur (dilakukan pengukuran kinerja berkala), dan 5 = Optimum (perbaikan berkelanjutan/berkesinambungan).",
+    "analisis_opsi": {
+      "A": "Level 1 dan 2 belum menerapkan standar terpadu maupun pengukuran kinerja kuantitatif.",
+      "B": "Level 3 baru sampai pada pembakuan standar di instansi, belum tahap optimasi berkesinambungan.",
+      "C": "Level 3 hanya berfokus pada standarisasi proses.",
+      "D": "Tepat! Level 4 berfokus pada integrasi & pengukuran, sedangkan Level 5 pada perbaikan terus-menerus (optimum).",
+      "E": "Level 0 tidak ada dalam skala penilaian resmi SPBE (mulai dari Level 1)."
+    },
+    "tips": "Tingkat kematangan SPBE 1-5: 1 Rintisan, 2 Terkelola, 3 Terstandarisasi, 4 Terintegrasi & Terukur, 5 Optimum.",
+    "sumber_nama": "PermenPAN-RB No. 59 Tahun 2020 tentang Pemantauan & Evaluasi SPBE",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-008"
+  },
+  {
+    "id": 249,
+    "no": 249,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Zachman Framework",
+    "soal": "Pada matriks Zachman Framework untuk Arsitektur Enterprise yang terdiri dari 6 baris perspektif dan 6 kolom pertanyaan (What, How, Where, Who, When, Why), kolom 'What' pada seluruh baris perspektif merepresentasikan...",
+    "opsi": {
+      "A": "Proses dan fungsi bisnis yang dijalankan sistem (Function)",
+      "B": "Daftar lokasi jaringan dan distribusi node geografis (Network)",
+      "C": "Entitas data, model data konseptual, logikal, hingga fisik basis data (Data)",
+      "D": "Aktor organisasi, unit kerja, serta hak akses pengguna (People)",
+      "E": "Jadwal kejadian serta peristiwa pemicu transaksi (Time)"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam Zachman Framework: What = Data (entitas/basis data); How = Function (proses/aplikasi); Where = Network (lokasi/jaringan); Who = People (aktor/organisasi); When = Time (jadwal/event); Why = Motivation (tujuan/kebijakan).",
+    "analisis_opsi": {
+      "A": "Proses dan fungsi bisnis berada pada kolom How (Function).",
+      "B": "Lokasi jaringan berada pada kolom Where (Network).",
+      "C": "Tepat! Kolom What mendeskripsikan data/informasi dari lingkup bisnis hingga skema fisik tabel.",
+      "D": "Aktor dan peran berada pada kolom Who (People).",
+      "E": "Jadwal peristiwa berada pada kolom When (Time)."
+    },
+    "tips": "Ingat 5W1H Zachman: What=Data, How=Fungsi, Where=Jaringan/Lokasi, Who=SDM, When=Waktu, Why=Motivasi.",
+    "sumber_nama": "Zachman Framework for Enterprise Architecture",
+    "sumber_url": "https://www.zachman.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-009"
+  },
+  {
+    "id": 250,
+    "no": 250,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - COBIT 2019 Principles",
+    "soal": "Berikut ini yang BUKAN merupakan prinsip tata kelola (Governance System Principles) dalam kerangka kerja COBIT 2019 adalah...",
+    "opsi": {
+      "A": "Provide Stakeholder Value (Memberikan nilai bagi pemangku kepentingan)",
+      "B": "Holistic Approach (Pendekatan holistik lintas komponen tata kelola)",
+      "C": "Dynamic Governance System (Sistem tata kelola dinamis yang beradaptasi terhadap perubahan)",
+      "D": "Tailored to Enterprise Needs (Disesuaikan dengan kebutuhan spesifik instansi)",
+      "E": "Mandatory Proprietary Lock-In (Mewajibkan penggunaan vendor tunggal tanpa standar terbuka)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "COBIT 2019 menetapkan 6 prinsip Sistem Tata Kelola: (1) Provide Stakeholder Value, (2) Holistic Approach, (3) Dynamic Governance System, (4) Governance Distinct from Management, (5) Tailored to Enterprise Needs, dan (6) End-to-End Governance System. Vendor lock-in bertentangan dengan prinsip keterbukaan dan fleksibilitas.",
+    "analisis_opsi": {
+      "A": "Termasuk prinsip ke-1 dalam COBIT 2019 Governance System Principles.",
+      "B": "Termasuk prinsip ke-2 dalam COBIT 2019.",
+      "C": "Termasuk prinsip ke-3 dalam COBIT 2019.",
+      "D": "Termasuk prinsip ke-5 dalam COBIT 2019.",
+      "E": "Tepat! Mengunci ke vendor tunggal (proprietary lock-in) bukan prinsip COBIT 2019."
+    },
+    "tips": "Periksa opsi yang mengandung bias komersial atau membatasi fleksibilitas — COBIT selalu berorientasi nilai, holistik, dan adaptif.",
+    "sumber_nama": "ISACA COBIT 2019 Framework: Introduction and Methodology",
+    "sumber_url": "https://www.isaca.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-010"
+  },
+  {
+    "id": 251,
+    "no": 251,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Portofolio Aplikasi & Investasi TI (TCO & ROI)",
+    "soal": "Saat menyusun kajian kelayakan investasi sistem pemantauan irigasi baru, Pranata Komputer menghitung total biaya pembelian lisensi, pengembangan, pelatihan pengguna, pemeliharaan 5 tahun, hingga biaya listrik server. Metrik biaya menyeluruh sepanjang siklus hidup tersebut dikenal sebagai...",
+    "opsi": {
+      "A": "ROI (Return on Investment)",
+      "B": "IRR (Internal Rate of Return)",
+      "C": "NPV (Net Present Value)",
+      "D": "TCO (Total Cost of Ownership)",
+      "E": "SLA (Service Level Agreement)"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "TCO (Total Cost of Ownership) adalah estimasi biaya total langsung maupun tidak langsung atas suatu aset TI sejak pengadaan, implementasi, operasi, dukungan, pelatihan, hingga penghentian/dekomisioning.",
+    "analisis_opsi": {
+      "A": "ROI mengukur rasio keuntungan bersih dibandingkan biaya investasi.",
+      "B": "IRR adalah tingkat diskonto yang membuat NPV sama dengan nol.",
+      "C": "NPV mengukur selisih nilai sekarang arus kas masuk dan keluar.",
+      "D": "Tepat! TCO mencakup seluruh komponen biaya kepemilikan dan pemeliharaan jangka panjang, bukan sekadar harga beli awal.",
+      "E": "SLA adalah perjanjian tingkat mutu layanan antara penyedia dan penerima layanan."
+    },
+    "tips": "Biaya pembelian + operasional + pemeliharaan + pelatihan sepanjang umur sistem = TCO (Total Cost of Ownership).",
+    "sumber_nama": "IT Financial Management & Portfolio Governance",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-011"
+  },
+  {
+    "id": 252,
+    "no": 252,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Prinsip Interoperabilitas SPBE",
+    "soal": "Agar data jaringan irigasi tersier antar-unit di Kementerian Pertanian dapat dipertukarkan secara otomatis tanpa ketergantungan pada satu platform bahasa pemrograman tertentu, arsitektur integrasi yang paling sesuai prinsip interoperabilitas SPBE adalah...",
+    "opsi": {
+      "A": "Memberikan akses login langsung (direct SSH & root database) antar-instansi",
+      "B": "Mengirimkan berkas Excel melalui surat elektronik setiap akhir bulan secara manual",
+      "C": "Membangun API Gateway berbasis REST/JSON atau layanan web terstandar dengan otentikasi token dan skema metadata baku",
+      "D": "Menyalin seluruh tabel basis data mentah menggunakan flashdisk ke server masing-masing",
+      "E": "Mengunci format penyimpanan dalam file biner tertutup milik satu aplikasi desktop"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Prinsip keterpaduan dan interoperabilitas SPBE menekankan pertukaran data elektronik secara aman, terstandar, dan lintas platform menggunakan antarmuka pemrograman terstandar (API Gateway, REST/JSON atau SOAP/XML) serta otorisasi akses berbasis token/sertifikat.",
+    "analisis_opsi": {
+      "A": "Membuka akses root/SSH langsung sangat berbahaya bagi keamanan dan pelanggaran isolasi akses.",
+      "B": "Pertukaran file manual rentan inkonsistensi dan keterlambatan data.",
+      "C": "Tepat! API terstandar melalui API Gateway menjamin interoperabilitas, keamanan, dan pencatatan audit trail.",
+      "D": "Penyalinan fisik melanggar tata kelola integrasi waktu nyata dan keamanan.",
+      "E": "Format biner tertutup menghambat keterbukaan dan interoperabilitas."
+    },
+    "tips": "Interoperabilitas modern di pemerintahan selalu bertumpu pada API Gateway + JSON/REST terstandar + Satu Data.",
+    "sumber_nama": "Perpres No. 95 Tahun 2018 & Permenkominfo Interoperabilitas SPBE",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-012"
+  },
+  {
+    "id": 253,
+    "no": 253,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Manajemen Pengetahuan (Knowledge Management SPBE)",
+    "soal": "Dalam penerapan Manajemen Pengetahuan SPBE sesuai PermenPAN-RB dan Perpres 95/2018, upaya mengubah pengalaman tacit pegawai teknis jaringan di kepala masing-masing menjadi dokumentasi SOP troubleshooting tertulis dalam portal internal disebut proses...",
+    "opsi": {
+      "A": "Internalization (Explicit ke Tacit)",
+      "B": "Socialization (Tacit ke Tacit)",
+      "C": "Externalization (Tacit ke Explicit)",
+      "D": "Combination (Explicit ke Explicit)",
+      "E": "Archiving (Penghapusan Pengetahuan)"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Model SECI (Nonaka & Takeuchi) dalam Knowledge Management: Socialization (Tacit -> Tacit), Externalization (Tacit -> Explicit, misalnya menuliskan pengalaman menjadi SOP/wiki), Combination (Explicit -> Explicit), dan Internalization (Explicit -> Tacit).",
+    "analisis_opsi": {
+      "A": "Internalization terjadi saat staf membaca dokumentasi SOP lalu memahaminya menjadi keterampilan.",
+      "B": "Socialization berlangsung lewat mentoring atau diskusi langsung tanpa penulisan dokumen.",
+      "C": "Tepat! Externalization menuangkan pengetahuan tak terstruktur (tacit) menjadi dokumen eksplisit (SOP/modul).",
+      "D": "Combination menggabungkan berbagai dokumen eksplisit yang sudah ada menjadi laporan baru.",
+      "E": "Archiving bukan salah satu kuadran dalam model penciptaan pengetahuan SECI."
+    },
+    "tips": "Ingat huruf awal SECI: Ex-ternalization = me-luar-kan Tacit ke dokumen Explicit; In-ternalization = membaca Explicit ke diri (Tacit).",
+    "sumber_nama": "Pedoman Manajemen Pengetahuan SPBE (BRIN / KemenPAN-RB)",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-013"
+  },
+  {
+    "id": 254,
+    "no": 254,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Architecture Repository TOGAF",
+    "soal": "Dalam TOGAF, wadah terstruktur yang menyimpan seluruh artefak arsitektur seperti katalog prinsip, matriks keterlacakan, diagram proses, dan building blocks instansi agar dapat digunakan ulang disebut...",
+    "opsi": {
+      "A": "Change Request Queue",
+      "B": "Source Code Version Tree",
+      "C": "Risk Register Log",
+      "D": "Architecture Repository",
+      "E": "Service Catalog Desk"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Architecture Repository dalam TOGAF menyimpan berbagai kelas keluaran arsitektur (Architecture Metamodel, Architecture Capability, Architecture Landscape, Standards Information Base, Reference Library, Governance Log).",
+    "analisis_opsi": {
+      "A": "Change Request Queue khusus menampung usulan perubahan proyek/layanan.",
+      "B": "Version tree (Git) menyimpan kode sumber aplikasi, bukan artefak arsitektur enterprise.",
+      "C": "Risk Register mencatat daftar risiko beserta mitigasi.",
+      "D": "Tepat! Architecture Repository adalah repositori sentral artefak arsitektur enterprise.",
+      "E": "Service Catalog berisi daftar layanan TI yang tersedia bagi pengguna."
+    },
+    "tips": "Kata kunci 'wadah penyimpan artefak, prinsip, dan building blocks arsitektur' di TOGAF = Architecture Repository.",
+    "sumber_nama": "The Open Group TOGAF - Enterprise Continuum & Architecture Repository",
+    "sumber_url": "https://www.opengroup.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-014"
+  },
+  {
+    "id": 255,
+    "no": 255,
+    "kategori": "SKB",
+    "subkategori": "IT Enterprise - Cloud First & Pusat Data Nasional",
+    "soal": "Kebijakan arsitektur infrastruktur SPBE mewajibkan instansi pemerintah pusat memanfaatkan Pusat Data Nasional (PDN) atau layanan komputasi awan terstandar dibanding membangun ruang server terpisah di setiap kantor baru. Tujuan strategis utama dari kebijakan ini adalah...",
+    "opsi": {
+      "A": "Mencapai efisiensi biaya investasi/pemeliharaan infrastruktur, standarisasi keamanan, dan kemudahan integrasi layanan",
+      "B": "Menghilangkan kewenangan instansi dalam mengelola aplikasi khusus miliknya",
+      "C": "Memperbanyak pembelian perangkat server fisik terpisah di setiap daerah",
+      "D": "Mengharuskan seluruh pegawai bekerja tanpa koneksi jaringan lokal (LAN)",
+      "E": "Membatasi penyimpanan data agar hanya berupa berkas cetak"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Kebijakan konsolidasi pusat data melalui Pusat Data Nasional (PDN) bertujuan menghindari duplikasi pembangunan ruang server (silo), menekan biaya investasi & operasi (CAPEX/OPEX), meningkatkan tingkat keamanan siber (tier standar nasional), serta mendukung integrasi layanan SPBE.",
+    "analisis_opsi": {
+      "A": "Tepat! Efisiensi anggaran, keandalan/keamanan terstandar, dan integrasi adalah manfaat utama PDN.",
+      "B": "Instansi tetap mengelola aplikasi khususnya secara fungsional meski hosting infrastruktur terkonsolidasi.",
+      "C": "Kebalikan dari tujuan konsolidasi PDN yang justru meminimalkan pengadaan server fisik terpisah.",
+      "D": "LAN lokal tetap dibutuhkan di kantor untuk akses intranet dan internet pegawai.",
+      "E": "SPBE justru mendorong transformasi digital, bukan kembali ke berkas cetak."
+    },
+    "tips": "Tujuan konsolidasi Pusat Data Nasional: efisiensi anggaran + standarisasi keamanan + kemudahan integrasi.",
+    "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE (Infrastruktur & PDN)",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-015"
+  },
+  {
+    "id": 256,
+    "no": 256,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Incident vs Problem Management",
+    "soal": "Pengguna melaporkan aplikasi pelaporan lahan berulang kali mengalami error 504 Gateway Timeout setiap pukul 09.00 WIB. Tim Helpdesk me-restart layanan web server agar aplikasi segera bisa diakses kembali, lalu tim teknis menelusuri akar penyebab (root cause) penumpukan koneksi database. Tindakan tim teknis menelusuri akar penyebab tersebut termasuk proses...",
+    "opsi": {
+      "A": "Incident Management",
+      "B": "Release & Deployment Management",
+      "C": "Request Fulfillment",
+      "D": "Access Management",
+      "E": "Problem Management"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam ITIL, Incident Management bertujuan memulihkan operasi layanan normal secepat mungkin (workaround seperti restart), sedangkan Problem Management bertugas menginvestigasi akar penyebab (Root Cause Analysis) insiden berulang dan mencatat Known Error agar masalah tidak terus berulang.",
+    "analisis_opsi": {
+      "A": "Incident Management fokusnya pemulihan cepat agar gangguan segera selesai (restart layanan).",
+      "B": "Release & Deployment fokus pada peluncuran versi aplikasi ke lingkungan produksi.",
+      "C": "Request Fulfillment menangani permintaan layanan standar seperti reset password atau pembuatan akun.",
+      "D": "Access Management mengatur pemberian/pencabutan hak akses pengguna.",
+      "E": "Tepat! Menelusuri akar penyebab (root cause) insiden berulang adalah tugas Problem Management."
+    },
+    "tips": "Ingat bedanya di ITIL: Incident = pulihkan layanan cepat! Problem = cari Root Cause agar tidak terulang!",
+    "sumber_nama": "ITIL 4 Foundation / Service Operation Practices",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-016"
+  },
+  {
+    "id": 257,
+    "no": 257,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - SLA vs OLA vs UC",
+    "soal": "Balai Pengelolaan Lahan dan Irigasi Pertanian menandatangani perjanjian mutu layanan uptime portal 99,5% dengan masyarakat/pemangku kepentingan eksternal, serta menyepakati pembagian target waktu respon internal antara Tim Jaringan dan Tim Database di balai yang sama. Dokumen kesepakatan internal antar-tim di organisasi yang sama tersebut disebut...",
+    "opsi": {
+      "A": "SLA (Service Level Agreement)",
+      "B": "UC (Underpinning Contract)",
+      "C": "OLA (Operational Level Agreement)",
+      "D": "MOU (Memorandum of Understanding)",
+      "E": "NDA (Non-Disclosure Agreement)"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam ITIL Service Level Management: SLA = perjanjian antara penyedia TI dengan pelanggan/pengguna layanan; OLA = kesepakatan internal antar-bagian/tim TI di organisasi yang sama guna mendukung pencapaian SLA; UC (Underpinning Contract) = kontrak formal dengan vendor/pihak ketiga eksternal.",
+    "analisis_opsi": {
+      "A": "SLA adalah kesepakatan tingkat layanan dengan pelanggan atau unit pengguna akhir.",
+      "B": "UC adalah kontrak dengan pemasok/vendor eksternal (misal ISP atau vendor cloud).",
+      "C": "Tepat! OLA mengatur target layanan antar-tim internal dalam satu organisasi TI.",
+      "D": "MoU adalah nota kesepahaman umum antar-instansi, bukan metrik teknis operasional ITIL.",
+      "E": "NDA mengatur kerahasiaan informasi, bukan pembagian target waktu respon layanan TI."
+    },
+    "tips": "Hafalkan 3 tingkat kesepakatan ITIL: Pelanggan <-> TI = SLA; Internal TI <-> Internal TI = OLA; TI <-> Vendor Luar = UC.",
+    "sumber_nama": "ITIL Service Design - Service Level Management",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-017"
+  },
+  {
+    "id": 258,
+    "no": 258,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Change Enablement (Emergency Change)",
+    "soal": "Ditemukan celah keamanan kritis (zero-day) pada modul upload peta di server balai yang sedang dieksploitasi secara aktif. Tim infrastruktur harus segera menambal sistem tanpa menunggu jadwal rapat Change Advisory Board (CAB) mingguan. Jenis perubahan dalam ITIL tersebut adalah...",
+    "opsi": {
+      "A": "Standard Change",
+      "B": "Normal Change",
+      "C": "Emergency Change",
+      "D": "Latent Change",
+      "E": "Routine Configuration"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "ITIL membagi Change menjadi 3 jenis: Standard Change (berisiko rendah, rutin, pre-authorized seperti tambah akun standar), Normal Change (melalui evaluasi dan otorisasi CAB terjadwal), dan Emergency Change (mendesak untuk memulihkan insiden kritis atau celah keamanan aktif melalui otorisasi Emergency CAB / ECAB).",
+    "analisis_opsi": {
+      "A": "Standard Change hanya untuk perubahan berisiko rendah yang sudah memiliki persetujuan awal tetap.",
+      "B": "Normal Change mengikuti alur penjadwalan dan tinjauan CAB reguler.",
+      "C": "Tepat! Tambalan celah keamanan kritis yang dieksploitasi aktif memerlukan jalur cepat Emergency Change.",
+      "D": "Latent Change bukan istilah kategori change resmi di ITIL.",
+      "E": "Routine Configuration mengacu pada pemeliharaan rutin biasa."
+    },
+    "tips": "3 kategori Change ITIL: Standard (rutin pre-approved), Normal (butuh CAB), Emergency (kritis mendesak/ECAB).",
+    "sumber_nama": "ITIL 4 Change Enablement Practice",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-018"
+  },
+  {
+    "id": 259,
+    "no": 259,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Known Error Database (KEDB)",
+    "soal": "Setelah menemukan penyebab kemacetan layanan sinkronisasi data tetapi perbaikan permanen kode program baru bisa dirilis bulan depan, tim Problem Management mendokumentasikan akar penyebab dan langkah sementara (workaround) agar Service Desk dapat langsung menangani laporan serupa. Dokumen tersebut disimpan dalam...",
+    "opsi": {
+      "A": "Asset Purchase Ledger",
+      "B": "User Acceptance Script",
+      "C": "Access Control List (ACL)",
+      "D": "Known Error Database (KEDB)",
+      "E": "Disaster Recovery Roster"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Known Error Database (KEDB) menyimpan catatan 'Known Error' — yaitu problem yang telah diketahui akar penyebabnya beserta solusi sementara (workaround) sehingga Incident Management/Service Desk bisa memulihkan gangguan secara cepat.",
+    "analisis_opsi": {
+      "A": "Asset Purchase Ledger hanya mencatat pengadaan aset dan faktur pembelian.",
+      "B": "User Acceptance Script digunakan saat UAT sebelum peluncuran aplikasi.",
+      "C": "ACL mengatur daftar hak izin akses jaringan/sistem berkas.",
+      "D": "Tepat! KEDB merupakan basis pengetahuan resmi yang berisi akar penyebab teridentifikasi serta workaround.",
+      "E": "Disaster Recovery Roster berisi daftar kontak tim pemulihan bencana."
+    },
+    "tips": "Problem + Root Cause diketahui + Workaround = Known Error -> disimpan di KEDB.",
+    "sumber_nama": "ITIL Problem Management & Knowledge Management",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-019"
+  },
+  {
+    "id": 260,
+    "no": 260,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - CMDB & Configuration Item",
+    "soal": "Dalam ITIL Service Configuration Management, setiap komponen layanan seperti server basis data, router utama, lisensi aplikasi GIS, hingga dokumen SLA yang perlu dicatat atribut dan relasi ketergantungannya di dalam CMDB disebut...",
+    "opsi": {
+      "A": "Configuration Item (CI)",
+      "B": "Service Ticket",
+      "C": "Incident Record",
+      "D": "Sprint Backlog",
+      "E": "Firewall Rule"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Configuration Item (CI) adalah setiap komponen atau aset yang perlu dikelola demi menyampaikan suatu layanan TI, dicatat status, versi, dan keterkaitannya (dependency) di dalam Configuration Management Database (CMDB).",
+    "analisis_opsi": {
+      "A": "Tepat! Setiap aset/komponen terlacak di CMDB disebut Configuration Item (CI).",
+      "B": "Service Ticket adalah catatan pelaporan gangguan atau permintaan pengguna.",
+      "C": "Incident Record mendokumentasikan kronologi insiden tertentu.",
+      "D": "Sprint Backlog adalah daftar tugas pengembangan pada metodologi Scrum.",
+      "E": "Firewall Rule adalah aturan penyaringan paket lalu lintas jaringan."
+    },
+    "tips": "Isi CMDB (Configuration Management Database) adalah kumpulan Configuration Item (CI) beserta relasinya.",
+    "sumber_nama": "ITIL 4 Service Configuration Management",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-020"
+  },
+  {
+    "id": 261,
+    "no": 261,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Prioritas Insiden (Impact & Urgency)",
+    "soal": "Dalam mekanisme Service Desk untuk menetapkan prioritas penanganan tiket insiden ITIL, matriks prioritas ditentukan oleh kombinasi dua variabel utama yaitu...",
+    "opsi": {
+      "A": "Budget dan Resource",
+      "B": "Impact dan Urgency",
+      "C": "Complexity dan Age",
+      "D": "Cost dan Bandwidth",
+      "E": "Hardware dan Software"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Prioritas insiden dalam ITIL dihitung berdasarkan matriks Impact (seberapa luas dampak kerusakan terhadap proses bisnis/jumlah pengguna) dikombinasikan dengan Urgency (seberapa cepat organisasi membutuhkan pemulihan tersebut).",
+    "analisis_opsi": {
+      "A": "Budget dan Resource berkaitan dengan manajemen anggaran/kapasitas proyek.",
+      "B": "Tepat! Priority = f(Impact, Urgency) adalah rumus standar penetapan prioritas tiket ITIL.",
+      "C": "Kompleksitas dan umur tiket tidak menjadi penentu prioritas awal saat tiket masuk.",
+      "D": "Biaya dan bandwidth adalah atribut teknis kapasitas, bukan matriks prioritas tiket.",
+      "E": "Kategori aset bukan matriks penentu urgensi prioritas."
+    },
+    "tips": "Rumus wajib ITIL: Priority ditentukan dari Impact (luas dampak) × Urgency (tingkat kedaruratan waktu).",
+    "sumber_nama": "ITIL Incident Management - Prioritization Matrix",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-021"
+  },
+  {
+    "id": 262,
+    "no": 262,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - ITIL 4 Four Dimensions",
+    "soal": "Kerangka ITIL 4 menekankan bahwa penciptaan nilai layanan TI harus mempertimbangkan Empat Dimensi Manajemen Layanan (Four Dimensions of Service Management) secara seimbang, yaitu...",
+    "opsi": {
+      "A": "Hardware, Software, Network, dan Database",
+      "B": "Confidentiality, Integrity, Availability, dan Accountability",
+      "C": "Plan, Do, Check, dan Act",
+      "D": "Organizations & People, Information & Technology, Partners & Suppliers, serta Value Streams & Processes",
+      "E": "Strategy, Design, Transition, dan Operation"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Empat Dimensi ITIL 4 (Four Dimensions): (1) Organizations and People, (2) Information and Technology, (3) Partners and Suppliers, dan (4) Value Streams and Processes. Keempatnya dipengaruhi faktor eksternal PESTLE.",
+    "analisis_opsi": {
+      "A": "Itu adalah lapisan komponen teknis infrastruktur semata.",
+      "B": "CIA + Accountability adalah konsep keamanan informasi.",
+      "C": "PDCA adalah siklus perbaikan mutu Deming/ISO.",
+      "D": "Tepat! Keempat dimensi ini merupakan pilar resmi ITIL 4.",
+      "E": "Strategy, Design, Transition, Operation (+CSI) adalah 5 tahapan siklus hidup ITIL v3."
+    },
+    "tips": "Hafalkan 4 Dimensi ITIL 4: People/Org, Info/Tech, Partners/Suppliers, Value Streams/Processes.",
+    "sumber_nama": "AXELOS ITIL 4 Foundation - The Four Dimensions",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-022"
+  },
+  {
+    "id": 263,
+    "no": 263,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Service Desk Single Point of Contact",
+    "soal": "Fungsi utama Service Desk sebagai Single Point of Contact (SPOC) dalam struktur layanan TI instansi adalah...",
+    "opsi": {
+      "A": "Menjadi titik kontak tunggal penerimaan, pencatatan, triase awal, komunikasi status, dan eskalasi insiden maupun permintaan layanan pengguna",
+      "B": "Menulis seluruh kode program aplikasi baru dari awal sampai akhir",
+      "C": "Melakukan audit kepatuhan hukum anggaran pengadaan barang dan jasa",
+      "D": "Menggantikan peran kepala balai dalam menandatangani kontrak pengadaan ISP",
+      "E": "Menghapus seluruh log insiden lama setiap hari agar disk server kosong"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Service Desk berfungsi sebagai Single Point of Contact (SPOC) antara penyedia layanan TI dan pengguna untuk menangani insiden, service request, komunikasi informasi pemeliharaan, serta eskalasi ke tim pendukung Tier 2/Tier 3.",
+    "analisis_opsi": {
+      "A": "Tepat! SPOC mencatat tiket, menyelesaikan gangguan tingkat pertama (FCR), serta mengelola komunikasi eskalasi.",
+      "B": "Pengembangan aplikasi adalah peran tim Software Engineering / Developer, bukan Service Desk.",
+      "C": "Audit pengadaan hukum bukan peran Service Desk.",
+      "D": "Penandatanganan kontrak berada pada pejabat pembuat komitmen/kepala unit.",
+      "E": "Menghapus log insiden merusak audit trail dan KEDB."
+    },
+    "tips": "SPOC (Single Point of Contact) = satu pintu masuk resmi agar pengguna tidak bingung menghubungi staf secara acak.",
+    "sumber_nama": "ITIL 4 Service Desk Practice",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-023"
+  },
+  {
+    "id": 264,
+    "no": 264,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Continual Improvement Model",
+    "soal": "Dalam siklus ITIL Continual Improvement, setelah menanyakan 'Where are we now?' (pengukuran kondisi saat ini) dan 'Where do we want to be?' (target terukur), langkah logis berikutnya adalah...",
+    "opsi": {
+      "A": "Langsung menutup proyek perbaikan tanpa evaluasi",
+      "B": "Merumuskan rencana aksi 'How do we get there?' diikuti eksekusi 'Take action'",
+      "C": "Mengubah visi organisasi dari awal sebelum analisis selesai",
+      "D": "Membubarkan tim Service Desk agar anggaran menyusut",
+      "E": "Menyembunyikan laporan keluhan pengguna dari manajemen"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Alur 7 langkah ITIL Continual Improvement Model: (1) What is the vision? -> (2) Where are we now? -> (3) Where do we want to be? -> (4) How do we get there? -> (5) Take action -> (6) Did we get there? -> (7) How do we keep the momentum going?",
+    "analisis_opsi": {
+      "A": "Menutup proyek sebelum ada rencana aksi tidak menghasilkan perbaikan layanan.",
+      "B": "Tepat! Setelah tahu posisi awal dan target, langkah berikutnya menyusun rencana perbaikan dan mengeksekusinya.",
+      "C": "Mengubah visi tanpa alasan memutus kesinambungan perbaikan.",
+      "D": "Menghilangkan Service Desk memperburuk kualitas dukungan pengguna.",
+      "E": "Menyembunyikan keluhan melanggar transparansi evaluasi layanan."
+    },
+    "tips": "Ingat alur tanya ITIL Continual Improvement: Vision -> Now -> Want to be -> How get there -> Action -> Did we get there -> Momentum.",
+    "sumber_nama": "ITIL 4 Continual Improvement Practice",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-024"
+  },
+  {
+    "id": 265,
+    "no": 265,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Service Catalog Management",
+    "soal": "Informasi layanan TI apa saja yang aktif tersedia saat ini bagi pegawai dan unit pengguna lengkap dengan deskripsi cara pengajuan, hak akses, dan target SLA dicatat dalam...",
+    "opsi": {
+      "A": "Service Pipeline",
+      "B": "Retired Services Archive",
+      "C": "Service Catalog",
+      "D": "Network Topology Map",
+      "E": "Vulnerability Scanner Report"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam ITIL Service Portfolio, layanan terbagi menjadi Service Pipeline (layanan yang masih direncanakan/dikembangkan), Service Catalog (layanan yang aktif beroperasi dan terlihat oleh pengguna), dan Retired Services (layanan yang sudah dihentikan).",
+    "analisis_opsi": {
+      "A": "Service Pipeline berisi layanan masa depan yang masih dalam tahap rancangan/pembangunan.",
+      "B": "Retired Services berisi layanan lama yang sudah dinonaktifkan.",
+      "C": "Tepat! Service Catalog adalah daftar resmi layanan TI yang aktif tersedia untuk dikonsumsi pengguna.",
+      "D": "Network Topology Map menggambarkan skema konektivitas perangkat jaringan.",
+      "E": "Vulnerability report memuat temuan celah keamanan."
+    },
+    "tips": "Service Portfolio = Pipeline (akan datang) + Catalog (aktif dipakai sekarang) + Retired (dihentikan).",
+    "sumber_nama": "ITIL Service Portfolio & Service Catalog Management",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-025"
+  },
+  {
+    "id": 266,
+    "no": 266,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Capacity & Performance Management",
+    "soal": "Mendekati masa pengumpulan data serentak akhir tahun, Pranata Komputer memantau tren pertumbuhan CPU, RAM, disk IOPS, serta waktu respon kueri dari bulan-bulan sebelumnya untuk menentukan kapan perlu melakukan penambahan kapasitas server sebelum sistem melambat. Aktivitas ini termasuk...",
+    "opsi": {
+      "A": "Availability Management",
+      "B": "Supplier Management",
+      "C": "Capacity and Performance Management",
+      "D": "Release Management",
+      "E": "Physical Security Audit"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Capacity and Performance Management memastikan kapasitas infrastruktur TI dan sumber daya komputasi mencukupi permintaan beban kerja saat ini dan proyeksi masa depan secara hemat biaya dengan kinerja sesuai SLA.",
+    "analisis_opsi": {
+      "A": "Availability Management berfokus pada ketersediaan layanan (MTBF/MTTR/uptime), meski saling terkait.",
+      "B": "Supplier Management mengelola kinerja vendor eksternal.",
+      "C": "Tepat! Peramalan pertumbuhan beban dan penyediaan kapasitas CPU/RAM/storage tepat waktu adalah inti Capacity Management.",
+      "D": "Release Management menangani penjadwalan rilis aplikasi ke produksi.",
+      "E": "Physical Security Audit mengevaluasi pengendalian fisik ruangan."
+    },
+    "tips": "Fokus pada CPU/RAM/Storage/Bandwidth growth dan load forecasting = Capacity and Performance Management.",
+    "sumber_nama": "ITIL 4 Capacity and Performance Management",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-026"
+  },
+  {
+    "id": 267,
+    "no": 267,
+    "kategori": "SKB",
+    "subkategori": "Manajemen Layanan TI - Metrik Availability (MTTR & MTBF)",
+    "soal": "Sebuah sistem server geospasial harus dapat beroperasi dengan keandalan tinggi. Apabila server mengalami gangguan dan pulih kembali, metrik rata-rata waktu yang dibutuhkan sejak gangguan terjadi hingga layanan kembali normal disebut...",
+    "opsi": {
+      "A": "MTBF (Mean Time Between Failures)",
+      "B": "MTTR (Mean Time To Restore / Repair)",
+      "C": "RPO (Recovery Point Objective)",
+      "D": "TTF (Time To First Byte)",
+      "E": "Latency Round-Trip Time"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam metrik keandalan layanan TI: MTBF mengukur rata-rata selang waktu sistem beroperasi normal sebelum gagal lagi (keandalan), sedangkan MTTR (Mean Time To Restore/Repair) mengukur rata-rata waktu pemulihan sejak gangguan terjadi hingga layanan normal kembali.",
+    "analisis_opsi": {
+      "A": "MTBF mengukur durasi rata-rata antar-kegagalan (semakin besar semakin andal).",
+      "B": "Tepat! MTTR adalah rata-rata waktu pemulihan ketika terjadi gangguan (semakin kecil semakin tangkas).",
+      "C": "RPO adalah batas toleransi maksimum kehilangan data (usia backup terakhir) saat bencana.",
+      "D": "TTFB mengukur respon paket byte pertama protokol HTTP.",
+      "E": "RTT mengukur waktu tempuh paket bolak-balik jaringan."
+    },
+    "tips": "MTBF = Between Failures (jarak antar kerusakan -> harus tinggi). MTTR = To Repair/Restore (lama perbaikan -> harus rendah).",
+    "sumber_nama": "ITIL Availability Management Metrics",
+    "sumber_url": "https://www.axelos.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-027"
+  },
+  {
+    "id": 268,
+    "no": 268,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Normalisasi Basis Data (2NF & 3NF)",
+    "soal": "Sebuah tabel `DetilIrigasi(id_proyek, id_saluran, nama_saluran, id_desa, nama_desa)` memiliki Primary Key komposit `(id_proyek, id_saluran)`. Diketahui `nama_saluran` hanya bergantung pada `id_saluran`, sedangkan `nama_desa` bergantung pada `id_desa` (bukan langsung pada Primary Key). Pelanggaran bentuk normal yang terjadi secara berturut-turut adalah...",
+    "opsi": {
+      "A": "Pelanggaran 1NF karena atribut tidak atomik, dan 4NF karena ketergantungan bernilai ganda",
+      "B": "Pelanggaran 3NF saja karena seluruh kolom sudah bergantung pada kunci komposit",
+      "C": "Pelanggaran 2NF karena ketergantungan parsial (nama_saluran -> id_saluran), dan pelanggaran 3NF karena ketergantungan transitif (PK -> id_desa -> nama_desa)",
+      "D": "Tabel sudah memenuhi BCNF sehingga tidak memerlukan dekomposisi",
+      "E": "Pelanggaran 1NF karena terdapat dua kolom identitas dalam satu tabel"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "1) 1NF syaratnya nilai kolom atomik. 2) 2NF mensyaratkan tidak ada Partial Dependency (atribut non-kunci bergantung pada SEBAGIAN dari Composite Primary Key — disini `nama_saluran` hanya bergantung pada `id_saluran`). 3) 3NF mensyaratkan tidak ada Transitive Dependency (atribut non-kunci bergantung pada atribut non-kunci lain — di sini `nama_desa` bergantung pada `id_desa`).",
+    "analisis_opsi": {
+      "A": "Seluruh nilai atribut bersifat tunggal (atomik) dan tidak ada multi-valued dependency 4NF.",
+      "B": "Keliru, `nama_saluran` tidak bergantung penuh pada `(id_proyek, id_saluran)`.",
+      "C": "Tepat! Ada Partial Dependency (pelanggaran 2NF) dan Transitive Dependency (pelanggaran 3NF).",
+      "D": "Keliru, tabel tersebut masih mengandung anomali insert, update, dan delete.",
+      "E": "Memiliki dua kolom ID tidak otomatis melanggar 1NF sepanjang nilainya atomik."
+    },
+    "tips": "Ciri khas soal normalisasi: bergantung pada SEBAGIAN PK komposit = langgar 2NF; non-PK -> non-PK = langgar 3NF.",
+    "sumber_nama": "Connolly & Begg - Database Systems (Normalization 1NF–BCNF)",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-028"
+  },
+  {
+    "id": 269,
+    "no": 269,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - SQL SELECT, GROUP BY, & HAVING",
+    "soal": "Pada PostgreSQL/MySQL terdapat tabel `monitoring_irigasi(id, kabupaten, kondisi, debit_liter)`. Query mana yang paling tepat untuk menampilkan nama kabupaten yang memiliki rata-rata debit lebih dari 50 liter/detik hanya untuk saluran berkondisi 'BAIK'?",
+    "opsi": {
+      "A": "SELECT kabupaten, AVG(debit_liter) FROM monitoring_irigasi WHERE kondisi = 'BAIK' GROUP BY kabupaten HAVING AVG(debit_liter) > 50;",
+      "B": "SELECT kabupaten, AVG(debit_liter) FROM monitoring_irigasi GROUP BY kabupaten WHERE kondisi = 'BAIK' HAVING AVG(debit_liter) > 50;",
+      "C": "SELECT kabupaten, AVG(debit_liter) FROM monitoring_irigasi WHERE AVG(debit_liter) > 50 AND kondisi = 'BAIK' GROUP BY kabupaten;",
+      "D": "SELECT kabupaten, AVG(debit_liter) FROM monitoring_irigasi HAVING kondisi = 'BAIK' AND AVG(debit_liter) > 50 GROUP BY kabupaten;",
+      "E": "SELECT kabupaten FROM monitoring_irigasi GROUP BY debit_liter > 50 WHERE kondisi = 'BAIK';"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Urutan sintaks dan eksekusi logis SQL: `FROM` -> `WHERE` (filter baris mentah sebelum pengelompokan, tidak boleh memakai fungsi agregat `AVG`) -> `GROUP BY` -> `HAVING` (filter hasil agregasi per kelompok) -> `SELECT` -> `ORDER BY`.",
+    "analisis_opsi": {
+      "A": "Tepat! `WHERE` menyaring baris `kondisi = 'BAIK'` dahulu, baru `GROUP BY kabupaten` dan disaring agregatnya lewat `HAVING AVG(debit_liter) > 50`.",
+      "B": "Salah urutan sintaks: `WHERE` harus selalu diletakkan sebelum `GROUP BY`.",
+      "C": "Salah, klausa `WHERE` tidak diizinkan memuat fungsi agregat seperti `AVG()`.",
+      "D": "Salah, `HAVING` ditempatkan setelah `GROUP BY` dan memfilter kelompok agregat.",
+      "E": "Salah sintaks `GROUP BY` tidak menggunakan ekspresi kondisi perbandingan sebagai klausa utama filter."
+    },
+    "tips": "Urutan SQL: SELECT -> FROM -> WHERE (baris mentah) -> GROUP BY -> HAVING (hasil agregat) -> ORDER BY.",
+    "sumber_nama": "ISO/IEC 9075 SQL Standard Documentation",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-029"
+  },
+  {
+    "id": 270,
+    "no": 270,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - SQL JOIN Types",
+    "soal": "Sebuah tabel `balai_wilayah` berisi daftar seluruh wilayah kerja di Jawa Barat, dan tabel `kegiatan_sid` berisi daftar proyek SID tahun 2026 (tidak semua wilayah memiliki kegiatan). Untuk menampilkan SELURUH baris `balai_wilayah` beserta proyek SID jika ada (dan NULL jika belum ada proyek), jenis join yang digunakan adalah...",
+    "opsi": {
+      "A": "INNER JOIN",
+      "B": "RIGHT JOIN (dari balai_wilayah ke kegiatan_sid)",
+      "C": "CROSS JOIN",
+      "D": "LEFT JOIN (dari balai_wilayah ke kegiatan_sid)",
+      "E": "NATURAL ANTI JOIN"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "`LEFT JOIN` (Left Outer Join) mempertahankan seluruh baris dari tabel kiri (`balai_wilayah`) beserta baris yang cocok di tabel kanan (`kegiatan_sid`); bila tidak ada padanan di kanan, kolom tabel kanan diisi `NULL`.",
+    "analisis_opsi": {
+      "A": "`INNER JOIN` hanya menampilkan wilayah yang sudah memiliki pasangan di `kegiatan_sid` (wilayah kosong hilang).",
+      "B": "`RIGHT JOIN` dari `balai_wilayah` ke `kegiatan_sid` akan mempertahankan tabel kanan, bukan seluruh wilayah.",
+      "C": "`CROSS JOIN` menghasilkan perkalian Cartesian seluruh kombinasi baris.",
+      "D": "Tepat! `LEFT JOIN` memastikan seluruh wilayah di tabel kiri tetap tampil meskipun belum ada proyek.",
+      "E": "Bukan sintaks join standar SQL."
+    },
+    "tips": "Ingin semua data tabel pertama tetap muncul meski belum berpasangan? Selalu pakai `LEFT JOIN`.",
+    "sumber_nama": "Relational Algebra & SQL Join Standard",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-030"
+  },
+  {
+    "id": 271,
+    "no": 271,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Properti Transaksi ACID",
+    "soal": "Saat aplikasi mencatat transfer alokasi air dan pembaruan saldo kuota antar-petak irigasi, listrik server tiba-tiba padam di tengah transaksi setelah pengurangan saldo petak A sebelum penambahan saldo petak B selesai. Mekanisme DBMS yang memastikan seluruh perubahan dibatalkan (rollback) agar tidak ada data setengah jadi adalah sifat...",
+    "opsi": {
+      "A": "Isolation",
+      "B": "Replication",
+      "C": "Normalization",
+      "D": "Sharding",
+      "E": "Atomicity"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam properti ACID transaksi basis data: Atomicity menjamin prinsip 'all-or-nothing' (transaksi berhasil seluruhnya atau di-rollback batal seluruhnya jika gagal di tengah jalan). Consistency menjaga validitas aturan/constraint, Isolation memisahkan transaksi konkuren, Durability memastikan data permanen setelah commit.",
+    "analisis_opsi": {
+      "A": "Isolation mengatur agar transaksi paralel tidak saling mengintervensi pembacaan data sementara.",
+      "B": "Replication adalah penyalinan data ke server cadangan.",
+      "C": "Normalization adalah teknik perancangan struktur tabel untuk menghindari redundansi.",
+      "D": "Sharding adalah pemecahan partisi data secara horizontal lintas beberapa node server.",
+      "E": "Tepat! Atomicity (All-or-Nothing) mencegah terjadinya kondisi setengah selesai saat kegagalan sistem."
+    },
+    "tips": "ACID: A = Atomicity (semua atau batal total), C = Consistency (constraint terjaga), I = Isolation (konkurensi), D = Durability (awet pasca-commit).",
+    "sumber_nama": "Silberschatz - Database System Concepts (Transaction Management)",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-031"
+  },
+  {
+    "id": 272,
+    "no": 272,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Satu Data Indonesia (Perpres 39/2019)",
+    "soal": "Berdasarkan Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia, instansi pusat atau unit pengelola data yang bertugas mengumpulkan, memeriksa kesesuaian data terhadap prinsip Satu Data, serta mengelola data yang disampaikan oleh Produsen Data di tingkat kementerian/lembaga adalah...",
+    "opsi": {
+      "A": "Dewan Pengarah",
+      "B": "Walidata",
+      "C": "Pembina Data",
+      "D": "Pengguna Data",
+      "E": "Vendor Aplikasi"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Struktur penyelenggara Satu Data Indonesia (Perpres 39/2019): Pembina Data (BPS untuk data statistik, BIG untuk data geospasial, Kemenkeu untuk keuangan), Walidata (unit kerja di instansi pusat/daerah seperti Pusdatin Kementan yang memeriksa, mengelola, dan menyebarluaskan data dari Produsen Data), serta Produsen Data (unit kerja penghasil data seperti Ditjen LIP/BPLIP).",
+    "analisis_opsi": {
+      "A": "Dewan Pengarah menetapkan kebijakan strategis Satu Data tingkat nasional.",
+      "B": "Tepat! Walidata bertugas memeriksa kesesuaian standar/metadata dan mengelola penyebarluasan data dari Produsen Data.",
+      "C": "Pembina Data dijabat oleh instansi pembina nasional (BPS, BIG, Kemenkeu).",
+      "D": "Pengguna Data adalah pihak yang memanfaatkan data melalui portal Satu Data.",
+      "E": "Vendor Aplikasi bukan entitas kelembagaan Satu Data Indonesia."
+    },
+    "tips": "Ingat 3 peran Satu Data Indonesia: Pembina (BPS/BIG/Kemenkeu), Walidata (Pusdatin/Diskominfo pengelola & kurator), Produsen (unit teknis penghasil data).",
+    "sumber_nama": "Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-032"
+  },
+  {
+    "id": 273,
+    "no": 273,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Pembina Data Geospasial Nasional",
+    "soal": "Dalam penyelenggaraan Satu Data Indonesia, ketika Balai Pengelolaan Lahan dan Irigasi Pertanian menyusun peta jaringan irigasi tersier nasional agar sesuai standar metadata dan kode referensi geospasial, instansi yang bertindak sebagai Pembina Data Geospasial tingkat pusat adalah...",
+    "opsi": {
+      "A": "Badan Informasi Geospasial (BIG)",
+      "B": "Badan Pusat Statistik (BPS)",
+      "C": "Badan Siber dan Sandi Negara (BSSN)",
+      "D": "Kementerian Keuangan",
+      "E": "Arsip Nasional Republik Indonesia (ANRI)"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Sesuai Perpres No. 39 Tahun 2019 Pasal 13, Pembina Data tingkat pusat terdiri atas: BPS sebagai Pembina Data Statistik, BIG (Badan Informasi Geospasial) sebagai Pembina Data Geospasial, dan Kementerian Keuangan sebagai Pembina Data Keuangan Negara.",
+    "analisis_opsi": {
+      "A": "Tepat! BIG menetapkan standar data, metadata, dan interoperabilitas data geospasial nasional.",
+      "B": "BPS bertindak sebagai Pembina Data Statistik nasional, bukan geospasial.",
+      "C": "BSSN berwenang dalam keamanan siber dan persandian.",
+      "D": "Kemenkeu berperan sebagai Pembina Data Keuangan Negara.",
+      "E": "ANRI membina kearsipan nasional (termasuk SRIKANDI)."
+    },
+    "tips": "Pembina Data Pusat: Statistik = BPS | Geospasial = BIG | Keuangan Negara = Kemenkeu.",
+    "sumber_nama": "Perpres No. 39 Tahun 2019 Pasal 13 & UU No. 4 Tahun 2011 IG",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-033"
+  },
+  {
+    "id": 274,
+    "no": 274,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Data Spasial & CRS (WGS 84 vs UTM)",
+    "soal": "Dalam pengolahan data geospasial di QGIS/PostGIS untuk wilayah Bandung (sekitar 107,6° BT, 6,9° LS), untuk menyimpan koordinat garis lintang dan bujur global berbasis derajat digunakan EPSG:4326 (WGS 84). Namun saat Pranata Komputer harus menghitung panjang saluran irigasi dalam satuan meter dan luas sawah dalam hektar secara presisi, sistem koordinat yang tepat digunakan untuk transformasi adalah...",
+    "opsi": {
+      "A": "Geographic Coordinate System WGS 84 dalam radian langsung",
+      "B": "Koordinat lokal tanpa datum geodetik",
+      "C": "Format warna CMYK 32-bit",
+      "D": "Skema XML non-spasial",
+      "E": "Projected Coordinate System seperti UTM Zona 48S (EPSG:32748) dalam satuan meter"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "EPSG:4326 (WGS 84) adalah Geographic Coordinate System berbasis derajat lintang/bujur, sehingga tidak langsung akurat untuk perhitungan jarak/luas metrik. Wilayah Jawa Barat / Bandung (~102°–108° BT, Lintang Selatan) berada di zona proyeksi UTM Zone 48S (EPSG:32748) yang bersatuan meter sehingga akurat untuk pengukuran panjang saluran dan luas lahan.",
+    "analisis_opsi": {
+      "A": "Menghitung panjang langsung di sistem geografis derajat menghasilkan bias distorsi lintang.",
+      "B": "Koordinat tanpa datum geodetik tidak dapat dipadukan antar peta resmi (One Map Policy).",
+      "C": "CMYK adalah ruang warna pencetakan grafis.",
+      "D": "XML bukan sistem referensi koordinat geospasial.",
+      "E": "Tepat! Projected CRS (seperti UTM 48S / EPSG:32748 untuk Bandung) menggunakan unit meter sehingga akurat menghitung panjang & luas."
+    },
+    "tips": "Lat/Long global = Geographic (EPSG:4326, derajat). Hitung panjang/luas (m/ha) = Projected CRS (UTM, meter).",
+    "sumber_nama": "OGC Simple Features & PostGIS Spatial Reference Systems",
+    "sumber_url": "https://postgis.net",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-034"
+  },
+  {
+    "id": 275,
+    "no": 275,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Indeks Spasial & OGC Web Services",
+    "soal": "Untuk mempercepat kueri interseksi poligon petak sawah dengan garis irigasi pada PostgreSQL/PostGIS berjumlah jutaan fitur, serta menyajikan peta tersebut sebagai fitur vektor yang dapat diedit di aplikasi WebGIS klien, kombinasi indeks dan standar layanan OGC yang tepat adalah...",
+    "opsi": {
+      "A": "Hash Index dan protokol FTP",
+      "B": "Full-Text Index dan layanan SMTP",
+      "C": "GiST (R-Tree) Spatial Index dan layanan WFS (Web Feature Service)",
+      "D": "Bitmap Index dan layanan POP3",
+      "E": "Tanpa indeks dengan protokol Telnet"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "PostGIS menggunakan indeks spasial GiST (Generalized Search Tree, berbasis R-Tree bounding box) untuk mempercepat operasi geometri seperti `ST_Intersects`. Untuk menyajikan data VEKTOR mentah (titik, garis, poligon + atribut) melalui HTTP dipakai OGC WFS (Web Feature Service), sedangkan WMS menyajikan gambar raster ter-render.",
+    "analisis_opsi": {
+      "A": "Hash index hanya mendukung kesamaan nilai tepat (`=`), bukan interseksi geometri.",
+      "B": "SMTP adalah protokol pengiriman email.",
+      "C": "Tepat! Indeks GiST mempercepat kueri spasial dan WFS menyajikan data fitur vektor lewat API.",
+      "D": "POP3 adalah protokol pengambilan email.",
+      "E": "Tanpa indeks spasial kueri menjadi full-table scan yang sangat lambat."
+    },
+    "tips": "Bedakan OGC Web Service: WMS = gambar peta (Map/Image), WFS = data vektor & atribut (Feature), WCS = data raster ilmiah (Coverage).",
+    "sumber_nama": "Open Geospatial Consortium (OGC) & PostGIS GiST Indexing",
+    "sumber_url": "https://www.ogc.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-035"
+  },
+  {
+    "id": 276,
+    "no": 276,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - OLTP vs OLAP & Star Schema",
+    "soal": "Sebuah instansi memisahkan sistem basis data operasional pencatatan transaksi harian yang ternormalisasi tinggi (3NF) dengan basis data analitik historis untuk dashboard pimpinan berbasis skema bintang (Star Schema). Tabel pusat yang menyimpan angka terukur seperti volume air tersalur dan biaya perbaikan serta merujuk ke banyak tabel dimensi disebut...",
+    "opsi": {
+      "A": "Dimension Table",
+      "B": "Staging Queue",
+      "C": "Fact Table",
+      "D": "Lookup Temporary View",
+      "E": "Audit Trigger Table"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam pemodelan Data Warehouse (Star Schema / Snowflake Schema), Fact Table berada di pusat bintang untuk menyimpan metrik kuantitatif terukur (misal debit air, anggaran, luas tanam) serta foreign key ke seluruh Dimension Table (Waktu, Lokasi, Balai, Jenis Saluran).",
+    "analisis_opsi": {
+      "A": "Dimension Table menyimpan atribut deskriptif konteks (kapan, di mana, siapa).",
+      "B": "Staging adalah area sementara saat proses ETL.",
+      "C": "Tepat! Fact Table menyimpan nilai ukuran numerik bisnis dan kunci asing menuju tabel dimensi.",
+      "D": "Temporary view tidak menjadi pusat skema bintang analitik.",
+      "E": "Audit trigger menyimpan riwayat log perubahan."
+    },
+    "tips": "Star Schema DW: Fact Table (tengah, angka/metrik terukur + FK) dikelilingi Dimension Table (deskriptif konteks).",
+    "sumber_nama": "Kimball Dimensional Modeling - Star Schema & Data Warehouse",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-036"
+  },
+  {
+    "id": 277,
+    "no": 277,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - DDL vs DML vs DCL vs TCL",
+    "soal": "Dalam klasifikasi perintah SQL standar, pasangan perintah yang seluruhnya termasuk kategori Data Definition Language (DDL) adalah...",
+    "opsi": {
+      "A": "SELECT, INSERT, UPDATE, DELETE",
+      "B": "UNION, INTERSECT, EXCEPT",
+      "C": "GRANT, REVOKE",
+      "D": "COMMIT, ROLLBACK, SAVEPOINT",
+      "E": "CREATE, ALTER, DROP, TRUNCATE"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Kelompok SQL: DDL (mendefinisikan/mengubah struktur objek DB: CREATE, ALTER, DROP, TRUNCATE), DML (memanipulasi isi data: SELECT, INSERT, UPDATE, DELETE), DCL (mengatur hak akses: GRANT, REVOKE), dan TCL (mengendalikan transaksi: COMMIT, ROLLBACK, SAVEPOINT).",
+    "analisis_opsi": {
+      "A": "Kelompok DML (Data Manipulation Language).",
+      "B": "Operator himpunan pada kueri DML SELECT.",
+      "C": "Kelompok DCL (Data Control Language).",
+      "D": "Kelompok TCL (Transaction Control Language).",
+      "E": "Tepat! CREATE, ALTER, DROP, dan TRUNCATE memanipulasi struktur skema/tabel sehingga termasuk DDL."
+    },
+    "tips": "Hafal cepat SQL: DDL = struktur objek (CREATE/ALTER/DROP/TRUNCATE); DML = isi baris; DCL = hak akses; TCL = transaksi.",
+    "sumber_nama": "ISO/IEC 9075 SQL Classification",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-037"
+  },
+  {
+    "id": 278,
+    "no": 278,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Perbedaan DELETE vs TRUNCATE vs DROP",
+    "soal": "Pranata Komputer ingin mengosongkan seluruh baris pada tabel staging sementara tanpa menghapus struktur kolom tabel tersebut, dengan proses eksekusi secepat mungkin tanpa pencatatan penghapusan baris satu per satu dan langsung me-reset alokasi ruang. Perintah yang paling sesuai adalah...",
+    "opsi": {
+      "A": "DELETE FROM staging_lahan;",
+      "B": "TRUNCATE TABLE staging_lahan;",
+      "C": "DROP TABLE staging_lahan;",
+      "D": "ALTER TABLE staging_lahan DISABLE;",
+      "E": "UPDATE staging_lahan SET id = NULL;"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "`TRUNCATE TABLE` menghapus seluruh isi baris tabel dengan mendekonsolidasikan/deallocating halaman data secara massal (sangat cepat dan minim log dibanding `DELETE`), sambil mempertahankan definisi struktur, indeks, dan kolom tabel (berbeda dengan `DROP TABLE` yang menghapus tabel seutuhnya).",
+    "analisis_opsi": {
+      "A": "`DELETE` menghapus baris satu per satu dan mencatat setiap baris di transaction log sehingga lebih lambat untuk jutaan baris.",
+      "B": "Tepat! `TRUNCATE` mengosongkan isi baris secara cepat sekaligus mempertahankan struktur tabel.",
+      "C": "`DROP TABLE` menghapus tabel beserta definisi struktur dan indeksnya secara permanen.",
+      "D": "Bukan perintah pengosongan tabel SQL standar.",
+      "E": "Mengubah ID menjadi NULL bukan mengosongkan tabel dan akan melanggar Primary Key."
+    },
+    "tips": "DELETE = hapus bersyarat per baris (lambat, bisa WHERE); TRUNCATE = kosongkan seluruh isi cepat, struktur utuh; DROP = hapus tabel total.",
+    "sumber_nama": "PostgreSQL / MySQL Official SQL Reference",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-038"
+  },
+  {
+    "id": 279,
+    "no": 279,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Data Anomaly & Redundansi",
+    "soal": "Pada tabel yang belum dinormalisasi, informasi alamat kantor balai ditulis berulang pada ribuan baris transaksi kegiatan. Jika kantor balai berpindah alamat namun hanya 800 baris yang ikut diperbarui, ketidakonsistenan data yang muncul tersebut dikenal sebagai...",
+    "opsi": {
+      "A": "Update (Modification) Anomaly",
+      "B": "Insertion Anomaly",
+      "C": "Deletion Anomaly",
+      "D": "Referential Integrity Cascade",
+      "E": "Concurrency Deadlock"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Tiga anomali akibat desain tabel buruk/redundan: (1) Insertion Anomaly: tidak bisa menambah data entitas tanpa data entitas lain; (2) Update Anomaly: perubahan satu fakta menuntut pembaruan di banyak baris sehingga berisiko tidak konsisten jika sebagian terlewat; (3) Deletion Anomaly: menghapus satu baris ikut memusnahkan fakta penting entitas lain.",
+    "analisis_opsi": {
+      "A": "Tepat! Pembaruan parsial pada data redundan menyebabkan data saling bertentangan (Update Anomaly).",
+      "B": "Insertion anomaly terjadi saat gagal menyisipkan data baru akibat ketergantungan kolom yang belum ada.",
+      "C": "Deletion anomaly terjadi saat penghapusan baris ikut menghilangkan entitas induk terakhir.",
+      "D": "Referential integrity menjaga konsistensi Foreign Key.",
+      "E": "Deadlock terjadi saat dua transaksi saling mengunci menunggu lock."
+    },
+    "tips": "Redundansi gagal diperbarui menyeluruh = Update Anomaly; tidak bisa insert = Insertion; hapus data ikut hilangkan fakta lain = Deletion.",
+    "sumber_nama": "Elmasri & Navathe - Fundamentals of Database Systems",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-039"
+  },
+  {
+    "id": 280,
+    "no": 280,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - SQL Injection Prevention",
+    "soal": "Salah satu kerentanan paling sering ditemukan saat pemeriksaan aplikasi berbasis basis data adalah penyisipan perintah SQL berbahaya melalui form input pencarian. Mekanisme pencegahan paling mendasar di sisi kode backend adalah...",
+    "opsi": {
+      "A": "Menyembunyikan kotak input pencarian dengan CSS display:none",
+      "B": "Menggunakan Parameterized Queries (Prepared Statements) agar input diperlakukan murni sebagai nilai literal",
+      "C": "Mengganti nama tabel database menggunakan huruf acak",
+      "D": "Menonaktifkan autentikasi login pada halaman portal",
+      "E": "Mengandalkan validasi JavaScript di browser saja tanpa cek server"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Prepared Statements (Parameterized Queries) memisahkan struktur perintah SQL yang sudah dikompilasi oleh DBMS dengan parameter input pengguna, sehingga karakter petik maupun sintaks SQL di input tidak pernah dieksekusi sebagai kode SQL.",
+    "analisis_opsi": {
+      "A": "Validasi/penyembunyian UI mudah dilewati memakai curl atau Postman.",
+      "B": "Tepat! Prepared Statements / Parameterized Queries adalah pertahanan utama terhadap SQL Injection.",
+      "C": "Security through obscurity tidak menghentikan injeksi kueri ketika celah tetap ada.",
+      "D": "Menonaktifkan login memperparah kerentanan akses.",
+      "E": "Validasi sisi klien tidak melindungi endpoint API dari request langsung."
+    },
+    "tips": "Obat paling ampuh SQL Injection = Prepared Statements / Parameterized Queries di sisi server.",
+    "sumber_nama": "OWASP SQL Injection Prevention Cheat Sheet",
+    "sumber_url": "https://cheatsheetseries.owasp.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-040"
+  },
+  {
+    "id": 281,
+    "no": 281,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - SQL Window Function (RANK vs DENSE_RANK)",
+    "soal": "Terdapat skor kinerja lima wilayah irigasi: 95, 95, 90, 88, 85. Bila Pranata Komputer menjalankan SQL Window Function `DENSE_RANK() OVER (ORDER BY skor DESC)`, urutan peringkat yang dihasilkan untuk kelima nilai tersebut secara berurutan adalah...",
+    "opsi": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 1, 3, 4, 5",
+      "C": "2, 2, 3, 4, 5",
+      "D": "1, 1, 2, 3, 4",
+      "E": "1, 2, 2, 3, 4"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pada SQL Window Functions: `ROW_NUMBER()` memberi nomor unik 1,2,3,4,5; `RANK()` memberi nilai sama untuk skor kembar namun melompati nomor berikutnya (1,1,3,4,5); `DENSE_RANK()` memberi nomor sama tanpa melompati angka peringkat berikutnya (1,1,2,3,4).",
+    "analisis_opsi": {
+      "A": "Itu adalah hasil dari `ROW_NUMBER()`.",
+      "B": "Itu adalah hasil dari `RANK()` karena melompat dari 1 langsung ke 3.",
+      "C": "Salah, peringkat tertinggi dimulai dari 1.",
+      "D": "Tepat! `DENSE_RANK()` padat (tidak ada celah lompatan angka peringkat), sehingga setelah 1 dan 1 langsung lanjut ke 2, 3, 4.",
+      "E": "Salah, dua skor tertinggi adalah 95 (kembar di peringkat 1)."
+    },
+    "tips": "ROW_NUMBER = 1,2,3,4,5 | RANK = 1,1,3,4,5 (lompat) | DENSE_RANK = 1,1,2,3,4 (rapat/padat).",
+    "sumber_nama": "PostgreSQL / ANSI SQL Window Functions",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-041"
+  },
+  {
+    "id": 282,
+    "no": 282,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - B-Tree Index & Performa Kueri",
+    "soal": "Sebuah tabel `sensor_tinggi_air` memiliki 20 juta baris dengan kueri pencarian dominan berupa rentang waktu `WHERE waktu_catat BETWEEN '2026-10-01' AND '2026-10-31'`. Struktur indeks yang paling tepat diterapkan pada kolom `waktu_catat` adalah...",
+    "opsi": {
+      "A": "B-Tree Index",
+      "B": "Hash Index",
+      "C": "GIN Inverted Index",
+      "D": "BRIN tanpa urutan fisik acak dan tanpa kesesuaian",
+      "E": "Tidak perlu indeks karena ukuran tabel kecil"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "B-Tree Index adalah struktur indeks serbaguna berbasis pohon seimbang yang sangat efisien untuk perbandingan kesamaan (`=`) sekaligus perbandingan rentang (`<`, `<=`, `>`, `>=`, `BETWEEN`, `ORDER BY`). Hash index tidak mendukung pencarian rentang.",
+    "analisis_opsi": {
+      "A": "Tepat! B-Tree Index menjaga kunci terurut sehingga optimal untuk `BETWEEN` dan sorting.",
+      "B": "Hash Index hanya mendukung kesamaan persis (`=`), bukan kueri rentang `BETWEEN`.",
+      "C": "GIN ditujukan untuk data majemuk seperti JSONB, array, atau Full-Text Search.",
+      "D": "BRIN hanya efektif bila data tersimpan berurutan secara fisik; di kondisi acak performanya kalah jauh dari B-Tree.",
+      "E": "20 juta baris sangat besar dan wajib memakai indeks agar tidak terjadi full sequential scan."
+    },
+    "tips": "Pencarian rentang (`BETWEEN`, `<`, `>`) & `ORDER BY` = B-Tree. Pencarian JSON/Array/Full-Text = GIN.",
+    "sumber_nama": "PostgreSQL Documentation - Index Types",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-042"
+  },
+  {
+    "id": 283,
+    "no": 283,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Data Lifecycle & Kualitas Data",
+    "soal": "Dalam dimensi Kualitas Data (Data Quality Dimensions) untuk mendukung kebijakan pengelolaan lahan nasional, memastikan bahwa nilai luas petak irigasi yang tercatat di aplikasi balai tidak bertentangan dengan data yang tersimpan di sistem kementerian pusat disebut dimensi...",
+    "opsi": {
+      "A": "Timeliness (Ketepatan Waktu)",
+      "B": "Consistency (Konsistensi)",
+      "C": "Granularity (Kedalaman Rincian)",
+      "D": "Compressibility (Kemampuan Kompresi)",
+      "E": "Portability (Portabilitas)"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Enam dimensi utama Kualitas Data (DAMA DMBOK): Accuracy (akurasi terhadap dunia nyata), Completeness (kelengkapan isi kolom wajib), Consistency (kesesuaian data di berbagai sistem/repositori tanpa kontradiksi), Timeliness (kemutakhiran tepat waktu), Validity (sesuai format/domain baku), dan Uniqueness (bebas duplikasi).",
+    "analisis_opsi": {
+      "A": "Timeliness mengukur kesegaran/kemutakhiran data sesuai waktu yang dibutuhkan.",
+      "B": "Tepat! Consistency menjamin representasi fakta yang sama selaras di lintas sistem.",
+      "C": "Granularity adalah tingkat kedetailan butir data, bukan dimensi pertentangan antar sistem.",
+      "D": "Compressibility berkaitan dengan efisiensi ukuran penyimpanan file.",
+      "E": "Portability adalah kemudahan perpindahan antar lingkungan komputasi."
+    },
+    "tips": "Ingat DAMA 6 Data Quality: Accurate (benar nyata), Complete (tidak bolong), Consistent (cocok lintas DB), Timely (up-to-date), Valid (format benar), Unique (tak ganda).",
+    "sumber_nama": "DAMA-DMBOK2 - Data Quality Management",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-043"
+  },
+  {
+    "id": 284,
+    "no": 284,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - NoSQL Document vs Relational DBMS",
+    "soal": "Tim IT diminta menyimpan data sensor telemetri lapangan IoT dengan struktur atribut JSON yang sering berubah-ubah antar-merek alat tanpa harus mengubah skema tabel berulang kali, dan membutuhkan skalabilitas horizontal tinggi. Jenis basis data yang paling sesuai adalah...",
+    "opsi": {
+      "A": "NoSQL Document Store (seperti MongoDB) atau PostgreSQL JSONB berindeks GIN",
+      "B": "Hierarchical File System berbasis pita magnetik",
+      "C": "Spreadsheet CSV tunggal di folder bersama",
+      "D": "Basis data flat-file DBF tanpa indeks",
+      "E": "Registry sistem operasi Windows"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Document-oriented NoSQL (misal MongoDB) atau dukungan kolom JSONB pada PostgreSQL memungkinkan penyimpanan data semi-terstruktur (schema-flexible) dengan struktur JSON berbeda-beda per perangkat serta tetap dapat diindeks.",
+    "analisis_opsi": {
+      "A": "Tepat! Document Store / JSONB fleksibel menangani variasi atribut IoT dan mendukung penskalaan horizontal.",
+      "B": "Pita magnetik digunakan untuk arsip cold backup jangka panjang, bukan pembacaan telemetri.",
+      "C": "File CSV tunggal memicu race condition dan sangat lambat pada jutaan log sensor.",
+      "D": "Flat-file DBF tidak dirancang untuk beban tulis konkuren IoT skala besar.",
+      "E": "Windows Registry hanya menyimpan konfigurasi OS lokal."
+    },
+    "tips": "Skema JSON berubah-ubah + skala besar = NoSQL Document Store (MongoDB/CouchDB) atau PostgreSQL JSONB.",
+    "sumber_nama": "Fowler - NoSQL Distilled & IoT Telemetry Data Architecture",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-044"
+  },
+  {
+    "id": 285,
+    "no": 285,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - ETL vs ELT Pipeline",
+    "soal": "Pada arsitektur analitik modern berbasis Cloud Data Warehouse atau Data Lakehouse berkapasitas besar, data mentah dari berbagai sumber langsung dimuat ke penyimpanan target terlebih dahulu lalu transformasi pembersihan dijalankan di dalam mesin analitik target menggunakan SQL/Spark. Pendekatan ini dikenal sebagai...",
+    "opsi": {
+      "A": "ELT (Extract, Load, Transform)",
+      "B": "ETL (Extract, Transform, Load)",
+      "C": "FTP (File Transfer Protocol)",
+      "D": "CRUD (Create, Read, Update, Delete)",
+      "E": "OLTP (Online Transaction Processing)"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Perbedaan utama: ETL mentransformasi data di server staging terpisah SEBELUM dimuat ke target DW; sedangkan ELT memuat data mentah langsung (Extract -> Load) ke Cloud Data Warehouse/Lakehouse yang bertenaga tinggi, lalu menjalankan Transform di dalamnya.",
+    "analisis_opsi": {
+      "A": "Tepat! Urutan Extract -> Load ke target -> Transform memanfaatkan daya komputasi target adalah ELT.",
+      "B": "ETL melakukan transformasi di server pemroses sebelum memuat ke basis data tujuan.",
+      "C": "FTP hanya protokol pemindahan berkas.",
+      "D": "CRUD adalah empat operasi dasar manajemen record aplikasi.",
+      "E": "OLTP berfokus pada transaksi operasional harian."
+    },
+    "tips": "Staging transform dulu baru masuk DW = ETL; masukin mentah ke Cloud DW/Lakehouse lalu olah di dalam = ELT.",
+    "sumber_nama": "DAMA-DMBOK Data Integration & Interoperability",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-045"
+  },
+  {
+    "id": 286,
+    "no": 286,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Referential Integrity (ON DELETE CASCADE vs RESTRICT)",
+    "soal": "Tabel `saluran_primer` berelasi One-to-Many dengan tabel `saluran_tersier` melalui Foreign Key. Untuk mencegah terhapusnya catatan `saluran_primer` secara tidak sengaja apabila masih memiliki data anak pada `saluran_tersier`, opsi Foreign Key constraint yang paling aman ditetapkan adalah...",
+    "opsi": {
+      "A": "ON DELETE CASCADE",
+      "B": "ON DELETE SET ALL NULL",
+      "C": "ON DELETE RESTRICT / NO ACTION",
+      "D": "DISABLE FOREIGN KEY CHECK",
+      "E": "ON UPDATE IGNORE"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "`ON DELETE RESTRICT` (atau `NO ACTION`) menolak operasi penghapusan baris induk selama masih ada baris anak yang merujuk kepadanya, sehingga melindungi data anak dari penghapusan tak disengaja (tidak seperti `CASCADE` yang langsung ikut menghapus seluruh anak).",
+    "analisis_opsi": {
+      "A": "`CASCADE` justru otomatis menghapus semua baris `saluran_tersier` terkait jika induknya dihapus — berisiko kehilangan data masif.",
+      "B": "`SET ALL NULL` bukan sintaks standar dan meninggalkan data anak yatim tanpa induk.",
+      "C": "Tepat! `RESTRICT` memblokir penghapusan induk apabila data anak masih ada.",
+      "D": "Menonaktifkan pengecekan FK merusak integritas referensial basis data.",
+      "E": "`ON UPDATE IGNORE` tidak melindungi terhadap aksi `DELETE`."
+    },
+    "tips": "Cegah data anak terhapus tidak sengaja = RESTRICT / NO ACTION. Otomatis ikut hapus anak = CASCADE.",
+    "sumber_nama": "PostgreSQL DDL Constraints & Referential Integrity",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-046"
+  },
+  {
+    "id": 287,
+    "no": 287,
+    "kategori": "SKB",
+    "subkategori": "Pengelolaan Data - Backup & Point-in-Time Recovery (WAL)",
+    "soal": "Seorang operator basis data tidak sengaja menjalankan perintah `DELETE FROM kelompok_tani;` tanpa klausa `WHERE` pada pukul 14.15 WIB, padahal full backup harian terakhir diambil pukul 00.00 WIB. Fitur DBMS relasional yang memungkinkan pemulihan tepat ke kondisi pukul 14.14 WIB tepat sebelum kesalahan terjadi adalah...",
+    "opsi": {
+      "A": "View Materialization Refresh",
+      "B": "Vacuum Analyze Garbage Collection",
+      "C": "Database Re-indexing B-Tree",
+      "D": "Write-Ahead Logging (WAL) / Binary Log + Point-in-Time Recovery (PITR)",
+      "E": "Query Plan Explain Caching"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Point-in-Time Recovery (PITR) memulihkan Full Backup terakhir lalu memutar ulang (replay) arsip Write-Ahead Log (WAL di PostgreSQL) atau Binary Log (di MySQL) hingga detik tepat sebelum transaksi kesalahan dilakukan.",
+    "analisis_opsi": {
+      "A": "Materialized view hanya memperbarui cache hasil SELECT.",
+      "B": "VACUUM justru membersihkan ruang tuple mati.",
+      "C": "Re-indexing hanya membangun ulang struktur pohon indeks, tidak memulihkan baris terhapus.",
+      "D": "Tepat! Kombinasi Base Backup + replay WAL/Binlog sampai timestamp target mewujudkan PITR.",
+      "E": "Explain Cache menyimpan rencana eksekusi kueri."
+    },
+    "tips": "Hapus tanpa WHERE bisa kembali ke 1 menit sebelumnya berkat PITR (Full Backup + WAL / Binary Log replay).",
+    "sumber_nama": "PostgreSQL Continuous Archiving & Point-in-Time Recovery (PITR)",
+    "sumber_url": "https://www.postgresql.org/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-047"
+  },
+  {
+    "id": 288,
+    "no": 288,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Trias CIA & Non-Repudiation",
+    "soal": "Dalam pengiriman dokumen desain teknis irigasi bertanda tangan elektronik (TTE) BSrE, pengirim tidak dapat menyangkal bahwa ialah yang menandatangani dan mengirim berkas tersebut karena kunci privat hanya dimiliki olehnya. Aspek keamanan informasi yang terjamin oleh mekanisme tersebut adalah...",
+    "opsi": {
+      "A": "Non-Repudiation (Nir-sangkal)",
+      "B": "Availability",
+      "C": "Load Balancing",
+      "D": "Confidentiality",
+      "E": "Scalability"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Tanda tangan digital (Digital Signature menggunakan hash + private key penanda tangan) menjamin Integrity (isi tidak berubah), Authentication (identitas pengirim), dan terutama Non-Repudiation (pengirim tidak bisa menyangkal telah menandatangani dokumen tersebut).",
+    "analisis_opsi": {
+      "A": "Tepat! Non-Repudiation (Nir-sangkal) membuktikan keabsahan penanda tangan secara hukum dan teknis.",
+      "B": "Availability menjamin sistem dan data dapat diakses kapan pun dibutuhkan.",
+      "C": "Load Balancing adalah teknik distribusi beban trafik server.",
+      "D": "Confidentiality dijamin oleh enkripsi dengan kunci publik penerima/kunci simetris, bukan penandatanganan.",
+      "E": "Scalability adalah kemampuan sistem menangani pertumbuhan beban."
+    },
+    "tips": "TTE / Digital Signature = Hash + Private Key Pengirim -> jamin Integrity & Non-Repudiation (tidak bisa mengelak).",
+    "sumber_nama": "BSrE BSSN & SNI ISO/IEC 27001",
+    "sumber_url": "https://bssn.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-048"
+  },
+  {
+    "id": 289,
+    "no": 289,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Hashing Password yang Aman",
+    "soal": "Saat merancang modul autentikasi aplikasi internal balai agar tetap aman meskipun tabel `users` bocor, cara penyimpanan password yang paling sesuai standar keamanan modern adalah...",
+    "opsi": {
+      "A": "Menggunakan fungsi hash adaptif lambat khusus password seperti Argon2id atau bcrypt dengan unique salt per pengguna",
+      "B": "Menyimpan hash MD5 mentah tanpa salt karena cepat dihitung",
+      "C": "Mengenkripsi password menggunakan Base64 agar tidak terbaca mata manusia",
+      "D": "Mengenkripsi password menggunakan kunci AES tunggal yang sama dan dapat didekripsi balik",
+      "E": "Menyimpan plaintext di kolom tersembunyi untuk memudahkan bantuan lupa sandi"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Base64 hanyalah encoding (mudah didekode), MD5/SHA-1 rentan brute-force & rainbow table. Standar OWASP menyarankan Password Hashing Functions adaptif berbiaya memori/waktu seperti Argon2id atau bcrypt dilengkapi unique cryptographic salt per user.",
+    "analisis_opsi": {
+      "A": "Tepat! Argon2id atau bcrypt dengan unique salt tahan terhadap rainbow table dan brute-force paralel.",
+      "B": "MD5 sudah patah secara kriptografis dan sangat cepat dipecahkan memakai GPU/rainbow table tanpa salt.",
+      "C": "Base64 bukan enkripsi melainkan encoding 6-bit yang dapat dibalik siapa saja.",
+      "D": "Password tidak boleh dapat didekripsi balik (reversible) demi keamanan kebocoran kunci.",
+      "E": "Menyimpan plaintext merupakan pelanggaran keamanan berat."
+    },
+    "tips": "Jangan pakai Base64/MD5/plaintext untuk password! Pakai Argon2id / bcrypt + unique salt.",
+    "sumber_nama": "OWASP Password Storage Cheat Sheet",
+    "sumber_url": "https://cheatsheetseries.owasp.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-049"
+  },
+  {
+    "id": 290,
+    "no": 290,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - ISO/IEC 27001 Statement of Applicability",
+    "soal": "Dalam penerapan Sistem Manajemen Keamanan Informasi (SMKI / ISMS) berbasis SNI ISO/IEC 27001, dokumen wajib yang memetakan seluruh kontrol keamanan dari Annex A mana saja yang diterapkan beserta alasan pemilihan atau pengecualiannya adalah...",
+    "opsi": {
+      "A": "Incident Response Playbook",
+      "B": "Entity Relationship Diagram",
+      "C": "Service Level Agreement (SLA)",
+      "D": "Statement of Applicability (SoA)",
+      "E": "Network Address Translation Table"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Statement of Applicability (SoA) adalah dokumen inti ISO/IEC 27001 klausul 6.1.3 d yang mencantumkan seluruh kontrol Annex A, status penerapannya (berlaku/dikecualikan), serta justifikasi berdasarkan hasil penilaian risiko.",
+    "analisis_opsi": {
+      "A": "Incident Response Playbook mengatur prosedur penanganan insiden siber.",
+      "B": "ERD adalah diagram relasi entitas basis data.",
+      "C": "SLA adalah dokumen mutu tingkat layanan.",
+      "D": "Tepat! SoA memetakan kontrol Annex A yang dipilih/dikecualikan dan status implementasinya.",
+      "E": "Tabel NAT mengatur translasi alamat IP di router/firewall."
+    },
+    "tips": "Kata kunci 'dokumen daftar kontrol Annex A yang diterapkan dan dikecualikan beserta alasannya' di ISO 27001 = Statement of Applicability (SoA).",
+    "sumber_nama": "SNI ISO/IEC 27001 Clauses 6.1.3 & Annex A",
+    "sumber_url": "https://www.iso.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-050"
+  },
+  {
+    "id": 291,
+    "no": 291,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Kriptografi Simetris vs Asimetris (TLS/HTTPS)",
+    "soal": "Dalam protokol HTTPS (TLS), mengapa proses enkripsi pertukaran data web berukuran besar menggunakan kombinasi kriptografi asimetris dan simetris sekaligus?",
+    "opsi": {
+      "A": "Karena algoritma simetris tidak mendukung enkripsi teks huruf kapital",
+      "B": "Kriptografi asimetris digunakan untuk autentikasi dan pertukaran kunci sesi secara aman di awal handshake, sedangkan kriptografi simetris (seperti AES) mengenkripsi payload data massal karena jauh lebih cepat",
+      "C": "Kriptografi asimetris mengenkripsi seluruh file video lebih cepat daripada AES",
+      "D": "Agar browser tidak perlu memverifikasi sertifikat digital server",
+      "E": "Supaya kunci privat server ikut dikirim ke seluruh komputer klien"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "TLS menggabungkan keunggulan keduanya (Hybrid Cryptography): Asimetris (RSA/ECDHE) menyelesaikan masalah distribusi kunci dan verifikasi identitas sertifikat saat handshake; lalu setelah kunci sesi simetris disepakati, AES/ChaCha20 dipakai untuk mengenkripsi aliran data utama karena komputasinya ribuan kali lebih efisien.",
+    "analisis_opsi": {
+      "A": "Algoritma simetris mengenkripsi bit biner apa pun tanpa kendala karakter.",
+      "B": "Tepat! Handshake asimetris untuk kunci & autentikasi; payload massal pakai simetris (AES) demi kecepatan.",
+      "C": "Justru sebaliknya: kriptografi asimetris jauh lebih lambat secara komputasi daripada simetris.",
+      "D": "Verifikasi sertifikat digital justru tujuan krusial TLS handshake.",
+      "E": "Kunci privat server tidak pernah dikirim keluar dari server."
+    },
+    "tips": "TLS Hybrid: Asimetris = tukar kunci sesi + autentikasi sertifikat (lambat tapi aman di kanal terbuka) -> Simetris AES = enkripsi data masif (cepat).",
+    "sumber_nama": "RFC 8446 (TLS 1.3) & NIST Cryptographic Standards",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-051"
+  },
+  {
+    "id": 292,
+    "no": 292,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - UU PDP No. 27 Tahun 2022 (Notifikasi Kebocoran)",
+    "soal": "Berdasarkan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP Pasal 46), apabila terjadi kegagalan pelindungan data pribadi (data breach) pada sistem informasi pendaftaran petani atau pegawai, Pengendali Data Pribadi wajib menyampaikan pemberitahuan tertulis paling lambat...",
+    "opsi": {
+      "A": "1 x 24 jam kepada masyarakat umum melalui media massa cetak saja",
+      "B": "14 hari kerja setelah audit tahunan selesai dilakukan",
+      "C": "3 x 24 jam kepada Subjek Data Pribadi dan lembaga penyelenggara PDP",
+      "D": "30 hari kalender cukup hanya kepada vendor pengembang aplikasi",
+      "E": "Tidak perlu melapor selama tidak ada tuntutan pengadilan"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pasal 46 ayat (1) UU No. 27 Tahun 2022 mewajibkan Pengendali Data Pribadi menyampaikan pemberitahuan secara tertulis paling lambat 3 x 24 jam (72 jam) kepada Subjek Data Pribadi dan lembaga sejak diketahui terjadinya kegagalan pelindungan data pribadi.",
+    "analisis_opsi": {
+      "A": "Batas waktu resmi UU PDP adalah 3 x 24 jam, bukan 1 x 24 jam.",
+      "B": "14 hari terlalu lama untuk penanganan insiden kebocoran data.",
+      "C": "Tepat! UU PDP Pasal 46 menetapkan batas maksimal 3 x 24 jam kepada Subjek Data Pribadi dan Lembaga.",
+      "D": "30 hari melanggar tenggat wajib dalam UU PDP.",
+      "E": "Pelaporan bersifat wajib secara hukum ketika kegagalan pelindungan data terjadi."
+    },
+    "tips": "Angka wajib UU PDP No. 27/2022 Pasal 46: notifikasi kebocoran data paling lambat 3 x 24 jam (72 jam).",
+    "sumber_nama": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi Pasal 46",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-052"
+  },
+  {
+    "id": 293,
+    "no": 293,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - OWASP Top 10 (XSS & IDOR)",
+    "soal": "Seorang pengguna yang sudah login dengan akun petani A dapat mengubah parameter URL `/api/proposal?id=101` menjadi `?id=102` dan langsung melihat berkas teknis milik petani B tanpa pesan penolakan. Celah keamanan OWASP ini disebut...",
+    "opsi": {
+      "A": "Cross-Site Scripting (Stored XSS)",
+      "B": "Broken Access Control / IDOR (Insecure Direct Object Reference)",
+      "C": "Buffer Overflow Stack Smashing",
+      "D": "DNS Cache Poisoning",
+      "E": "ARP Spoofing"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "IDOR (bagian dari Broken Access Control — peringkat #1 OWASP Top 10) terjadi ketika aplikasi mempercayai identifier objek dari pengguna (seperti `?id=102`) tanpa memverifikasi otorisasi kepemilikan di sisi server.",
+    "analisis_opsi": {
+      "A": "XSS terjadi akibat skrip JavaScript berbahaya disisipkan dan dieksekusi di browser korban.",
+      "B": "Tepat! Celah perubahan ID objek milik pengguna lain tanpa cek otorisasi server disebut IDOR (Broken Access Control).",
+      "C": "Buffer Overflow terjadi pada manajemen memori bahasa C/C++ tingkat rendah.",
+      "D": "DNS Cache Poisoning memanipulasi pemetaan IP pada resolver DNS.",
+      "E": "ARP Spoofing menyerang pemetaan MAC address di jaringan lokal LAN."
+    },
+    "tips": "Ubah angka `?id=101` jadi `102` bisa intip data orang lain = IDOR (Broken Access Control).",
+    "sumber_nama": "OWASP Top 10: A01 Broken Access Control & IDOR",
+    "sumber_url": "https://owasp.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-053"
+  },
+  {
+    "id": 294,
+    "no": 294,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Cross-Site Scripting (XSS) & CSRF",
+    "soal": "Perbedaan mendasar antara serangan Cross-Site Scripting (XSS) dan Cross-Site Request Forgery (CSRF) beserta langkah mitigasinya adalah...",
+    "opsi": {
+      "A": "XSS menyerang basis data SQL secara langsung; CSRF menyerang router jaringan",
+      "B": "XSS dicegah dengan firewall paket stateless; CSRF dicegah dengan password panjang",
+      "C": "Keduanya identik dan sepenuhnya dicegah hanya dengan mengaktifkan HTTPS",
+      "D": "XSS mengeksploitasi kepercayaan browser terhadap skrip dari situs target (dimitigasi dengan contextual output encoding & CSP), sedangkan CSRF mengeksploitasi kepercayaan situs terhadap browser korban yang masih terautentikasi cookie (dimitigasi dengan Anti-CSRF Token & SameSite cookie)",
+      "E": "CSRF hanya dapat terjadi jika komputer klien terinfeksi ransomware"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "XSS mengeksekusi skrip jahat di browser korban dalam origin situs target (cegah: output encoding, sanitasi HTML, Content-Security-Policy, HttpOnly cookie). CSRF memaksa browser yang sedang login mengirim request tak sah tanpa sepengetahuan user (cegah: Anti-CSRF token + SameSite=Lax/Strict).",
+    "analisis_opsi": {
+      "A": "Injeksi SQL adalah SQLi, bukan XSS; CSRF bukan serangan level router.",
+      "B": "Stateless firewall paket tidak memeriksa payload HTML/cookie sesi aplikasi.",
+      "C": "HTTPS mengenkripsi jalur komunikasi, tidak otomatis mencegah XSS maupun CSRF.",
+      "D": "Tepat! Arah kepercayaan dan teknik mitigasi spesifik keduanya dijelaskan secara akurat.",
+      "E": "CSRF tidak memerlukan infeksi malware lokal, cukup lewat tautan atau form situs pihak ketiga."
+    },
+    "tips": "XSS = injeksi skrip ke DOM (cegah: encode/CSP). CSRF = bajak sesi cookie untuk kirim request (cegah: Anti-CSRF Token + SameSite).",
+    "sumber_nama": "OWASP XSS & CSRF Prevention Cheat Sheets",
+    "sumber_url": "https://cheatsheetseries.owasp.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-054"
+  },
+  {
+    "id": 295,
+    "no": 295,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Disaster Recovery Plan (RPO vs RTO)",
+    "soal": "Manajemen Balai menetapkan standar pemulihan sistem layanan publik pasca-bencana: aplikasi harus kembali online paling lama 2 jam setelah gangguan, dan data yang hilang maksimal hanya boleh sebesar transaksi 15 menit terakhir sebelum bencana. Nilai RTO dan RPO berturut-turut adalah...",
+    "opsi": {
+      "A": "RTO = 15 menit, RPO = 2 jam",
+      "B": "Keduanya sama-sama bernilai 15 menit",
+      "C": "RTO = 2 jam 15 menit, RPO = 0",
+      "D": "RTO = 24 jam, RPO = 1 hari",
+      "E": "RTO = 2 jam, RPO = 15 menit"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "RTO (Recovery Time Objective) = batas waktu maksimum yang ditoleransi agar sistem kembali pulih/online (2 jam). RPO (Recovery Point Objective) = batas maksimum hilangnya data yang diukur mundur dari saat bencana ke backup terakhir (15 menit).",
+    "analisis_opsi": {
+      "A": "Terbalik: 15 menit adalah kehilangan data (RPO), bukan durasi pemulihan aplikasi (RTO).",
+      "B": "Definisi RTO dan RPO berbeda konsep sehingga nilainya tidak sama.",
+      "C": "Tidak menjumlahkan keduanya.",
+      "D": "Tidak sesuai ketentuan manajemen pada skenario soal.",
+      "E": "Tepat! RTO (Time = waktu pulih sistem) 2 jam; RPO (Point = titik cadangan data) 15 menit."
+    },
+    "tips": "Ingat huruf tengah: R-T-O (Time = lama waktu sistem mati sampai hidup lagi) | R-P-O (Point = seberapa lama data hilang sejak titik backup).",
+    "sumber_nama": "NIST SP 800-34 Contingency Planning Guide (DRP/BCP)",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-055"
+  },
+  {
+    "id": 296,
+    "no": 296,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Cold Site vs Warm Site vs Hot Site",
+    "soal": "Bila instansi menginginkan lokasi pemulihan bencana (DR Site) yang sudah terpasang server aktif serta data tereplikasi secara real-time sehingga mampu langsung mengambil alih beban layanan dalam hitungan menit saat gedung pusat mengalami kebakaran, tipe lokasi pemulihan tersebut adalah...",
+    "opsi": {
+      "A": "Cold Site",
+      "B": "Warm Site",
+      "C": "Tape Vault Archive",
+      "D": "Reciprocal Agreement Only",
+      "E": "Hot Site"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Kategori DR Site: Cold Site (hanya ruang kosong dengan listrik/AC tanpa server terpasang — murah tapi butuh minggu untuk pulih), Warm Site (server terpasang namun data belum sinkron real-time — pulih hitungan jam/hari), Hot Site (konfigurasi identik aktif dengan replikasi real-time — pulih hitungan menit).",
+    "analisis_opsi": {
+      "A": "Cold Site belum memiliki perangkat keras maupun data siap pakai.",
+      "B": "Warm Site masih membutuhkan pemulihan data dari backup sebelum siap beroperasi penuh.",
+      "C": "Gudang pita arsip bukan fasilitas komputasi aktif.",
+      "D": "Perjanjian timbal balik antar instansi jarang siap dalam hitungan menit untuk beban spesifik.",
+      "E": "Tepat! Hot Site sudah hidup dan tersinkronisasi penuh untuk failover cepat."
+    },
+    "tips": "Cold = gedung kosong (lama); Warm = ada perangkat tapi backup belum live (sedang); Hot = replika aktif real-time (tercepat).",
+    "sumber_nama": "ISC2 CISSP / NIST SP 800-34 Recovery Sites",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-056"
+  },
+  {
+    "id": 297,
+    "no": 297,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Manajemen Risiko TI (Strategi Perlakuan Risiko)",
+    "soal": "Berdasarkan hasil penilaian risiko server balai, potensi kerugian akibat pemadaman listrik berkepanjangan dianggap berdampak tinggi. Manajemen memutuskan membeli polis asuransi perangkat dan mengalihkan hosting layanan kritis ke Pusat Data Nasional yang memiliki genset berlapis. Strategi perlakuan risiko terhadap risiko listrik tersebut adalah...",
+    "opsi": {
+      "A": "Risk Transfer / Sharing (Memindahkan / Berbagi Risiko)",
+      "B": "Risk Avoidance (Menghindari Risiko)",
+      "C": "Risk Acceptance (Menerima Risiko)",
+      "D": "Risk Exploitation",
+      "E": "Risk Ignorance"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Empat strategi perlakuan risiko negatif (ISO 31000 / NIST): Avoidance (menghentikan aktivitas berisiko), Mitigation/Reduction (mengurangi probabilitas/dampak lewat kontrol teknis), Transfer/Sharing (membagi/memindahkan dampak ke pihak ketiga misal asuransi/outsourcing PDN), dan Acceptance (menerima risiko jika biayanya melebihi dampak).",
+    "analisis_opsi": {
+      "A": "Tepat! Pembelian asuransi dan pengalihan tanggung jawab infrastruktur ke pihak ketiga adalah Risk Transfer/Sharing.",
+      "B": "Risk Avoidance berarti menghapus sumber risiko dengan tidak menjalankan proses tersebut sama sekali.",
+      "C": "Risk Acceptance berarti membiarkan risiko tetap ditanggung sendiri tanpa tindakan tambahan.",
+      "D": "Risk Exploitation digunakan untuk merespons risiko positif (peluang/opportunity).",
+      "E": "Mengabaikan risiko secara sadar bukanlah strategi manajemen profesional."
+    },
+    "tips": "Asuransi / serahkan ke vendor PDN = Risk Transfer (Sharing); pasang UPS sendiri = Risk Mitigation; setop fitur = Avoidance.",
+    "sumber_nama": "SNI ISO 31000 & NIST SP 800-30 Risk Management",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-057"
+  },
+  {
+    "id": 298,
+    "no": 298,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Perhitungan ALE (SLE x ARO)",
+    "soal": "Tim manajemen risiko menaksir bahwa nilai aset server basis data beserta dampaknya apabila rusak akibat kegagalan disk adalah Rp200.000.000 dengan Exposure Factor 50%, sedangkan kemungkinan kejadian kegagalan serius tersebut diperkirakan terjadi 1 kali dalam 4 tahun. Nilai Annualized Loss Expectancy (ALE) risiko tersebut adalah...",
+    "opsi": {
+      "A": "Rp100.000.000 per tahun",
+      "B": "Rp50.000.000 per tahun",
+      "C": "Rp25.000.000 per tahun",
+      "D": "Rp200.000.000 per tahun",
+      "E": "Rp12.500.000 per tahun"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Langkah perhitungan kuantitatif risiko TI: (1) SLE (Single Loss Expectancy) = Asset Value × EF = Rp200.000.000 × 50% = Rp100.000.000. (2) ARO (Annualized Rate of Occurrence) = 1 kali / 4 tahun = 0,25 per tahun. (3) ALE = SLE × ARO = Rp100.000.000 × 0,25 = Rp25.000.000 per tahun.",
+    "analisis_opsi": {
+      "A": "Rp100.000.000 baru nilai kerugian satu kali kejadian (SLE), belum dikali frekuensi tahunan (ARO).",
+      "B": "Keliru dalam mengalikan Exposure Factor dan ARO.",
+      "C": "Tepat! SLE = 200 jt × 50% = 100 jt; ARO = 1/4 = 0,25; maka ALE = 100 jt × 0,25 = Rp25.000.000/tahun.",
+      "D": "Rp200.000.000 adalah nilai total aset sebelum dikali EF dan ARO.",
+      "E": "Keliru menghitung pembagian ARO."
+    },
+    "tips": "Rumus Kuantitatif Risiko: SLE = Asset × EF; lalu ALE = SLE × ARO (frekuensi per tahun).",
+    "sumber_nama": "NIST SP 800-30 / Quantitative Risk Analysis",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-058"
+  },
+  {
+    "id": 299,
+    "no": 299,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Autentikasi Multi-Faktor (MFA)",
+    "soal": "Untuk memenuhi standar keamanan akses panel admin SPBE instansi, penerapan Multi-Factor Authentication (MFA) mensyaratkan penggunaan minimal dua kategori faktor autentikasi yang berbeda. Kombinasi berikut ini yang benar-benar memenuhi definisi MFA sejati adalah...",
+    "opsi": {
+      "A": "Password dan PIN 6 digit yang keduanya harus diketik dari hafalan",
+      "B": "Pertanyaan keamanan 'nama ibu kandung' dan password",
+      "C": "Username dan alamat email instansi",
+      "D": "Password (Something you know) dan OTP Authenticator di ponsel / Security Key (Something you have)",
+      "E": "Dua buah kata sandi yang berbeda untuk akun yang sama"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Tiga kategori faktor autentikasi: (1) Something you know (password, PIN, pertanyaan rahasia), (2) Something you have (token fisik, smartphone OTP, smart card), (3) Something you are (biometrik sidik jari, wajah). MFA mensyaratkan kombinasi minimal 2 KATEGORI BERBEDA, bukan dua pertanyaan dari kategori yang sama.",
+    "analisis_opsi": {
+      "A": "Password dan PIN sama-sama berasal dari kategori 'Something you know' (bukan MFA sejati).",
+      "B": "Pertanyaan keamanan dan password sama-sama 'Something you know'.",
+      "C": "Username dan email adalah identitas publik, bukan rahasia autentikasi.",
+      "D": "Tepat! Menggabungkan kategori pengetahuan (Password) dengan kepemilikan fisik/aplikasi (OTP/Security Key).",
+      "E": "Dua kata sandi tetap satu kategori faktor ('Something you know')."
+    },
+    "tips": "MFA wajib beda kategori (Know + Have, atau Know + Are), bukan Password + PIN yang sama-sama 'Know'.",
+    "sumber_nama": "NIST SP 800-63B Digital Identity Guidelines",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-059"
+  },
+  {
+    "id": 300,
+    "no": 300,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - Prinsip Least Privilege & Defense in Depth",
+    "soal": "Dalam konfigurasi akun service aplikasi web balai yang terhubung ke basis data PostgreSQL, akun koneksi aplikasi hanya diberi hak akses `SELECT, INSERT, UPDATE` pada tabel aplikasi yang diperlukan, tanpa hak `DROP`, `SUPERUSER`, maupun akses ke database sistem lain. Kebijakan ini menerapkan prinsip...",
+    "opsi": {
+      "A": "Security Through Obscurity",
+      "B": "Open Default Trust",
+      "C": "Single Point of Failure",
+      "D": "Principle of Least Privilege (Hak Akses Minimal)",
+      "E": "Implicit Full Authorization"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Principle of Least Privilege membatasi setiap pengguna, proses, atau akun layanan agar hanya memiliki hak akses seminimal mungkin yang benar-benar diperlukan untuk menjalankan fungsinya sehingga membatasi dampak jika akun tersebut berhasil dibobol.",
+    "analisis_opsi": {
+      "A": "Security Through Obscurity mengandalkan kerahasiaan nama/lokasi, bukan pembatasan izin formal.",
+      "B": "Open Default Trust mempercayai semua koneksi secara terbuka (kebalikan Zero Trust).",
+      "C": "Single Point of Failure adalah kondisi ketiadaan redundansi bila satu komponen mati.",
+      "D": "Tepat! Membatasi akun service hanya pada izin minimum yang dibutuhkan adalah Least Privilege.",
+      "E": "Full authorization memberi izin berlebihan yang berbahaya."
+    },
+    "tips": "Hanya kasih izin pas-pasan yang benar-benar perlu saja = Principle of Least Privilege.",
+    "sumber_nama": "NIST SP 800-53 Access Control (AC-6 Least Privilege)",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-060"
+  },
+  {
+    "id": 301,
+    "no": 301,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - CSIRT Pemerintah & Respons Insiden (NIST SP 800-61)",
+    "soal": "Mengacu pada siklus penanganan insiden siber NIST SP 800-61 bersama Gov-CSIRT BSSN, setelah insiden peretasan terdeteksi dan dianalisis pada fase Detection & Analysis, urutan tiga langkah berikutnya yang paling tepat adalah...",
+    "opsi": {
+      "A": "Recovery -> Containment -> Preparation",
+      "B": "Post-Incident Activity -> Preparation -> Eradication",
+      "C": "Preparation -> Detection -> Shutdown Permanen",
+      "D": "Public Press Release -> Format Harddisk -> Preparation",
+      "E": "Containment, Eradication, & Recovery -> Post-Incident Activity"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Siklus Incident Response NIST SP 800-61: (1) Preparation -> (2) Detection and Analysis -> (3) Containment (isolasi agar tidak menyebar), Eradication (pembersihan malware/celah), dan Recovery (pemulihan operasional aman) -> (4) Post-Incident Activity (lessons learned & perbaikan).",
+    "analisis_opsi": {
+      "A": "Recovery tidak boleh mendahului isolasi dan pembersihan ancaman.",
+      "B": "Post-Incident dilakukan paling akhir, bukan sebelum pembersihan.",
+      "C": "Mematikan permanen tanpa isolasi bukti forensik dan pembersihan tidak memulihkan layanan.",
+      "D": "Memformat langsung menghilangkan bukti digital forensik penting.",
+      "E": "Tepat! Setelah terdeteksi, lakukan Containment (isolasi), Eradication (pembersihan), Recovery (pemulihan), dan evaluasi pasca-insiden."
+    },
+    "tips": "Urutan NIST Incident Response: Prepare -> Detect & Analyze -> Contain, Eradicate & Recover -> Post-Incident.",
+    "sumber_nama": "NIST SP 800-61 Rev. 2 & Pedoman CSIRT BSSN",
+    "sumber_url": "https://bssn.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-061"
+  },
+  {
+    "id": 302,
+    "no": 302,
+    "kategori": "SKB",
+    "subkategori": "Keamanan Informasi - SSL/TLS Man-in-the-Middle & HSTS",
+    "soal": "Untuk mencegah pengguna situs portal instansi ditipu lewat serangan downgrade HTTPS ke HTTP (SSL Stripping) saat terhubung melalui jaringan Wi-Fi publik sebelum membuka halaman, header respons HTTP yang tepat dikirim oleh server web adalah...",
+    "opsi": {
+      "A": "Access-Control-Allow-Origin: *",
+      "B": "Content-Disposition: attachment",
+      "C": "X-Powered-By: PHP/8.2",
+      "D": "Cache-Control: public, max-age=3600",
+      "E": "Strict-Transport-Security (HSTS) dengan max-age memadai"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "HTTP Strict-Transport-Security (HSTS) memerintahkan browser untuk selalu mengakses domain tersebut secara eksklusif melalui HTTPS dan menolak koneksi HTTP tidak terenkripsi maupun sertifikat invalid selama durasi `max-age`.",
+    "analisis_opsi": {
+      "A": "`Access-Control-Allow-Origin` mengatur kebijakan CORS lintas domain, bukan kewajiban HTTPS.",
+      "B": "`Content-Disposition` mengatur apakah konten diunduh sebagai lampiran.",
+      "C": "`X-Powered-By` justru membocorkan versi teknologi server (lebih baik disembunyikan).",
+      "D": "`Cache-Control` mengatur masa simpan cache browser/CDN.",
+      "E": "Tepat! Header HSTS (`Strict-Transport-Security`) memaksa browser memakai HTTPS dan menangkal SSL Stripping."
+    },
+    "tips": "Cegah downgrade HTTP / SSL Stripping = HSTS (Strict-Transport-Security).",
+    "sumber_nama": "OWASP HTTP Security Response Headers Cheat Sheet",
+    "sumber_url": "https://cheatsheetseries.owasp.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-062"
+  },
+  {
+    "id": 303,
+    "no": 303,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Subnetting IPv4 CIDR /27",
+    "soal": "Sebuah subnet jaringan di ruangan tim teknis BPLIP Bandung dialokasikan blok alamat IP `192.168.40.64/27`. Subnet mask, alamat broadcast, dan jumlah alamat host yang valid dapat dipakai pada jaringan tersebut berturut-turut adalah...",
+    "opsi": {
+      "A": "255.255.255.192, 192.168.40.127, 62 host",
+      "B": "255.255.255.224, 192.168.40.95, 30 host",
+      "C": "255.255.255.240, 192.168.40.79, 14 host",
+      "D": "255.255.255.224, 192.168.40.96, 32 host",
+      "E": "255.255.255.248, 192.168.40.71, 6 host"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pada `/27`: bit jaringan = 27, sisa bit host = `32 - 27 = 5`. Jumlah blok IP per subnet = `2^5 = 32` alamat. Subnet mask oktet ke-4 = `256 - 32 = 224` (`255.255.255.224`). Dimulai dari Network ID `192.168.40.64`, rentangnya `.64` s.d. `.95` (Broadcast = `192.168.40.95`). Jumlah host valid = `32 - 2 = 30` host (`.65` s.d. `.94`).",
+    "analisis_opsi": {
+      "A": "Itu adalah karakteristik prefix `/26` (64 alamat, mask .192, 62 host).",
+      "B": "Tepat! `/27` memiliki block size 32 (`.64`–`.95`), mask `255.255.255.224`, broadcast `.95`, dan `32 - 2 = 30` host valid.",
+      "C": "Itu adalah karakteristik prefix `/28` (16 alamat, mask .240, 14 host).",
+      "D": "`.96` sudah menjadi Network ID subnet berikutnya, dan 32 belum dikurangi Network + Broadcast.",
+      "E": "Itu adalah karakteristik prefix `/29` (8 alamat, mask .248, 6 host)."
+    },
+    "tips": "Hitung cepat /27: sisa host 32-27=5 -> block 2^5=32 -> mask 256-32=224 -> host valid 32-2=30 -> broadcast = 64+32-1 = 95.",
+    "sumber_nama": "RFC 4632 CIDR Subnetting & Jaringan Komputer IPv4",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-063"
+  },
+  {
+    "id": 304,
+    "no": 304,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Subnetting Efisien (VLSM Point-to-Point)",
+    "soal": "Untuk menghemat alamat IP publik pada tautan point-to-point antar dua router gedung kantor pusat dan kantor balai yang hanya membutuhkan tepat 2 alamat IP host valid, prefix CIDR IPv4 yang paling efisien digunakan adalah...",
+    "opsi": {
+      "A": "/30",
+      "B": "/28",
+      "C": "/29",
+      "D": "/24",
+      "E": "/32"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pada `/30`: sisa bit host = `32 - 30 = 2`, total IP = `2^2 = 4` (1 Network ID, 2 Host IP valid, 1 Broadcast). Ini adalah ukuran standar paling efisien untuk tautan point-to-point antar-router (atau `/31` khusus RFC 3021 di perangkat tertentu, sedangkan di pilihan tersedia `/30`). Prefix `/32` hanya berisi 1 host tunggal.",
+    "analisis_opsi": {
+      "A": "Tepat! `/30` (255.255.255.252) menyediakan tepat `2^2 - 2 = 2` alamat host valid.",
+      "B": "`/28` menyediakan 14 host.",
+      "C": "`/29` menyediakan 6 host.",
+      "D": "`/24` menyediakan 254 host (sangat boros untuk 2 router).",
+      "E": "`/32` hanya merujuk satu alamat IP tunggal (loopback/host route), tidak dapat menampung 2 host berbeda."
+    },
+    "tips": "Tautan point-to-point 2 router klasik IPv4 = `/30` (mask `.252`, total 4 IP = 2 host valid).",
+    "sumber_nama": "RFC 4632 / VLSM Subnet Design",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-064"
+  },
+  {
+    "id": 305,
+    "no": 305,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Arsitektur Zona Jaringan DMZ (Dengan Diagram)",
+    "soal": "Perhatikan topologi segmentasi jaringan kantor berikut. Layanan Portal Publik dan WebGIS balai diletakkan pada **Zona [ X ]** agar dapat diakses masyarakat dari Internet tanpa memberi jalur langsung menuju Database Server internal di LAN. Zona [ X ] tersebut dikenal sebagai...",
+    "opsi": {
+      "A": "Loopback Interface",
+      "B": "Spanning Tree Root Zone",
+      "C": "SAN (Storage Area Network)",
+      "D": "DMZ (Demilitarized Zone)",
+      "E": "Broadcast Domain 0"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 1,
+    "pembahasan": "DMZ (Demilitarized Zone) adalah sub-jaringan penyangga (perimeter network) yang menampung layanan yang harus terekspos ke jaringan eksternal/Internet (seperti Web Server, WebGIS publik, Mail Relay), terisolasi oleh firewall dari jaringan internal sensitif (Database & Core LAN).",
+    "analisis_opsi": {
+      "A": "Loopback interface adalah interface virtual internal dalam satu host (`127.0.0.1`).",
+      "B": "Spanning Tree berkaitan dengan pencegahan loop pada switch Layer 2.",
+      "C": "SAN adalah jaringan khusus berkecepatan tinggi untuk penyimpanan blok server di data center.",
+      "D": "Tepat! DMZ mengisolasi server layanan publik dari jaringan internal LAN agar kompromi web server tidak langsung menembus DB internal.",
+      "E": "Broadcast domain merupakan cakupan penyebaran frame broadcast dalam satu VLAN/LAN."
+    },
+    "tips": "Zona penyangga antara Internet (Untrusted) dan LAN Internal (Trusted) untuk menaruh Web Server = DMZ.",
+    "sumber_nama": "NIST SP 800-41 Firewall & Network Segmentation",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-065",
+    "media": "<svg viewBox=\"0 0 560 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:560px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"550\" height=\"165\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"58\" width=\"90\" height=\"58\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"65\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">Internet</text><text x=\"65\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b91c1c\">(Untrusted)</text><rect x=\"145\" y=\"45\" width=\"95\" height=\"84\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"192\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#92400e\">Firewall</text><text x=\"192\" y=\"99\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b45309\">Filter L3-L7</text><rect x=\"280\" y=\"20\" width=\"120\" height=\"62\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"340\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e40af\">Zona [ X ]</text><text x=\"340\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1d4ed8\">WebGIS / Portal</text><rect x=\"280\" y=\"96\" width=\"250\" height=\"60\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"405\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Jaringan Internal (LAN)</text><text x=\"405\" y=\"139\" text-anchor=\"middle\" font-size=\"10\" fill=\"#15803d\">DB Server &amp; Core Aplikasi Balai</text><line x1=\"110\" y1=\"87\" x2=\"145\" y2=\"87\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"240\" y1=\"70\" x2=\"280\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"240\" y1=\"104\" x2=\"280\" y2=\"126\" stroke=\"#16a34a\" stroke-width=\"2\"/></svg>",
+    "image_data": "<svg viewBox=\"0 0 560 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:560px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"550\" height=\"165\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"58\" width=\"90\" height=\"58\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"65\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">Internet</text><text x=\"65\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b91c1c\">(Untrusted)</text><rect x=\"145\" y=\"45\" width=\"95\" height=\"84\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"192\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#92400e\">Firewall</text><text x=\"192\" y=\"99\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b45309\">Filter L3-L7</text><rect x=\"280\" y=\"20\" width=\"120\" height=\"62\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"340\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e40af\">Zona [ X ]</text><text x=\"340\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1d4ed8\">WebGIS / Portal</text><rect x=\"280\" y=\"96\" width=\"250\" height=\"60\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"405\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Jaringan Internal (LAN)</text><text x=\"405\" y=\"139\" text-anchor=\"middle\" font-size=\"10\" fill=\"#15803d\">DB Server &amp; Core Aplikasi Balai</text><line x1=\"110\" y1=\"87\" x2=\"145\" y2=\"87\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"240\" y1=\"70\" x2=\"280\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"240\" y1=\"104\" x2=\"280\" y2=\"126\" stroke=\"#16a34a\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "id": 306,
+    "no": 306,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Model OSI 7 Layer & Perangkat Jaringan",
+    "soal": "Dalam pemecahan masalah jaringan lokal, Pranata Komputer mendapati switch gagal meneruskan frame karena tabel alamat fisik (MAC Address) penuh, sementara router di gedung pusat memproses paket IP antar-VLAN menggunakan tabel routing. Secara berurutan, kedua perangkat tersebut bekerja pada lapisan model OSI...",
+    "opsi": {
+      "A": "Layer 1 (Physical) dan Layer 2 (Data Link)",
+      "B": "Layer 2 (Data Link) dan Layer 3 (Network)",
+      "C": "Layer 3 (Network) dan Layer 4 (Transport)",
+      "D": "Layer 4 (Transport) dan Layer 5 (Session)",
+      "E": "Layer 2 (Data Link) dan Layer 7 (Application)"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pemetaan standar OSI 7 Layer: Layer 1 Physical (Kabel/Hub/Repeater -> Bit), Layer 2 Data Link (Switch standar/Bridge -> Frame & MAC Address), Layer 3 Network (Router -> Paket & IP Address), Layer 4 Transport (TCP/UDP -> Segmen & Port).",
+    "analisis_opsi": {
+      "A": "Switch standar bekerja di Layer 2 (MAC/Frame), bukan Layer 1 Physical (Hub/Kabel).",
+      "B": "Tepat! Switch berbasis MAC bekerja pada Layer 2 (Data Link) dan Router berbasis IP pada Layer 3 (Network).",
+      "C": "Transport Layer mengatur komunikasi end-to-end TCP/UDP dan port, bukan frame switch.",
+      "D": "Bukan lapisan tempat switch dan router beroperasi.",
+      "E": "Application layer menangani protokol seperti HTTP/SMTP, bukan tugas inti router L3."
+    },
+    "tips": "Hafal cepat OSI: 1 Physical (Bit/Kabel/Hub), 2 Data Link (Frame/MAC/Switch), 3 Network (Packet/IP/Router), 4 Transport (Segment/TCP-UDP).",
+    "sumber_nama": "ISO/IEC 7498-1 OSI Reference Model",
+    "sumber_url": "https://www.iso.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-066"
+  },
+  {
+    "id": 307,
+    "no": 307,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - DHCP DORA & ARP",
+    "soal": "Ketika komputer baru dicolokkan ke jaringan kantor yang memakai DHCP server otomatis untuk memperoleh konfigurasi IP, urutan empat fase pesan protokol DHCP hingga klien sah mendapatkan alamat IP adalah...",
+    "opsi": {
+      "A": "Request -> Offer -> Acknowledge -> Discover",
+      "B": "Discover -> Offer -> Request -> Acknowledge (DORA)",
+      "C": "SYN -> SYN-ACK -> ACK -> FIN",
+      "D": "Offer -> Discover -> Acknowledge -> Request",
+      "E": "ARP Request -> Ping -> DNS Lookup -> DHCP Release"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Proses pertukaran DHCP mengikuti akronim DORA: (1) DHCP Discover (klien broadcast mencari server), (2) DHCP Offer (server menawarkan kandidat IP), (3) DHCP Request (klien memilih penawaran IP tersebut), dan (4) DHCP Acknowledge (server mengonfirmasi alokasi beserta masa sewa/lease).",
+    "analisis_opsi": {
+      "A": "Urutan salah karena klien belum menerima Offer sebelum Request.",
+      "B": "Tepat! D-O-R-A adalah urutan baku alokasi alamat dinamis DHCP.",
+      "C": "SYN, SYN-ACK, ACK adalah proses TCP Three-Way Handshake.",
+      "D": "Server tidak dapat mengirim Offer sebelum ada Discover dari klien.",
+      "E": "Bukan urutan empat langkah negosiasi protokol DHCP."
+    },
+    "tips": "Ingat akronim wajib jaringan: DHCP = DORA (Discover, Offer, Request, Acknowledge); TCP Handshake = SYN, SYN-ACK, ACK.",
+    "sumber_nama": "RFC 2131 Dynamic Host Configuration Protocol (DHCP)",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-067"
+  },
+  {
+    "id": 308,
+    "no": 308,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - VLAN & IEEE 802.1Q Trunking",
+    "soal": "Untuk memisahkan segmen lalu lintas staf administrasi, tim pengolah data GIS, dan Wi-Fi tamu dalam satu jaringan switch fisik menggunakan Virtual LAN (VLAN), port penghubung antar-switch yang mengangkut paket dari beberapa VLAN berbeda sekaligus dengan menandai header frame harus dikonfigurasi sebagai...",
+    "opsi": {
+      "A": "Access Port dengan satu VLAN statis",
+      "B": "Trunk Port menggunakan protokol penandaan IEEE 802.1Q",
+      "C": "Half-Duplex Hub Bridge",
+      "D": "Port Mirroring SPAN",
+      "E": "Loopback Virtual Port"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Access Port hanya membawa lalu lintas satu VLAN menuju perangkat akhir (PC/printer). Untuk mengalirkan banyak VLAN sekaligus melalui satu kabel antar-switch atau ke router/hypervisor digunakan Trunk Port dengan standar penandaan frame 4-byte IEEE 802.1Q (dot1q).",
+    "analisis_opsi": {
+      "A": "Access Port tidak menandai 802.1Q dan hanya membawa satu VLAN tunggal.",
+      "B": "Tepat! Trunk Port memakai standar IEEE 802.1Q (tag VLAN ID) untuk mengangkut banyak VLAN lintas switch.",
+      "C": "Half-duplex bridge menyebabkan collision domain tunggal dan tidak menangani tagging VLAN.",
+      "D": "Port mirroring menyalin trafik ke perangkat pemantau IDS/Sniffer.",
+      "E": "Loopback tidak menghubungkan antar-switch fisik."
+    },
+    "tips": "Ke PC pengguna = Access Port (1 VLAN). Antar-Switch / ke Router-on-a-Stick = Trunk Port (IEEE 802.1Q, banyak VLAN).",
+    "sumber_nama": "IEEE 802.1Q Virtual Bridged Local Area Networks",
+    "sumber_url": "https://standards.ieee.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-068"
+  },
+  {
+    "id": 309,
+    "no": 309,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - DNS Records (A, AAAA, MX, CNAME)",
+    "soal": "Administrator domain `bplipbandung.pertanian.go.id` ingin mengarahkan subdomain `gis.bplipbandung.pertanian.go.id` langsung ke alamat IPv4 publik server `103.21.45.10`, serta menunjuk alamat server email penerima untuk domain tersebut. Jenis DNS Record yang harus ditambahkan berturut-turut adalah...",
+    "opsi": {
+      "A": "A Record dan MX Record",
+      "B": "CNAME Record dan TXT Record",
+      "C": "PTR Record dan SRV Record",
+      "D": "AAAA Record dan NS Record",
+      "E": "SOA Record dan A Record"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Jenis DNS Record utama: `A` memetakan nama domain ke alamat IPv4 (32-bit); `AAAA` memetakan ke IPv6 (128-bit); `CNAME` memetakan alias nama domain ke nama domain kanonik lain; `MX` (Mail Exchanger) menunjuk server penerima surat elektronik; `PTR` untuk reverse DNS (IP -> nama); `TXT` untuk catatan teks seperti SPF/DKIM.",
+    "analisis_opsi": {
+      "A": "Tepat! `A Record` memetakan subdomain ke IPv4 `103.21.45.10`, dan `MX Record` menunjuk server email.",
+      "B": "`CNAME` merujuk nama host ke nama host lain (bukan angka IP langsung), sedangkan `TXT` bukan penunjuk server penerima email.",
+      "C": "`PTR` untuk reverse lookup IP ke domain.",
+      "D": "`AAAA` untuk alamat IPv6 (bukan IPv4), dan `NS` untuk otoritas Name Server.",
+      "E": "`SOA` menyimpan informasi otoritas zona DNS utama."
+    },
+    "tips": "Domain -> IPv4 = A | Domain -> IPv6 = AAAA | Domain -> Domain lain = CNAME | Email = MX | IP -> Domain = PTR.",
+    "sumber_nama": "RFC 1035 Domain Names & DNS Resource Records",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-069"
+  },
+  {
+    "id": 310,
+    "no": 310,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Linux Permissions (`chmod` Oktal)",
+    "soal": "Pada server Linux yang menjalankan layanan aplikasi balai, Pranata Komputer menjalankan perintah `chmod 750 /opt/app/sync.sh` yang dimiliki oleh user `root` dan group `prakom`. Hak akses yang dimiliki berkas tersebut secara tepat adalah...",
+    "opsi": {
+      "A": "Pemilik (root) hanya boleh membaca; grup (prakom) boleh mengubah dan menghapus; publik boleh mengeksekusi",
+      "B": "Pemilik (root) memiliki hak baca, tulis, dan eksekusi (rwx); grup (prakom) memiliki hak baca dan eksekusi (r-x); pengguna lain (others) tidak diberi akses sama sekali (---)",
+      "C": "Seluruh pengguna di server dapat membaca dan menjalankan skrip tersebut",
+      "D": "Hanya grup prakom yang bisa menulis isi skrip, sedangkan root dilarang mengeksekusi",
+      "E": "Berkas otomatis terkunci dan tidak dapat dijalankan oleh siapa pun"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Notasi oktal Linux: Read (`r`) = 4, Write (`w`) = 2, Execute (`x`) = 1. Jadi `7` (`4+2+1` = `rwx`) untuk Owner (`root`), `5` (`4+0+1` = `r-x`) untuk Group (`prakom`), dan `0` (`---`) untuk Others/lainnya.",
+    "analisis_opsi": {
+      "A": "Nilai 7 memberikan izin penuh `rwx`, bukan hanya membaca.",
+      "B": "Tepat! 7 = rwx (Owner), 5 = r-x (Group), 0 = --- (Others).",
+      "C": "Digit terakhir `0` melarang semua akses bagi pengguna selain root dan anggota grup `prakom`.",
+      "D": "Angka 5 tidak memiliki bit write (`2`), sehingga grup tidak dapat memodifikasi skrip.",
+      "E": "Root memiliki izin penuh termasuk mengeksekusi."
+    },
+    "tips": "Hitung cepat chmod: r=4, w=2, x=1. Jadi 7 = rwx (4+2+1), 6 = rw- (4+2), 5 = r-x (4+1), 4 = r--, 0 = ---.",
+    "sumber_nama": "POSIX File Permissions & GNU Coreutils Manual",
+    "sumber_url": "https://www.gnu.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-070"
+  },
+  {
+    "id": 311,
+    "no": 311,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Administrasi Layanan Linux (`systemctl` & Sinyal `kill`)",
+    "soal": "Seorang administrator server Linux ingin mematikan suatu proses daemon yang macet secara elegan terlebih dahulu (memberi kesempatan proses menutup berkas terbuka & melepaskan lock database dengan bersih) sebelum memaksa penghentian. Perintah sinyal `kill` yang tepat dikirim terlebih dahulu adalah...",
+    "opsi": {
+      "A": "kill -9 (SIGKILL) langsung sebagai langkah pertama",
+      "B": "kill -1 (SIGHUP) untuk mematikan motherboard",
+      "C": "kill -15 (SIGTERM)",
+      "D": "rm -rf /proc/pid",
+      "E": "shutdown -h now pada semua user"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "`SIGTERM` (sinyal nomor 15, atau default perintah `kill <PID>`) meminta proses berhenti secara graceful agar aplikasi sempat menyimpan state dan menutup koneksi database dengan aman. Hanya jika `SIGTERM` gagal baru gunakan `SIGKILL` (`kill -9`) yang menghentikan proses paksa dari level kernel tanpa cleanup.",
+    "analisis_opsi": {
+      "A": "`SIGKILL (-9)` memutus paksa proses di level kernel tanpa memberi kesempatan cleanup DB/file.",
+      "B": "`SIGHUP (-1)` lazim dipakai untuk me-reload konfigurasi daemon.",
+      "C": "Tepat! `SIGTERM (-15)` mengirim permintaan terminasi bersih terlebih dahulu.",
+      "D": "Direktori `/proc` adalah virtual filesystem kernel yang tidak dihapus dengan `rm`.",
+      "E": "Mematikan seluruh server mengganggu layanan lain yang berjalan normal."
+    },
+    "tips": "Selalu coba `kill -15` (SIGTERM) dulu biar bersih! Baru `kill -9` (SIGKILL) kalau benar-benar bandel/hang.",
+    "sumber_nama": "Linux Signal(7) Manual & System Administration",
+    "sumber_url": "https://man7.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-071"
+  },
+  {
+    "id": 312,
+    "no": 312,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - RAID Storage Levels (RAID 1, RAID 5, RAID 10)",
+    "soal": "Server database utama instansi menggunakan 4 buah harddisk NVMe identik masing-masing berkapasitas 2 TB. Administrator ingin memperoleh keandalan tinggi sekaligus performa baca/tulis cepat (mirroring + striping) dengan toleransi kehilangan hingga 1 disk di setiap pasangan cermin. Konfigurasi RAID yang memenuhi kebutuhan tersebut dan kapasitas usable yang diperoleh adalah...",
+    "opsi": {
+      "A": "RAID 0 dengan kapasitas usable 8 TB",
+      "B": "JBOD dengan parity terdistribusi 6 TB",
+      "C": "RAID 5 dengan kapasitas usable 2 TB",
+      "D": "RAID 0 dengan toleransi kerusakan 2 disk",
+      "E": "RAID 10 (RAID 1+0) dengan kapasitas usable 4 TB"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "RAID 10 (kombinasi mirroring RAID 1 dan striping RAID 0) membutuhkan minimal 4 disk dengan efisiensi kapasitas 50% (`4 × 2 TB / 2 = 4 TB usable`), menawarkan kinerja tulis lebih cepat daripada RAID 5/6 tanpa penalti kalkulasi parity serta tahan terhadap kerusakan minimal 1 disk pada tiap mirror pair.",
+    "analisis_opsi": {
+      "A": "RAID 0 (striping murni) memiliki kapasitas 8 TB namun NOL toleransi kerusakan (1 disk rusak = semua data hilang).",
+      "B": "JBOD tidak memiliki parity maupun striping RAID.",
+      "C": "RAID 5 pada 4 disk × 2 TB menghasilkan `(4-1) × 2 TB = 6 TB` (bukan 2 TB) dengan penalti hitung parity.",
+      "D": "RAID 0 sama sekali tidak memiliki toleransi kerusakan disk.",
+      "E": "Tepat! RAID 10 pada 4 disk × 2 TB memberikan 4 TB usable, I/O sangat cepat, dan toleransi kerusakan mirror."
+    },
+    "tips": "RAID 0 = cepat tanpa proteksi | RAID 1 = cermin 50% | RAID 5 = parity (N-1 disk, tahan 1 gagal) | RAID 10 = cepat + aman (50% kapasitas).",
+    "sumber_nama": "SNIA Storage Architecture & RAID Level Standards",
+    "sumber_url": "https://www.snia.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-072"
+  },
+  {
+    "id": 313,
+    "no": 313,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Virtualisasi (Hypervisor Type 1 vs Type 2) & Container",
+    "soal": "Dalam pembangunan cluster virtualisasi di ruang server balai, administrator memasang VMware ESXi / Proxmox VE langsung di atas perangkat keras fisik tanpa memerlukan sistem operasi host seperti Windows/Ubuntu desktop terlebih dahulu, serta menjalankan aplikasi dalam container Docker. Pernyataan yang paling akurat mengenai arsitektur tersebut adalah...",
+    "opsi": {
+      "A": "Proxmox VE/ESXi adalah Hypervisor Type 2, sedangkan container Docker selalu memvirtualisasikan kernel OS penuh per aplikasi",
+      "B": "Container tidak memiliki isolasi file system maupun jaringan sama sekali",
+      "C": "Hypervisor Type 1 selalu berjalan di dalam VirtualBox pada sistem operasi desktop",
+      "D": "Proxmox VE/ESXi adalah Bare-metal Hypervisor (Type 1), sedangkan container Docker berbagi kernel OS host dan mengisolasi proses menggunakan namespace dan cgroups",
+      "E": "Docker membutuhkan sistem operasi tamu penuh (Guest OS) terpisah di setiap container"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Hypervisor Type 1 (Bare-metal: ESXi, Proxmox KVM, Hyper-V Server) berjalan langsung di atas hardware fisik dengan overhead rendah. Hypervisor Type 2 (Hosted: VirtualBox, VMware Workstation) berjalan di atas OS host. Container (Docker) lebih ringan dari VM karena berbagi kernel host namun tetap terisolasi lewat Linux Namespaces (isolasi view PID/net/mount) dan cgroups (pembatasan CPU/RAM).",
+    "analisis_opsi": {
+      "A": "Terbalik: ESXi/Proxmox adalah Type 1, dan container justru berbagi kernel host tanpa kernel tamu terpisah.",
+      "B": "Container tetap terisolasi menggunakan network/mount/PID namespaces.",
+      "C": "VirtualBox adalah contoh Hypervisor Type 2 (Hosted).",
+      "D": "Tepat! Type 1 = bare-metal langsung di hardware; Container = berbagi kernel OS host memakai namespaces & cgroups.",
+      "E": "Kehadiran Guest OS penuh merupakan ciri Virtual Machine (VM), bukan Container."
+    },
+    "tips": "Type 1 = langsung di hardware (ESXi/Proxmox/KVM); Type 2 = di atas OS (VirtualBox). Container = share kernel + namespace + cgroups.",
+    "sumber_nama": "Linux Kernel Containers (Namespaces/cgroups) & Virtualization Guide",
+    "sumber_url": "https://docs.docker.com",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-073"
+  },
+  {
+    "id": 314,
+    "no": 314,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Cloud Computing (IaaS, PaaS, SaaS)",
+    "soal": "Sebuah instansi pemerintah menyewa infrastruktur mesin virtual (VM), virtual network, dan blok penyimpanan dari penyedia Cloud / PDN, lalu Pranata Komputer menginstal sendiri sistem operasi Ubuntu Server, runtime Python, database PostGIS, dan kode aplikasi balai di atasnya. Model layanan komputasi awan ini adalah...",
+    "opsi": {
+      "A": "SaaS (Software as a Service)",
+      "B": "PaaS (Platform as a Service)",
+      "C": "IaaS (Infrastructure as a Service)",
+      "D": "FaaS (Function as a Service)",
+      "E": "On-Premises Bare Metal Colocation tanpa virtualisasi"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Berdasarkan definisi NIST SP 800-145: IaaS menyewakan sumber daya komputasi dasar (VM, storage, network — penyewa mengelola sendiri OS, middleware, runtime, dan aplikasi); PaaS menyediakan runtime/platform siap deploy kode; SaaS menyediakan aplikasi jadi siap pakai oleh pengguna akhir.",
+    "analisis_opsi": {
+      "A": "Pada SaaS (seperti Google Workspace/Zoom), penyewa langsung memakai aplikasi jadi tanpa mengelola OS maupun server.",
+      "B": "Pada PaaS, penyedia sudah mengelola OS dan runtime sehingga pengguna tinggal men-deploy kode aplikasi.",
+      "C": "Tepat! Penyewa mengelola mulai dari Sistem Operasi hingga aplikasi di atas VM virtual adalah model IaaS.",
+      "D": "FaaS (Serverless) hanya mengeksekusi fungsi kode per event tanpa mengelola OS/VM.",
+      "E": "Layanan menggunakan VM virtual dari penyedia Cloud, bukan sekadar sewa rak fisik."
+    },
+    "tips": "Kelola OS + Runtime + App sendiri = IaaS | Kelola App + Data saja (OS diurus vendor) = PaaS | Langsung pakai jadi = SaaS.",
+    "sumber_nama": "NIST SP 800-145 Definition of Cloud Computing",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-074"
+  },
+  {
+    "id": 315,
+    "no": 315,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - NAT & Reverse Proxy Load Balancing",
+    "soal": "Agar 3 buah server backend aplikasi portal layanan mampu melayani lonjakan ribuan pengguna secara merata menggunakan satu alamat IP publik dan satu nama domain HTTPS, sekaligus menyembunyikan IP internal masing-masing server backend, perangkat atau layanan yang diletakkan di depan ketiga server tersebut adalah...",
+    "opsi": {
+      "A": "DHCP Relay Agent",
+      "B": "ARP Broadcast Switch",
+      "C": "DNS Recursive Resolver",
+      "D": "TFTP Boot Server",
+      "E": "Reverse Proxy / Load Balancer (Layer 7 / Layer 4)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Reverse Proxy & Load Balancer (seperti Nginx, HAProxy, Cloudflare, atau ALB) menerima permintaan eksternal atas nama server backend, melakukan terminasi TLS, serta membagi beban lalu lintas secara merata (Round Robin, Least Connections, IP Hash) sambil menjaga IP internal backend tetap tersembunyi.",
+    "analisis_opsi": {
+      "A": "DHCP Relay meneruskan broadcast permintaan IP DHCP klien antar-subnet.",
+      "B": "Switch L2 tidak menyeimbangkan beban HTTP antar-server aplikasi.",
+      "C": "DNS Resolver menerjemahkan domain menjadi IP, namun tidak melakukan proxy kesehatan koneksi aktif aplikasi.",
+      "D": "TFTP digunakan untuk boot jaringan / transfer firmware sederhana.",
+      "E": "Tepat! Load Balancer / Reverse Proxy membagi beban trafik antar-node backend serta menjadi titik terminasi HTTPS tunggal."
+    },
+    "tips": "Satu pintu publik untuk banyak server aplikasi di belakangnya + cek health check = Load Balancer / Reverse Proxy.",
+    "sumber_nama": "Nginx / HAProxy Load Balancing & Reverse Proxy Architecture",
+    "sumber_url": "https://nginx.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-075"
+  },
+  {
+    "id": 316,
+    "no": 316,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Identifikasi Alamat IPv6",
+    "soal": "Dalam migrasi jaringan pemerintahan ke IPv6 (128-bit), berikut ini yang merupakan alamat **loopback** IPv6 (padanan `127.0.0.1` pada IPv4) dan alamat **Link-Local** IPv6 secara berurutan adalah...",
+    "opsi": {
+      "A": "`127.0.0.1` dan `169.254.0.0/16`",
+      "B": "`ff02::1` dan `fc00::/7`",
+      "C": "`::/0` dan `2001:db8::/32`",
+      "D": "`::1/128` dan `fe80::/10`",
+      "E": "`192.168.1.1` dan `fe00::/8`"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Standar pengalamatan IPv6 (RFC 4291): Loopback = `::1/128`; Unspecified = `::/128`; Link-Local (hanya di satu segmen lokal, padanan 169.254.x.x) = `fe80::/10`; Unique Local Address (padanan private IPv4) = `fc00::/7` (`fd00::/8`); Multicast = `ff00::/8`; Dokumentasi = `2001:db8::/32`.",
+    "analisis_opsi": {
+      "A": "Keduanya adalah alamat IPv4 (32-bit).",
+      "B": "`ff02::1` adalah multicast semua node lokal, dan `fc00::/7` adalah Unique Local (ULA).",
+      "C": "`::/0` adalah default route IPv6, sedangkan `2001:db8::/32` khusus contoh dokumentasi.",
+      "D": "Tepat! Loopback IPv6 adalah `::1/128` dan prefix Link-Local adalah `fe80::/10`.",
+      "E": "Campuran IPv4 private dan prefix tidak tepat."
+    },
+    "tips": "IPv6 wajib hafal: `::1` = Loopback | `fe80::/10` = Link-Local | `fc00::/7` = Unique Local | `ff00::/8` = Multicast.",
+    "sumber_nama": "RFC 4291 IPv6 Addressing Architecture",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-076"
+  },
+  {
+    "id": 317,
+    "no": 317,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - IDS vs IPS",
+    "soal": "Perbedaan mendasar antara Intrusion Detection System (IDS) dan Intrusion Prevention System (IPS) saat ditempatkan pada arsitektur keamanan jaringan instansi adalah...",
+    "opsi": {
+      "A": "IDS hanya bekerja di kabel fiber optik, sedangkan IPS di Wi-Fi",
+      "B": "IDS mengenkripsi data pengguna, sedangkan IPS menghapus sistem operasi server",
+      "C": "IDS bersifat pasif (memantau salinan trafik/SPAN dan memberi peringatan/alert tanpa memutus paket), sedangkan IPS ditempatkan inline dan mampu secara aktif memblokir atau menjatuhkan paket berbahaya secara real-time",
+      "D": "IPS tidak dapat mendeteksi signature serangan sama sekali",
+      "E": "IDS selalu menggantikan kebutuhan antivirus endpoint dan firewall"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "IDS beroperasi out-of-band (memantau port mirroring/TAP) sehingga hanya mendeteksi & mengirim alert ke SIEM/admin tanpa mengganggu trafik jika gagal. IPS ditempatkan inline di jalur paket utama sehingga bisa langsung memblokir/drop trafik mencurigakan saat serangan terdeteksi.",
+    "analisis_opsi": {
+      "A": "Keduanya tidak dibatasi oleh jenis media fisik fiber atau Wi-Fi.",
+      "B": "Fungsi enkripsi dan penghapusan OS keliru total.",
+      "C": "Tepat! IDS = pasif memantau & memberi alert; IPS = inline aktif memblokir paket berbahaya.",
+      "D": "Baik IDS maupun IPS sama-sama memakai deteksi berbasis signature maupun anomali.",
+      "E": "Firewall dan endpoint security (EDR) tetap diperlukan dalam defense in depth."
+    },
+    "tips": "D = Detection (pasif, pantau + alert). P = Prevention (inline aktif cegah/drop paket).",
+    "sumber_nama": "NIST SP 800-94 Guide to IDPS",
+    "sumber_url": "https://csrc.nist.gov",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-077"
+  },
+  {
+    "id": 318,
+    "no": 318,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - VPN IPsec vs TLS/WireGuard",
+    "soal": "Untuk menghubungkan seluruh cabang Balai Pengelolaan Lahan dan Irigasi Pertanian di daerah dengan server internal pusat secara terenkripsi menyeluruh antar-jaringan (Site-to-Site Tunnel) pada level Layer 3 IP, protokol VPN standar yang lazim diterapkan di router gateway adalah...",
+    "opsi": {
+      "A": "HTTP Basic Auth lewat port 80",
+      "B": "IPsec (ESP + IKEv2)",
+      "C": "Telnet Clear-Text Socket",
+      "D": "SNMPv1 Community Public",
+      "E": "POP3 Unencrypted Tunnel"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "IPsec (Internet Protocol Security, menggunakan Encapsulating Security Payload / ESP serta pertukaran kunci IKEv2) beroperasi di Network Layer (Layer 3) dan merupakan standar industri untuk menghubungkan router gateway kantor cabang ke pusat melalui terowongan terenkripsi Site-to-Site VPN.",
+    "analisis_opsi": {
+      "A": "HTTP Basic Auth hanya encoding Base64 yang tidak terenkripsi dan tidak membentuk tunnel Layer 3.",
+      "B": "Tepat! IPsec (IKEv2 + ESP) beroperasi di Layer 3 untuk Site-to-Site VPN antar-kantor yang aman.",
+      "C": "Telnet mengirim seluruh data termasuk password dalam teks terbuka tanpa enkripsi.",
+      "D": "SNMPv1 memakai community string plain-text untuk pemantauan perangkat, bukan VPN.",
+      "E": "POP3 adalah protokol email lama tanpa fungsi VPN."
+    },
+    "tips": "Site-to-Site VPN antar-router cabang & pusat pada Layer 3 = IPsec (ESP + IKEv2).",
+    "sumber_nama": "RFC 4301 Security Architecture for the Internet Protocol (IPsec)",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-078"
+  },
+  {
+    "id": 319,
+    "no": 319,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Protokol Pemantauan Jaringan (SNMP & Syslog)",
+    "soal": "Administrator jaringan mengonfigurasi seluruh switch, router, dan firewall agar mengirimkan notifikasi peristiwa secara real-time saat suhu CPU meningkat atau link port mati serta mengizinkan server pemantau Zabbix/Prometheus menarik metrik penggunaan bandwidth. Dua protokol standar yang berperan dalam pemantauan tersebut adalah...",
+    "opsi": {
+      "A": "RDP dan VNC",
+      "B": "SMTP dan IMAP",
+      "C": "FTP dan SFTP",
+      "D": "BGP dan OSPF",
+      "E": "SNMP (Simple Network Management Protocol) dan Syslog"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "SNMP (khususnya SNMPv3 yang terenkripsi dan berautentikasi) memungkinkan NMS/Zabbix melakukan polling metrik OID MIB maupun menerima Trap dari perangkat jaringan, sedangkan Syslog mengumpulkan log peristiwa sistem secara terpusat ke log server (port UDP 514 / TLS 6514).",
+    "analisis_opsi": {
+      "A": "RDP dan VNC adalah protokol kendali layar jarak jauh (remote desktop).",
+      "B": "SMTP dan IMAP adalah protokol pertukaran dan pembacaan email.",
+      "C": "FTP dan SFTP adalah protokol transfer berkas.",
+      "D": "BGP dan OSPF adalah protokol perutean dinamis (routing).",
+      "E": "Tepat! SNMP (polling metrik MIB/Trap) dan Syslog (pengiriman log terpusat) adalah tulang punggung network monitoring."
+    },
+    "tips": "Pemantauan switch/router & kumpul log = SNMP (terbaik SNMPv3) + Syslog.",
+    "sumber_nama": "RFC 3411 (SNMPv3) & RFC 5424 (Syslog)",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-079"
+  },
+  {
+    "id": 320,
+    "no": 320,
+    "kategori": "SKB",
+    "subkategori": "Infrastruktur TI - Kubernetes Orchestration",
+    "soal": "Ketika puluhan layanan mikro aplikasi geospasial dikemas dalam Docker container dan instansi membutuhkan mekanisme otomatis untuk me-restart container yang crash, menambah replika secara dinamis saat trafik naik, serta melakukan rolling update tanpa downtime, platform yang paling tepat digunakan adalah...",
+    "opsi": {
+      "A": "FileZilla Client",
+      "B": "Cronjob Bash Tunggal tanpa cluster",
+      "C": "Memcached Standalone",
+      "D": "Kubernetes (Container Orchestration)",
+      "E": "BIOS Bootloader Manager"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Kubernetes (K8s) adalah platform orkestrasi container yang menangani penjadwalan Pod antar-node, self-healing (otomatis restart container gagal), Horizontal Pod Autoscaling (HPA), service discovery, serta rolling update/rollback tanpa henti.",
+    "analisis_opsi": {
+      "A": "FileZilla hanyalah aplikasi klien transfer berkas FTP/SFTP.",
+      "B": "Cronjob tunggal tidak mampu mengorkestrasi penskalaan dan layanan terdistribusi lintas server.",
+      "C": "Memcached adalah sistem caching memori key-value.",
+      "D": "Tepat! Kubernetes melakukan self-healing, autoscaling, dan zero-downtime rolling update untuk container.",
+      "E": "BIOS menginisialisasi perangkat keras saat komputer dinyalakan."
+    },
+    "tips": "Kelola ratusan container + auto-restart + auto-scale + rolling update = Kubernetes (Pod, Deployment, Service).",
+    "sumber_nama": "Kubernetes Official Architecture Documentation",
+    "sumber_url": "https://kubernetes.io/docs/",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-080"
+  },
+  {
+    "id": 321,
+    "no": 321,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Pemodelan UML Class Diagram (Dengan Diagram)",
+    "soal": "Perhatikan cuplikan UML Class Diagram sistem pencatatan kondisi irigasi berikut. Notasi wajik penuh berwarna hitam (`◆`) pada sisi class `PesananIrigasi` menuju `DetailSaluran` dengan multiplisitas `1 .. *` menyatakan hubungan...",
+    "opsi": {
+      "A": "Composition (Komposisi kuat — siklus hidup DetailSaluran bergantung mutlak pada PesananIrigasi)",
+      "B": "Aggregation (Agregasi lemah — anak tetap bisa hidup mandiri tanpa induk)",
+      "C": "Generalization (Pewarisan)",
+      "D": "Dependency (Ketergantungan sementara melalui parameter metode)",
+      "E": "Realization (Implementasi Interface)"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 1,
+    "pembahasan": "Pada UML Class Diagram: wajik kosong (`◇`) melambangkan Aggregation (hubungan 'has-a' lemah di mana objek bagian tetap eksis meski objek induk dihapus); sedangkan wajik penuh hitam (`◆`) melambangkan Composition (hubungan 'owns-a' kuat: bila induk dihapus, seluruh objek bagian `DetailSaluran` ikut lenyap).",
+    "analisis_opsi": {
+      "A": "Tepat! Wajik hitam penuh (`◆`) adalah Composition, menandakan kepemilikan siklus hidup yang erat.",
+      "B": "Aggregation dilambangkan oleh wajik KOSONG putih (`◇`), bukan wajik penuh hitam.",
+      "C": "Generalization (pewarisan) dilambangkan dengan garis berpanah segitiga kosong menuju superclass.",
+      "D": "Dependency digambarkan dengan garis putus-putus berpanah terbuka.",
+      "E": "Realization digambarkan dengan garis putus-putus berpanah segitiga kosong."
+    },
+    "tips": "UML Wajik Putih (`◇`) = Agregasi (lepas-pisah boleh); Wajik Hitam (`◆`) = Komposisi (induk mati, anak ikut hilang!).",
+    "sumber_nama": "OMG Unified Modeling Language (UML 2.5) Specification",
+    "sumber_url": "https://www.omg.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-081",
+    "media": "<svg viewBox=\"0 0 520 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:520px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"510\" height=\"145\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"38\" width=\"155\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"64\" x2=\"185\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"107\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">PesananIrigasi</text><text x=\"40\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- nomorDokumen</text><text x=\"40\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">+ hitungDebit()</text><rect x=\"325\" y=\"38\" width=\"165\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"325\" y1=\"64\" x2=\"490\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"407\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">DetailSaluran</text><text x=\"335\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- panjangMeter</text><text x=\"335\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">- kondisiTersier</text><polygon points=\"185,77 203,69 221,77 203,85\" fill=\"#0f4c81\" stroke=\"#0f4c81\" stroke-width=\"1.5\"/><line x1=\"221\" y1=\"77\" x2=\"325\" y2=\"77\" stroke=\"#0f4c81\" stroke-width=\"2\"/><text x=\"272\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">1 .. *</text></svg>",
+    "image_data": "<svg viewBox=\"0 0 520 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:520px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"510\" height=\"145\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"38\" width=\"155\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"64\" x2=\"185\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"107\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">PesananIrigasi</text><text x=\"40\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- nomorDokumen</text><text x=\"40\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">+ hitungDebit()</text><rect x=\"325\" y=\"38\" width=\"165\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"325\" y1=\"64\" x2=\"490\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"407\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">DetailSaluran</text><text x=\"335\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- panjangMeter</text><text x=\"335\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">- kondisiTersier</text><polygon points=\"185,77 203,69 221,77 203,85\" fill=\"#0f4c81\" stroke=\"#0f4c81\" stroke-width=\"1.5\"/><line x1=\"221\" y1=\"77\" x2=\"325\" y2=\"77\" stroke=\"#0f4c81\" stroke-width=\"2\"/><text x=\"272\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">1 .. *</text></svg>"
+  },
+  {
+    "id": 322,
+    "no": 322,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Metodologi Agile Scrum (Sprint Review vs Sprint Retrospective)",
+    "soal": "Di akhir setiap Sprint dalam metodologi Scrum, tim pengembang berkumpul khusus secara internal bersama Scrum Master dan Product Owner untuk mengevaluasi cara kerja tim, hambatan proses kolaborasi, serta merumuskan perbaikan untuk Sprint berikutnya (bukan mendemonstrasikan aplikasi). Pertemuan ini disebut...",
+    "opsi": {
+      "A": "Daily Standup",
+      "B": "Sprint Planning",
+      "C": "Sprint Review",
+      "D": "Backlog Grooming",
+      "E": "Sprint Retrospective"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Perbedaan dua agenda akhir Sprint: `Sprint Review` berfokus pada INSPEKSI PRODUK (mendemonstrasikan Increment aplikasi kepada pemangku kepentingan/stakeholder); sedangkan `Sprint Retrospective` berfokus pada INSPEKSI PROSES & TIM internal agar cara kerja di Sprint berikutnya lebih baik.",
+    "analisis_opsi": {
+      "A": "Daily Standup adalah sinkronisasi harian 15 menit membahas progres dan blocker.",
+      "B": "Sprint Planning dilakukan di AWAL Sprint untuk menentukan target pekerjaan Sprint.",
+      "C": "Sprint Review adalah demo hasil produk aplikasi ke stakeholder, bukan refleksi proses internal.",
+      "D": "Backlog Refinement/Grooming memperjelas rincian item di Product Backlog.",
+      "E": "Tepat! Sprint Retrospective mengevaluasi orang, relasi, proses, dan alat kerja tim internal."
+    },
+    "tips": "Review = cek HASIL PRODUK bersama user/stakeholder. Retrospective = refleksi CARA KERJA tim internal.",
+    "sumber_nama": "The Scrum Guide (Schwaber & Sutherland)",
+    "sumber_url": "https://scrumguides.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-082"
+  },
+  {
+    "id": 323,
+    "no": 323,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Model SDLC (Spiral vs Waterfall vs Prototyping)",
+    "soal": "Sebuah proyek sistem kendali irigasi otomatis berskala besar memiliki tingkat ketidakpastian teknologi tinggi dan risiko kegagalan fatal apabila salah spesifikasi di awal. Model SDLC yang memadukan pendekatan iteratif sekaligus mewajibkan tahapan **Analisis Risiko (Risk Analysis)** di setiap putaran siklusnya adalah...",
+    "opsi": {
+      "A": "Model Waterfall Klasik",
+      "B": "Code and Fix",
+      "C": "Model Big Bang",
+      "D": "Model V-Shape Statis",
+      "E": "Model Spiral (Boehm)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Model Spiral (Barry Boehm) merupakan model SDLC evolusioner berisiko rendah yang setiap putarannya terdiri dari 4 kuadran: (1) Penetapan tujuan & batasan, (2) Evaluasi alternatif dan **Analisis Risiko** (plus prototipe), (3) Pengembangan & pengujian, (4) Perencanaan fase berikutnya.",
+    "analisis_opsi": {
+      "A": "Waterfall bersifat linier kaku sehingga tidak iteratif dan kurang adaptif terhadap risiko ketidakpastian tinggi.",
+      "B": "Code and Fix dilakukan tanpa desain maupun analisis risiko.",
+      "C": "Big Bang tidak memiliki perencanaan dan analisis risiko formal.",
+      "D": "V-Model lebih menekankan keterlacakan tiap fase analisis dengan level pengujiannya, bukan siklus manajemen risiko iteratif.",
+      "E": "Tepat! Ciri khas pembeda Model Spiral Boehm adalah penekanan berulang pada Risk Analysis di setiap iterasi."
+    },
+    "tips": "Kata kunci soal SDLC menyebut 'analisis risiko mendalam di setiap iterasi/putaran' -> selalu jawab Model Spiral!",
+    "sumber_nama": "Pressman / Sommerville - Software Engineering (SDLC Models)",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-083"
+  },
+  {
+    "id": 324,
+    "no": 324,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - RESTful API Methods & Idempotency",
+    "soal": "Dalam desain arsitektur REST API modern untuk pembaruan data jaringan irigasi, metode HTTP manakah yang **TIDAK bersifat idempotent** secara semantik (artinya memanggil endpoint yang sama berulang kali berpotensi menciptakan sumber daya baru setiap pemanggilan)?",
+    "opsi": {
+      "A": "POST",
+      "B": "PUT",
+      "C": "DELETE",
+      "D": "GET",
+      "E": "HEAD"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Suatu operasi disebut *idempotent* jika eksekusi identik berulang menghasilkan keadaan akhir server yang sama seperti eksekusi satu kali. `GET`, `HEAD`, `PUT` (timpa penuh di URI yang sama), dan `DELETE` bersifat idempotent. Sebaliknya, `POST` tidak idempotent karena tiap request menciptakan entitas baru.",
+    "analisis_opsi": {
+      "A": "Tepat! `POST` umumnya membuat resource baru tiap panggilan sehingga tidak bersifat idempotent.",
+      "B": "`PUT` mengganti sumber daya pada URI target secara penuh sehingga eksekusi berulang memberi hasil akhir identik.",
+      "C": "`DELETE` menghapus resource pada URI spesifik sehingga status akhir server sama saja.",
+      "D": "`GET` hanya membaca data tanpa mengubah state server (safe dan idempotent).",
+      "E": "`HEAD` sama seperti `GET` tanpa body respons (safe & idempotent)."
+    },
+    "tips": "GET/HEAD (aman+idempotent) | PUT/DELETE (ubah data tapi idempotent) | POST/PATCH umum (non-idempotent).",
+    "sumber_nama": "RFC 9110 HTTP Semantics - Safe and Idempotent Methods",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-084"
+  },
+  {
+    "id": 325,
+    "no": 325,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - HTTP Status Codes",
+    "soal": "Saat aplikasi klien mengirim permintaan REST API ke server untuk mengubah konfigurasi sistem balai dengan token sesi yang valid (user berhasil dikenali), namun akun pengguna tersebut tidak memiliki hak peran (role) admin untuk aksi tersebut, kode status HTTP yang paling tepat dikembalikan server adalah...",
+    "opsi": {
+      "A": "200 OK",
+      "B": "401 Unauthorized",
+      "C": "403 Forbidden",
+      "D": "404 Not Found",
+      "E": "503 Service Unavailable"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Perbedaan kritis autentikasi vs otorisasi di HTTP: `401 Unauthorized` berarti belum terautentikasi (token tidak ada/salah/kedaluwarsa -> gagal login); `403 Forbidden` berarti identitas user SUDAH terautentikasi valid, namun ia tidak diizinkan mengakses sumber daya/aksi tersebut.",
+    "analisis_opsi": {
+      "A": "`200 OK` menyatakan permintaan berhasil dieksekusi.",
+      "B": "`401` digunakan ketika klien belum login atau token autentikasinya invalid/kedaluwarsa.",
+      "C": "Tepat! User sudah login valid tetapi kurang hak akses/role = `403 Forbidden`.",
+      "D": "`404 Not Found` menandakan URL atau sumber daya tidak ditemukan.",
+      "E": "`503` menandakan server sedang tidak tersedia atau overload sementara."
+    },
+    "tips": "Belum login / token salah = 401. Sudah login tapi dilarang karena beda role/izin = 403 Forbidden!",
+    "sumber_nama": "RFC 9110 HTTP Status Code Definitions",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-085"
+  },
+  {
+    "id": 326,
+    "no": 326,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Pemrograman Berorientasi Objek (Polymorphism)",
+    "soal": "Dalam perancangan OOP perangkat lunak perhitungan hidraulika, dibuat kelas abstrak `BangunanAir` dengan metode `hitungDebit()`. Subclass `PintuUkurRomijn` dan `BendungAmbangLebar` masing-masing mengimplementasikan rumus perhitungan berbeda dengan nama metode `hitungDebit()` yang sama saat dipanggil secara seragam melalui antarmuka induk. Konsep OOP yang diterapkan tersebut adalah...",
+    "opsi": {
+      "A": "Encapsulation",
+      "B": "Singleton Instantiation",
+      "C": "Relational Normalization",
+      "D": "Procedural Coupling",
+      "E": "Polymorphism"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Polymorphism ('banyak bentuk') memungkinkan objek dari berbagai kelas turunan merespons pemanggilan metode bernama sama dengan perilaku spesifik masing-masing kelas secara seragam lewat tipe induknya.",
+    "analisis_opsi": {
+      "A": "Encapsulation menyembunyikan data internal (private) dan memaparkannya lewat metode terkontrol.",
+      "B": "Singleton adalah design pattern yang membatasi hanya satu instansi kelas.",
+      "C": "Normalisasi adalah konsep perancangan basis data relasional.",
+      "D": "Coupling adalah ukuran ketergantungan antar-modul.",
+      "E": "Tepat! Satu antarmuka metode `hitungDebit()` dengan implementasi perilaku berbeda antar-subclass adalah Polymorphism."
+    },
+    "tips": "4 Pilar OOP: Encapsulation (bungkus/sembunyi data), Inheritance (waris), Polymorphism (nama sama beda perilaku), Abstraction (kontrak abstrak).",
+    "sumber_nama": "Object-Oriented Analysis and Design (Booch / Gamma)",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-086"
+  },
+  {
+    "id": 327,
+    "no": 327,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Pengujian Perangkat Lunak (Black-Box BVA)",
+    "soal": "Sebuah kolom input persentase tingkat efisiensi irigasi menerima angka bilangan bulat valid dari `1` hingga `100`. Jika QA menerapkan teknik Black-Box **Boundary Value Analysis (BVA)** untuk menguji batas minimum dan maksimum dengan meminimalkan jumlah kasus uji, kumpulan nilai batas kritis yang wajib diuji adalah...",
+    "opsi": {
+      "A": "Hanya angka 50 saja sebagai nilai tengah",
+      "B": "10, 20, 30, 40, 50",
+      "C": "-500, 250, 1000",
+      "D": "0, 1, 2, 99, 100, 101",
+      "E": "Melihat isi perulangan `for` di kode sumber backend"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Boundary Value Analysis (BVA) merupakan teknik Black-Box testing yang menguji nilai tepat di tepi batas, tepat di dalam batas, dan tepat di luar batas valid (untuk rentang 1..100: batas bawah `0, 1, 2` serta batas atas `99, 100, 101`) karena bug paling kerap muncul di kondisi batas (`<` vs `<=`).",
+    "analisis_opsi": {
+      "A": "Menguji nilai tengah saja melewatkan kesalahan di tepi batas.",
+      "B": "Angka kelipatan 10 di tengah tidak menguji celah batas `1` dan `100`.",
+      "C": "Nilai jauh di luar rentang kurang peka menemukan kesalahan off-by-one (`<=` vs `<`).",
+      "D": "Tepat! `0` (invalid luar bawah), `1` (min valid), `2` (dalam bawah), `99` (dalam atas), `100` (maks valid), `101` (invalid luar atas).",
+      "E": "Menelaah struktur loop kode sumber adalah White-Box testing, bukan Black-Box."
+    },
+    "tips": "BVA selalu uji nilai tepat di batas: `(min-1, min, min+1)` dan `(max-1, max, max+1)`.",
+    "sumber_nama": "ISTQB Foundation Level - Black-Box Test Techniques",
+    "sumber_url": "https://www.istqb.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-087"
+  },
+  {
+    "id": 328,
+    "no": 328,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Kompleksitas Algoritma & Struktur Data",
+    "soal": "Dalam aplikasi backend yang perlu mengecek apakah nomor registrasi ID petak sawah sudah pernah diproses di antara 1 juta data terurut maupun tidak terurut dalam waktu rata-rata konstan $O(1)$ per pencarian, struktur data yang paling efisien di memori adalah...",
+    "opsi": {
+      "A": "Linked List tunggal dengan pencarian linear $O(n)$",
+      "B": "Queue FIFO dengan pengulangan penuh",
+      "C": "Bubble Sort setiap kali data dicari $O(n^2)$",
+      "D": "Stack LIFO dengan penelusuran dari atas ke bawah",
+      "E": "Hash Table / HashSet (atau Dictionary)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Hash Table / HashSet memetakan kunci memakai fungsi hash ke alamat bucket sehingga operasi pencarian (`lookup`), penyisipan, dan penghapusan memiliki kompleksitas rata-rata $O(1)$ (waktu konstan), jauh lebih cepat daripada Linked List/Array tak terurut $O(n)$ maupun Binary Search $O(\\log n)$.",
+    "analisis_opsi": {
+      "A": "Linked List membutuhkan iterasi berurutan dengan kompleksitas waktu $O(n)$.",
+      "B": "Queue bersifat FIFO untuk antrean tugas, lookup tetap $O(n)$.",
+      "C": "Bubble Sort adalah algoritma pengurutan $O(n^2)$, bukan struktur data lookup cepat.",
+      "D": "Stack bersifat LIFO untuk riwayat tumpukan, pencarian elemen tetap $O(n)$.",
+      "E": "Tepat! Hash Table / HashSet memberi waktu pencarian rata-rata konstan $O(1)$."
+    },
+    "tips": "Pencarian rata-rata O(1) = Hash Table / HashSet; Pencarian data terurut O(log n) = Binary Search / B-Tree.",
+    "sumber_nama": "Cormen et al. - Introduction to Algorithms (CLRS)",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-088"
+  },
+  {
+    "id": 329,
+    "no": 329,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Struktur Data Stack (LIFO) vs Queue (FIFO)",
+    "soal": "Sebuah modul pemroses pekerjaan konversi file peta raster berukuran besar memproses permintaan berdasarkan urutan waktu kedatangan (yang masuk paling awal dikerjakan paling dulu). Sementara itu, fitur tombol Undo pada editor desain saluran membatalkan langkah yang terakhir kali dikerjakan. Kedua fitur tersebut berturut-turut menggunakan konsep struktur data...",
+    "opsi": {
+      "A": "Stack (LIFO) dan Queue (FIFO)",
+      "B": "Binary Tree dan Graph Siklik",
+      "C": "Queue (FIFO) dan Stack (LIFO)",
+      "D": "Min-Heap dan Adjacency Matrix",
+      "E": "Circular Buffer dan Hash Map"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Antrean job berurutan berdasarkan kedatangan memakai **Queue** yang berprinsip **FIFO (First In, First Out)**. Fitur pembatalan langkah terakhir (Undo/Backtracking/Call Stack) memakai **Stack** yang berprinsip **LIFO (Last In, First Out)**.",
+    "analisis_opsi": {
+      "A": "Terbalik antara manajemen antrean job dan riwayat undo.",
+      "B": "Tree dan Graph dipakai untuk hierarki atau relasi jaringan simpul.",
+      "C": "Tepat! Pemroses antrean tugas = Queue (FIFO); fitur Undo langkah terakhir = Stack (LIFO).",
+      "D": "Heap untuk antrean prioritas berbobot, bukan antrean arrival order murni.",
+      "E": "Bukan pasangan konsep FIFO/LIFO standar."
+    },
+    "tips": "Antrean datang duluan dilayani duluan = Queue (FIFO). Tumpukan Undo terakhir dibatalkan duluan = Stack (LIFO).",
+    "sumber_nama": "Data Structures & Algorithms Fundamental Standards",
+    "sumber_url": "https://jdih.menpan.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-089"
+  },
+  {
+    "id": 330,
+    "no": 330,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - UML Sequence Diagram vs Activity Diagram",
+    "soal": "Tim analis ingin memodelkan alur interaksi pertukaran pesan antar-objek (Browser -> API Gateway -> Auth Service -> Database) lengkap dengan urutan kronologis waktu pemanggilan dari atas ke bawah serta garis hidup (*lifeline*). Jenis diagram UML yang paling tepat digunakan adalah...",
+    "opsi": {
+      "A": "Use Case Diagram",
+      "B": "Component Diagram",
+      "C": "Deployment Diagram",
+      "D": "Package Diagram",
+      "E": "Sequence Diagram"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Sequence Diagram adalah bagian dari UML Interaction Diagrams yang menampilkan kolaborasi objek dan urutan waktu pesan (*messages*) yang mengalir sepanjang *lifeline* vertikal.",
+    "analisis_opsi": {
+      "A": "Use Case Diagram memetakan aktor dan layanan fungsional sistem secara umum tanpa urutan pesan teknis.",
+      "B": "Component Diagram memperlihatkan antarmuka penyedia/konsumen antar komponen besar tanpa kronologi waktu.",
+      "C": "Deployment Diagram memetakan penempatan artefak perangkat lunak ke node server fisik/cloud.",
+      "D": "Package Diagram menunjukkan pengelompokan modul/paket namespace.",
+      "E": "Tepat! Sequence Diagram menggambarkan urutan waktu pertukaran pesan antar-komponen sepanjang lifeline."
+    },
+    "tips": "Kata kunci 'urutan waktu pesan antar-objek/service dari atas ke bawah + lifeline' = Sequence Diagram.",
+    "sumber_nama": "OMG Unified Modeling Language (UML) Interaction Diagrams",
+    "sumber_url": "https://www.omg.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-090"
+  },
+  {
+    "id": 331,
+    "no": 331,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - Pengolahan Multimedia (Raster vs Vector & Kompresi)",
+    "soal": "Balai akan mengunggah diagram skema jaringan irigasi ke portal web resmi agar tetap tajam pada berbagai ukuran layar ponsel maupun cetakan poster besar tanpa pecah (pixelated), sekaligus menampilkan foto udara kondisi bendung berformat ringan di web. Format gambar yang paling tepat dipilih berturut-turut adalah...",
+    "opsi": {
+      "A": "BMP mentah untuk skema diagram dan TIFF tanpa kompresi untuk foto udara",
+      "B": "PNG lossless beresolusi rendah 100px untuk poster dan MIDI untuk foto",
+      "C": "GIF 256 warna untuk skema poster besar dan WAV untuk foto udara",
+      "D": "SVG (Scalable Vector Graphics) untuk skema diagram dan WebP/JPEG untuk foto udara",
+      "E": "EXE executable untuk diagram dan TXT untuk foto udara"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Grafis Vektor (seperti SVG) tersusun dari persamaan matematis kurva/titik sehingga dapat diperbesar tak terbatas tanpa pecah dan berukuran sangat kecil untuk skema garis/ikon. Sementara foto alami/foto udara memiliki gradasi jutaan warna yang efisien dikompresi lossy modern memakai format **WebP** atau **JPEG**.",
+    "analisis_opsi": {
+      "A": "BMP dan TIFF tak terkompresi berukuran raksasa dan sangat lambat dimuat melalui web.",
+      "B": "Resolusi raster 100px akan pecah di poster dan MIDI adalah protokol musik digital.",
+      "C": "GIF terbatas 256 warna dan WAV adalah format audio.",
+      "D": "Tepat! SVG menjaga ketajaman skema vektor di segala resolusi, sedangkan WebP/JPEG optimal untuk foto alami.",
+      "E": "File EXE dan TXT bukan format aset gambar web."
+    },
+    "tips": "Skema/ikon/logo tajam di semua skala = Vector (SVG). Foto nyata / foto drone web ringan = Raster WebP / JPEG.",
+    "sumber_nama": "W3C SVG Specification & Web Multimedia Compression",
+    "sumber_url": "https://www.w3.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-091"
+  },
+  {
+    "id": 332,
+    "no": 332,
+    "kategori": "SKB",
+    "subkategori": "Sistem Informasi - API Autentikasi JWT & Stateless Session",
+    "soal": "Dalam arsitektur microservices modern, server autentikasi menerbitkan JSON Web Token (JWT) kepada klien. Alasan utama pengembang TIDAK boleh menyimpan data sensitif seperti password atau nomor rahasia langsung di bagian payload JWT tanpa enkripsi tambahan (JWE) adalah...",
+    "opsi": {
+      "A": "Payload JWT otomatis kedaluwarsa dalam 1 milidetik",
+      "B": "Payload JWT selalu hilang saat melewati API Gateway",
+      "C": "JWT hanya bisa dibaca oleh database Oracle",
+      "D": "Payload JWT standar (JWS) hanya di-encode menggunakan Base64Url sehingga dapat dibaca siapa pun yang memegang token, meski tanda tangannya tidak dapat dipalsukan",
+      "E": "Base64Url menghapus seluruh huruf vokal dari payload"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "JWT (khususnya JWS — JSON Web Signature) terdiri dari tiga bagian dipisah titik: `Header.Payload.Signature`. Header dan Payload di-encode memakai Base64Url (BUKAN enkripsi!). Signature mencegah manipulasi isi payload, namun siapa pun yang memiliki token dapat mendecode dan membaca isi payload secara langsung.",
+    "analisis_opsi": {
+      "A": "Masa kedaluwarsa JWT diatur fleksibel melalui klaim `exp`.",
+      "B": "Token diteruskan utuh melalui header HTTP `Authorization: Bearer <token>`.",
+      "C": "JWT bersifat agnostik platform terhadap bahasa maupun DBMS.",
+      "D": "Tepat! JWS menjamin integritas tanda tangan terhadap pemalsuan, namun isi Payload hanyalah Base64Url encoding sehingga bersifat terbaca (transparent).",
+      "E": "Base64Url merepresentasikan seluruh byte secara aman di URL tanpa menghapus karakter data."
+    },
+    "tips": "Ingat jebakan klasik JWT: Payload JWT standar hanya di-encode Base64Url (TIDAK dienkripsi!), jadi dilarang taruh rahasia/password di payload.",
+    "sumber_nama": "RFC 7519 JSON Web Token (JWT)",
+    "sumber_url": "https://www.ietf.org",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-092"
+  },
+  {
+    "id": 333,
+    "no": 333,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Tugas Pokok BPLIP (Ditjen LIP)",
+    "soal": "Sesuai struktur organisasi Kementerian Pertanian Republik Indonesia di bawah Direktorat Jenderal Lahan dan Irigasi Pertanian (Ditjen LIP), unit pelaksana teknis seperti **Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) Kelas I Bandung** memiliki tugas pokok menyelenggarakan...",
+    "opsi": {
+      "A": "Pengelolaan dan pengembangan lahan serta irigasi tersier pertanian",
+      "B": "Penerbitan paspor dan perizinan impor daging beku di pelabuhan internasional",
+      "C": "Pengaturan suku bunga pinjaman perbankan komersial tingkat nasional",
+      "D": "Pembangunan jalan tol penghubung antar-provinsi di Pulau Jawa",
+      "E": "Penyelenggaraan ujian sertifikasi guru madrasah dan perguruan tinggi"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Direktorat Jenderal Lahan dan Irigasi Pertanian (Ditjen LIP) Kementerian Pertanian bertugas merumuskan dan melaksanakan kebijakan di bidang lahan dan irigasi pertanian, dan unit pelaksana teknis operasionalnya yaitu Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) bertugas melaksanakan pengelolaan dan pengembangan lahan serta irigasi tersier pertanian.",
+    "analisis_opsi": {
+      "A": "Tepat! Sesuai tugas pokok BPLIP di bawah Ditjen Lahan dan Irigasi Pertanian Kementan.",
+      "B": "Tugas imigrasi/karantina perdagangan lintas batas berada pada instansi berwenang terkait.",
+      "C": "Kebijakan moneter/perbankan merupakan kewenangan Bank Indonesia dan OJK.",
+      "D": "Infrastruktur jalan tol berada di bawah Kementerian Pekerjaan Umum.",
+      "E": "Pendidikan madrasah dan perguruan tinggi merupakan ranah Kemenag dan Kemendiktisaintek."
+    },
+    "tips": "Ingat fokus utama Ditjen LIP & BPLIP Kementan: pengelolaan & pengembangan LAHAN serta IRIGASI TERSIER pertanian.",
+    "sumber_nama": "Peraturan Menteri Pertanian tentang OTK Ditjen LIP & BPLIP",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-093"
+  },
+  {
+    "id": 334,
+    "no": 334,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Integrasi Data Geospasial Irigasi Tersier",
+    "soal": "Salah satu fungsi utama BPLIP adalah pengumpulan dan pengolahan data geospasial di bidang lahan dan irigasi tersier pertanian. Ketika Pranata Komputer Ahli Pertama merancang basis data spasial jaringan irigasi tersier di wilayah kerja BPLIP Bandung agar bisa terintegrasi ke Satu Data Pertanian dan kebijakan Satu Peta Nasional (One Map Policy), format pertukaran serta standar geospasial yang tepat diterapkan adalah...",
+    "opsi": {
+      "A": "Menyimpan koordinat sawah sebagai teks deskriptif bebas di Microsoft Word tanpa sistem koordinat",
+      "B": "Menggunakan geometri vektor terstandar (GeoJSON / Shapefile / PostGIS) dengan CRS resmi (WGS 84 / UTM), kode wilayah BPS, dan metadata standar SNI/BIG",
+      "C": "Menggambar ulang sketsa saluran di aplikasi Paint dengan format BMP tanpa koordinat geografis",
+      "D": "Menggunakan kode singkatan kecamatan buatan internal tim tanpa referensi Kemendagri/BPS",
+      "E": "Menyimpan angka lintang-bujur di satu kolom teks yang digabung dengan nama pemilik lahan"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Agar data geospasial irigasi tersier memenuhi fungsi BPLIP serta prinsip Satu Data Indonesia & One Map Policy (BIG), data wajib berbentuk geometri vektor valid (Point/Line/Polygon) dengan Sistem Referensi Koordinat jelas, memakai Kode Referensi wilayah baku (BPS/Kemendagri), serta dilengkapi metadata geospasial sesuai standar BIG.",
+    "analisis_opsi": {
+      "A": "Teks bebas di dokumen pengolah kata tidak dapat diolah sebagai layer peta GIS.",
+      "B": "Tepat! Geometri vektor berkoordinat resmi + kode referensi baku wilayah + metadata BIG menjamin integrasi One Map Policy.",
+      "C": "Gambar raster Paint tidak memiliki georeferensi spasial.",
+      "D": "Kode buatan internal melanggar prinsip Kode Referensi & Data Induk Satu Data Indonesia.",
+      "E": "Menggabung koordinat dengan teks pemilik melanggar atomisitas 1NF sekaligus menyulitkan pemrosesan spasial."
+    },
+    "tips": "Data GIS instansi harus berkoordinat resmi (CRS jelas) + kode wilayah baku + metadata BIG sesuai Satu Data.",
+    "sumber_nama": "Fungsi BPLIP Ditjen LIP Kementan & Perpres No. 39/2019",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-094"
+  },
+  {
+    "id": 335,
+    "no": 335,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Dukungan TIK untuk Survei, Investigasi, dan Desain (SID)",
+    "soal": "BPLIP menjalankan fungsi perancangan Survei, Investigasi, dan Desain (SID) pengelolaan lahan dan irigasi tersier. Peran paling strategis seorang Pranata Komputer Ahli Pertama dalam mendukung tahapan SID lapangan hingga pelaporan ke Ditjen LIP adalah...",
+    "opsi": {
+      "A": "Menggantikan seluruh insinyur teknik sipil melakukan pengecoran beton saluran secara fisik",
+      "B": "Membangun aplikasi input survei lapangan berbasis geospasial (mendukung offline sync & geotagging foto), memvalidasi integritas data SID ke database pusat, serta menyajikan dashboard progres rancangan",
+      "C": "Menghapus seluruh foto hasil investigasi lapangan agar kapasitas penyimpanan hemat",
+      "D": "Menolak penggunaan koordinat GPS dengan alasan cukup memakai perkiraan jarak langkah kaki",
+      "E": "Membiarkan formulir survei kertas menumpuk tanpa digitalisasi hingga akhir tahun anggaran"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pranata Komputer Ahli Pertama berperan menerjemahkan kebutuhan teknis SID menjadi sistem informasi lapangan yang andal (geotagged survey forms dengan kapabilitas offline-first di area sawah minim sinyal), menjaga kualitas dan validasi data spasial/atribut sebelum dikirim ke Walidata Kementan, serta membangun dashboard pemantauan.",
+    "analisis_opsi": {
+      "A": "Pekerjaan konstruksi sipil bukan rumpun kompetensi JF Pranata Komputer.",
+      "B": "Tepat! Merancang sistem survei geospasial (offline-capable + validasi database + dashboard) memaksimalkan efisiensi fungsi SID balai.",
+      "C": "Foto ber-geotag adalah bukti verifikasi kondisi fisik infrastruktur yang sangat krusial.",
+      "D": "Koordinat GPS presisi mutlak dibutuhkan dalam perencanaan SID berbasis lokasi.",
+      "E": "Digitalisasi cepat mengurangi kesalahan input dan mempercepat pelaporan Ditjen LIP."
+    },
+    "tips": "Fokus peran Prakom di instansi teknis = digitalisasi alur kerja tusi balai (survey mobile/offline GIS -> validasi data -> dashboard).",
+    "sumber_nama": "PermenPAN-RB 32/2020 & Fungsi SID BPLIP Kementan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-095"
+  },
+  {
+    "id": 336,
+    "no": 336,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Arsitektur Data Potensi Lahan & Konservasi Sumber Air",
+    "soal": "Dalam fungsi penyusunan data potensi lahan serta koordinasi konservasi dan pengembangan sumber air pertanian di lingkungan BPLIP Kelas I Bandung, tantangan terbesar integrasi lintas instansi (Kementerian Pertanian dengan Balai Wilayah Sungai Kementerian PU dan pemerintah daerah) adalah perbedaan format nama embung, daerah irigasi, dan satuan ukur. Solusi tata kelola data terbaik sesuai kaidah pengelolaan data adalah...",
+    "opsi": {
+      "A": "Menetapkan Master Data / Kode Referensi tunggal daerah irigasi, kamus metadata, standar data satuan baku (liter/detik, hektar), dan API pertukaran data tervalidasi skema",
+      "B": "Membiarkan setiap seksi di balai memakai nama daerah irigasi dan satuan ukur berbeda",
+      "C": "Menghapus seluruh kolom satuan ukur agar angka terlihat seragam",
+      "D": "Mengganti semua nama sungai dengan nomor acak internal tanpa pemetaan",
+      "E": "Melarang koordinasi pertukaran data dengan pihak Balai Wilayah Sungai"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Master Data Management (MDM) dan prinsip Standar Data serta Kode Referensi dalam Satu Data Indonesia menyelesaikan ketidaksinkronan data lintas kementerian melalui penetapan definisi konseptual baku, satuan ukur seragam, kode referensi tunggal daerah irigasi, serta validasi skema pada integrasi API.",
+    "analisis_opsi": {
+      "A": "Tepat! Master Data Management + Standar Data + Kode Referensi tunggal memastikan integrasi lintas K/L konsisten.",
+      "B": "Menjaga ketidakseragaman justru menghasilkan duplikasi dan kegagalan analitik nasional.",
+      "C": "Menghapus satuan ukur menyebabkan kebingungan fatal antara hektar, meter persegi, atau bau.",
+      "D": "Nomor acak tanpa pemetaan referensi memutus keterlacakan antar instansi.",
+      "E": "Koordinasi dan kerja sama antar instansi justru merupakan salah satu fungsi wajib BPLIP."
+    },
+    "tips": "Integrasi lintas kementerian (Kementan x PU x Pemda) kuncinya: Master Data + Kode Referensi Tunggal + Standar Satuan Baku.",
+    "sumber_nama": "Fungsi BPLIP Kementan & Perpres 39/2019 (Standar Data)",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-096"
+  },
+  {
+    "id": 337,
+    "no": 337,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Dashboard Pemantauan & Evaluasi Infrastruktur",
+    "soal": "Untuk mendukung fungsi pemantauan, evaluasi, dan pelaporan (Monev) perbaikan serta pemeliharaan infrastruktur lahan dan irigasi tersier di BPLIP Kelas I Bandung secara real-time, visualisasi komponen Business Intelligence (BI) berikut yang paling informatif bagi pimpinan balai untuk mengambil keputusan cepat prioritas perbaikan adalah...",
+    "opsi": {
+      "A": "Menampilkan log mentah firewall server sebanyak 50.000 baris teks di halaman depan pimpinan",
+      "B": "Daftar alamat IP lokal masing-masing komputer pegawai Tata Usaha",
+      "C": "Peta tematik GIS interaktif sebaran irigasi tersier berkode warna status kondisi (Baik/Rusak Ringan/Rusak Berat) beserta KPI persentase serapan dan tren kemajuan fisik",
+      "D": "Dump seluruh tabel basis data mentah dalam format SQL mentah untuk diunduh pimpinan",
+      "E": "Grafik acak tanpa label sumbu dan tanpa pengelompokan per kabupaten wilayah kerja"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam penerapan Business Intelligence (butir kegiatan Pranata Komputer Ahli Pertama), dashboard eksekutif/pimpinan memadukan visualisasi ringkasan KPI strategis, agregasi status kondisi per wilayah, dan peta tematik geospasial interaktif agar pimpinan segera melihat titik prioritas intervensi.",
+    "analisis_opsi": {
+      "A": "Log mentah firewall ditujukan bagi administrator keamanan/jaringan, bukan pengambil keputusan lahan/irigasi.",
+      "B": "Daftar IP LAN adalah informasi teknis internal infrastruktur TI.",
+      "C": "Tepat! Kombinasi peta tematik status irigasi + KPI terukur mendukung pengambilan keputusan berbasis data (data-driven policy).",
+      "D": "File dump SQL mentah tidak dapat dibaca secara cepat oleh pimpinan.",
+      "E": "Grafik tanpa label dan tanpa dimensi wilayah melanggar prinsip visualisasi data BI."
+    },
+    "tips": "Dashboard BI Pimpinan = KPI agregat jelas + peta tematik kondisi per wilayah + filter interaktif, bukan log mentah atau SQL dump.",
+    "sumber_nama": "PermenPAN-RB 32/2020 (Business Intelligence) & Fungsi Monev BPLIP",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-097"
+  },
+  {
+    "id": 338,
+    "no": 338,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Keamanan Informasi Aplikasi Layanan Publik Balai",
+    "soal": "BPLIP menyediakan portal layanan informasi dan pendampingan teknis daring bagi kelompok tani (P3A/GP3A) yang mencantumkan data KTP ketua kelompok tani dan titik koordinat kelompok. Dalam perspektif tata kelola keamanan SPBE dan UU PDP, kebijakan tampilan data publik di portal web tersebut yang paling tepat adalah...",
+    "opsi": {
+      "A": "Menampilkan statistik agregat penerima manfaat dan informasi layanan secara terbuka, sementara data identitas pribadi lengkap (NIK/kontak) di-masking dan hanya dapat diakses pengguna terotorisasi melalui koneksi HTTPS",
+      "B": "Memublikasikan NIK KTP, alamat lengkap rumah, dan nomor HP pribadi seluruh anggota secara terbuka di halaman depan tanpa login agar transparan",
+      "C": "Mengunggah file Excel lengkap berisi data pribadi seluruh petani ke Google Drive berstatus 'Anyone with the link can edit'",
+      "D": "Mengizinkan siapa saja mengubah data lokasi irigasi di peta publik tanpa autentikasi akun",
+      "E": "Menonaktifkan seluruh situs informasi publik selamanya agar tidak perlu mengelola keamanan"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Prinsip Keterbukaan Informasi Publik harus diseimbangkan dengan Pelindungan Data Pribadi (UU No. 27 Tahun 2022) dan keamanan SPBE: data agregat/layanan publik dibuka transparan, sedangkan Data Pribadi (NIK, nomor ponsel pribadi) dilindungi dengan pembatasan akses, masking, dan enkripsi transport HTTPS.",
+    "analisis_opsi": {
+      "A": "Tepat! Keseimbangan antara keterbukaan layanan informasi publik dan perlindungan data pribadi lewat RBAC + data masking.",
+      "B": "Memublikasikan NIK dan nomor kontak pribadi terbuka melanggar UU PDP No. 27/2022.",
+      "C": "Membuka link edit publik memungkinkan perusakan maupun pencurian data secara massal.",
+      "D": "Akses tulis/ubah peta produksi wajib diautentikasi dan diaudit.",
+      "E": "Menutup portal informasi mengabaikan kewajiban pelayanan publik digital."
+    },
+    "tips": "Publik = informasi layanan & statistik agregat. NIK/kontak pribadi = wajib terproteksi RBAC & masking sesuai UU PDP!",
+    "sumber_nama": "UU PDP No. 27/2022 & Tata Kelola Layanan BPLIP Kementan",
+    "sumber_url": "https://peraturan.bpk.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-098"
+  },
+  {
+    "id": 339,
+    "no": 339,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Ketersediaan Sistem Lapangan Offline-First",
+    "soal": "Tim teknis pendampingan BPLIP sering melakukan survei verifikasi konstruksi jaringan irigasi tersier ke daerah sentra pertanian terpencil di Jawa Barat yang tidak memiliki sinyal seluler (blank spot). Sebagai Pranata Komputer Ahli Pertama yang merancang sistem aplikasi pelaporan lapangan, pendekatan arsitektur aplikasi yang paling solutif adalah...",
+    "opsi": {
+      "A": "Mewajibkan koneksi 5G stabil setiap saat dan otomatis menghapus seluruh isian form apabila koneksi terputus",
+      "B": "Menggunakan formulir online tanpa tombol simpan sementara dan timeout sesi 30 detik",
+      "C": "Meminta surveyor kembali ke kantor Bandung terlebih dahulu setiap kali selesai memotret satu titik saluran",
+      "D": "Menerapkan arsitektur Offline-First (penyimpanan lokal terenkripsi di perangkat seperti IndexedDB/SQLite mobile) dengan mekanisme sinkronisasi otomatis idempotent saat koneksi internet kembali tersedia",
+      "E": "Melarang survei dilakukan pada wilayah yang belum terjangkau jaringan fiber optik"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Aplikasi lapangan untuk wilayah pertanian remote wajib menerapkan pola Offline-First (PWA/Native + Local DB seperti SQLite/IndexedDB) sehingga pencatatan koordinat, foto geotag, dan kondisi tersier tetap lancar di area blank spot, lalu disinkronkan aman ke server pusat saat sinyal kembali.",
+    "analisis_opsi": {
+      "A": "Menghapus data saat putus sinyal membuat pekerjaan surveyor di area blank spot sia-sia.",
+      "B": "Timeout 30 detik menjamin kegagalan submit di wilayah sinyal lemah.",
+      "C": "Bolak-balik kantor per satu titik sangat tidak efisien secara operasional dan anggaran.",
+      "D": "Tepat! Pola Offline-First + sinkronisasi idempotent menjaga produktivitas tim lapangan sekaligus integritas data.",
+      "E": "Lahan irigasi pertanian dominan berada di pedesaan yang tidak terjangkau fiber optik."
+    },
+    "tips": "Survei pertanian di wilayah blank spot = Offline-First Architecture (SQLite/IndexedDB lokal + auto-sync saat online).",
+    "sumber_nama": "Arsitektur Aplikasi Lapangan & Pendampingan Teknis BPLIP",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-099"
+  },
+  {
+    "id": 340,
+    "no": 340,
+    "kategori": "SKB",
+    "subkategori": "Tusi Kementan & BPLIP - Pelaksanaan Urusan Tata Usaha & Otomatisasi Administrasi",
+    "soal": "Selain fungsi teknis lahan dan irigasi, BPLIP menyelenggarakan urusan tata usaha dan rumah tangga balai. Jika BPLIP ingin mendigitalkan persuratan dinas, peminjaman aset kendaraan survei, serta arsip laporan kegiatan secara efisien tanpa melanggar ketentuan SPBE nasional, langkah terbaik Pranata Komputer Ahli Pertama adalah...",
+    "opsi": {
+      "A": "Membangun aplikasi persuratan dinas baru dari nol dengan anggaran besar meskipun sudah tersedia Aplikasi Umum SRIKANDI",
+      "B": "Menghindari penggunaan tanda tangan elektronik karena dianggap tidak sah menurut hukum",
+      "C": "Memasang jaringan Wi-Fi terbuka tanpa kata sandi agar tamu luar bebas memakai printer kantor",
+      "D": "Menyimpan seluruh arsip kontrak konstruksi hanya di satu flashdisk pribadi bendahara",
+      "E": "Mengadopsi Aplikasi Umum SPBE seperti SRIKANDI untuk persuratan dan kearsipan dinas, serta merancang aplikasi khusus terintegrasi hanya untuk kebutuhan inventaris/manajemen jadwal survei lapangan spesifik balai yang belum tercakup Aplikasi Umum"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Sesuai kebijakan efisiensi arsitektur SPBE (Perpres 95/2018): untuk proses generik seperti persuratan dan kearsipan wajib memanfaatkan Aplikasi Umum nasional (SRIKANDI), sedangkan kebutuhan operasional spesifik balai (seperti pemantauan alat survei/lahan tersier) baru dikembangkan atau diintegrasikan lewat Aplikasi Khusus yang terdaftar di arsitektur SPBE Kementan.",
+    "analisis_opsi": {
+      "A": "Membangun ulang aplikasi persuratan menyalahi aturan Aplikasi Umum SPBE (pemborosan anggaran).",
+      "B": "Tanda tangan elektronik tersertifikasi (TTE BSrE) sah secara hukum berdasarkan UU ITE.",
+      "C": "Wi-Fi tanpa otentikasi membuka celah penyusupan jaringan internal kantor.",
+      "D": "Penyimpanan pada satu flashdisk tunggal melanggar prinsip cadangan (DRP) dan tata kelola arsip.",
+      "E": "Tepat! Memakai Aplikasi Umum (SRIKANDI) untuk persuratan dan hanya membuat/mengintegrasikan modul khusus untuk kebutuhan unik balai."
+    },
+    "tips": "Ingat aturan emas TIK Instansi: Urusan generik (surat/arsip) -> pakai Aplikasi Umum (SRIKANDI). Urusan teknis unik balai -> Aplikasi Khusus terintegrasi!",
+    "sumber_nama": "Perpres No. 95/2018 (SRIKANDI) & OTK BPLIP Kementerian Pertanian",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
+    "sumber_no_soal": "SKB-100"
   }
 ];

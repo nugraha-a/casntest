@@ -57,12 +57,15 @@
       }
     },
     PACKAGES: {
-      standar_2026: { label: 'Standar 674/2026 (110 Soal)', shortLabel: 'Standar 674/2026' },
-      standar_2026_random: { label: 'Standar 674/2026 Acak (110 Soal)', shortLabel: 'Standar 674/2026 Acak' },
-      standar_2026_pool: { label: 'Pool Resmi 674/2026 (236 Soal)', shortLabel: 'Pool 674/2026' },
-      fokus_2026: { label: 'Fokus Kisi-Kisi Baru 2026 (130 Soal)', shortLabel: 'Fokus 2026 (1–130)' },
-      bkn_v2: { label: 'Arsip Resmi CAT BKN v2.0 (110 Soal)', shortLabel: 'Arsip CAT BKN v2.0' },
-      all: { label: 'Semua Bank Soal Aktif', shortLabel: 'Marathon Lengkap' }
+      standar_2026: { label: 'SKD Standar 674/2026 (110 Soal)', shortLabel: 'SKD Standar 674/2026', stage: 'skd' },
+      standar_2026_random: { label: 'SKD Standar 674/2026 Acak (110 Soal)', shortLabel: 'SKD Standar 674/2026 Acak', stage: 'skd' },
+      standar_2026_pool: { label: 'SKD Pool Resmi 674/2026 (236 Soal)', shortLabel: 'SKD Pool 674/2026', stage: 'skd' },
+      fokus_2026: { label: 'SKD Fokus Kisi-Kisi Baru 2026 (130 Soal)', shortLabel: 'SKD Fokus 2026 (1–130)', stage: 'skd' },
+      bkn_v2: { label: 'SKD Arsip Resmi CAT BKN v2.0 (110 Soal)', shortLabel: 'SKD Arsip CAT BKN v2.0', stage: 'skd' },
+      skb_prakom: { label: 'SKB Pranata Komputer Ahli Pertama (100 Soal)', shortLabel: 'SKB Prakom Kementan', stage: 'skb' },
+      skb_prakom_random: { label: 'SKB Pranata Komputer Acak (100 Soal)', shortLabel: 'SKB Prakom Acak', stage: 'skb' },
+      skd_skb_210: { label: 'Gabungan Lengkap SKD + SKB (210 Soal)', shortLabel: 'Gabungan SKD+SKB', stage: 'skd_skb' },
+      all: { label: 'Semua Bank Soal Aktif (SKD + SKB)', shortLabel: 'Marathon SKD+SKB', stage: 'skd_skb' }
     },
     PASSING_GRADES: {
       TWK: 65,  // Nilai Ambang Batas TWK
@@ -179,6 +182,18 @@
     countFilterTwk: document.getElementById('count-filter-twk'),
     countFilterTiu: document.getElementById('count-filter-tiu'),
     countFilterTkp: document.getElementById('count-filter-tkp'),
+    countFilterSkb: document.getElementById('count-filter-skb'),
+    btnQuickSimSkb: document.getElementById('btn-quick-sim-skb'),
+    btnQuickSimSkdSkb: document.getElementById('btn-quick-sim-skd-skb'),
+    btnQuickStudySkb: document.getElementById('btn-quick-study-skb'),
+    btnPullLatestScores: document.getElementById('btn-pull-latest-scores'),
+    calcSkdRaw: document.getElementById('calc-skd-raw'),
+    calcSkbCat: document.getElementById('calc-skb-cat'),
+    calcSkbCatWeight: document.getElementById('calc-skb-cat-weight'),
+    calcSkbExtra: document.getElementById('calc-skb-extra'),
+    calcOutSkdContrib: document.getElementById('calc-out-skd-contrib'),
+    calcOutSkbContrib: document.getElementById('calc-out-skb-contrib'),
+    calcOutFinal: document.getElementById('calc-out-final'),
     btnFontDec: document.getElementById('btn-font-dec'),
     btnFontReset: document.getElementById('btn-font-reset'),
     btnFontInc: document.getElementById('btn-font-inc'),
@@ -384,22 +399,31 @@
     certExamDate: document.getElementById('cert-exam-date'),
     certExamDuration: document.getElementById('cert-exam-duration'),
     certExamTrack: document.getElementById('cert-exam-track'),
+    scoreRowTwk: document.getElementById('score-row-twk'),
+    scoreRowTiu: document.getElementById('score-row-tiu'),
+    scoreRowTkp: document.getElementById('score-row-tkp'),
+    scoreRowSkb: document.getElementById('score-row-skb'),
     scoreCntTwk: document.getElementById('score-cnt-twk'),
     scorePgTwk: document.getElementById('score-pg-twk'),
     scoreCntTiu: document.getElementById('score-cnt-tiu'),
     scorePgTiu: document.getElementById('score-pg-tiu'),
     scoreCntTkp: document.getElementById('score-cnt-tkp'),
     scorePgTkp: document.getElementById('score-pg-tkp'),
+    scoreCntSkb: document.getElementById('score-cnt-skb'),
+    scorePgSkb: document.getElementById('score-pg-skb'),
+    scoreTotalLabel: document.getElementById('score-total-label'),
     scoreCntTotal: document.getElementById('score-cnt-total'),
     scorePgTotal: document.getElementById('score-pg-total'),
     scoreMaxTotal: document.getElementById('score-max-total'),
     scoreValTwk: document.getElementById('score-val-twk'),
     scoreValTiu: document.getElementById('score-val-tiu'),
     scoreValTkp: document.getElementById('score-val-tkp'),
+    scoreValSkb: document.getElementById('score-val-skb'),
     scoreValTotal: document.getElementById('score-val-total'),
     badgeStatusTwk: document.getElementById('badge-status-twk'),
     badgeStatusTiu: document.getElementById('badge-status-tiu'),
     badgeStatusTkp: document.getElementById('badge-status-tkp'),
+    badgeStatusSkb: document.getElementById('badge-status-skb'),
     badgeStatusTotal: document.getElementById('badge-status-total'),
     finalStatusBanner: document.getElementById('final-status-banner'),
     finalStatusTitle: document.getElementById('final-status-title'),
@@ -525,7 +549,8 @@
 
     const subkategori = raw.subkategori || raw.materi || raw.topik || 
       (kategori === 'TWK' ? 'Wawasan Kebangsaan' : 
-       kategori === 'TIU' ? 'Inteligensi Umum' : 'Karakteristik Pribadi');
+       kategori === 'TIU' ? 'Inteligensi Umum' : 
+       kategori === 'SKB' ? 'Pranata Komputer Ahli Pertama' : 'Karakteristik Pribadi');
 
     const soal = raw.soal || raw.pertanyaan || raw.question || '';
     const hasImage = (raw.has_image || !emptyMedia(raw.media || raw.gambar || raw.image_data)) ? 1 : 0;
@@ -815,11 +840,23 @@
     }
 
     if (packageKey === 'standar_2026_pool') {
-      return pool.filter(q => !isDeprecated2026(q));
+      return pool.filter(q => q.kategori !== 'SKB' && !isDeprecated2026(q));
+    }
+
+    if (packageKey === 'skb_prakom' || packageKey === 'skb_prakom_random') {
+      const skbPool = pool.filter(q => q.kategori === 'SKB');
+      const ordered = packageKey === 'skb_prakom_random' ? shuffleList(skbPool) : skbPool;
+      return ordered.slice(0, 100);
+    }
+
+    if (packageKey === 'skd_skb_210') {
+      const skdPart = buildQuestionSet('standar_2026', pool);
+      const skbPart = buildQuestionSet('skb_prakom', pool);
+      return [...skdPart, ...skbPart];
     }
 
     if (packageKey === 'standar_2026' || packageKey === 'standar_2026_random') {
-      const compliant = pool.filter(q => !isDeprecated2026(q));
+      const compliant = pool.filter(q => q.kategori !== 'SKB' && !isDeprecated2026(q));
       const isRandom = packageKey === 'standar_2026_random';
       let twk = compliant.filter(q => q.kategori === 'TWK');
       let tiu = compliant.filter(q => q.kategori === 'TIU');
@@ -864,7 +901,7 @@
     return out;
   }
 
-  // --- 7. SCORING ENGINE (KEPMENPAN-RB NO. 674/2026) ---
+  // --- 7. SCORING ENGINE (KEPMENPAN-RB NO. 674/2026 & INTEGRASI SKD+SKB) ---
 
   function calculateScores(trackOverride) {
     const trackKey = trackOverride || state.track || 'umum';
@@ -873,12 +910,15 @@
     let twkScore = 0;
     let tiuScore = 0;
     let tkpScore = 0;
+    let skbScore = 0;
     let twkCount = 0;
     let tiuCount = 0;
     let tkpCount = 0;
+    let skbCount = 0;
     let twkCorrectCount = 0;
     let tiuCorrectCount = 0;
     let tkpMaxCount = 0;
+    let skbCorrectCount = 0;
     let answeredCount = 0;
 
     const detailedList = state.questions.map((q, idx) => {
@@ -910,6 +950,17 @@
           isCorrect = false;
         }
         tiuScore += scoreEarned;
+      } else if (q.kategori === 'SKB') {
+        skbCount++;
+        if (userChoice && userChoice === q.kunci) {
+          scoreEarned = 5;
+          isCorrect = true;
+          skbCorrectCount++;
+        } else {
+          scoreEarned = 0;
+          isCorrect = false;
+        }
+        skbScore += scoreEarned;
       } else if (q.kategori === 'TKP') {
         tkpCount++;
         if (userChoice && q.bobot && typeof q.bobot[userChoice] === 'number') {
@@ -940,37 +991,68 @@
       };
     });
 
-    const totalScore = twkScore + tiuScore + tkpScore;
+    const hasSKD = (twkCount + tiuCount + tkpCount) > 0;
+    const hasSKB = skbCount > 0;
+    const examStage = (hasSKD && hasSKB) ? 'skd_skb' : (hasSKB ? 'skb' : 'skd');
+
+    const skdTotalScore = twkScore + tiuScore + tkpScore;
+    const skdMax = (twkCount + tiuCount + tkpCount) * 5;
+    const skbMax = skbCount * 5;
+    const totalScore = skdTotalScore + skbScore;
+    const skbPct = skbMax > 0 ? Number(((skbScore / skbMax) * 100).toFixed(2)) : 0;
+    const skdPct = skdMax > 0 ? Number(((skdTotalScore / skdMax) * 100).toFixed(2)) : 0;
+    const integratedScore = (hasSKD && hasSKB)
+      ? Number(((skdPct * 0.40) + (skbPct * 0.60)).toFixed(2))
+      : (hasSKB ? skbPct : 0);
+
     let passTWK = false;
     let passTIU = false;
     let passTKP = false;
     let passCumul = false;
     let passTotal = false;
 
-    if (trackCfg.requiresAllSubtests) {
+    if (!hasSKD && hasSKB) {
+      // SKB CAT BKN menggunakan pemeringkatan & integrasi 60% (tidak ada passing grade mati tunggal)
+      passTWK = true;
+      passTIU = true;
+      passTKP = true;
+      passCumul = true;
+      passTotal = true;
+    } else if (trackCfg.requiresAllSubtests) {
       passTWK = twkScore >= trackCfg.twk;
       passTIU = tiuScore >= trackCfg.tiu;
       passTKP = tkpScore >= trackCfg.tkp;
-      passCumul = totalScore >= trackCfg.total;
+      passCumul = skdTotalScore >= trackCfg.total;
       passTotal = passTWK && passTIU && passTKP;
     } else {
       passTWK = true; // Tidak ada batas terpisah pada jalur khusus
       passTIU = tiuScore >= trackCfg.tiu;
       passTKP = true; // Tidak ada batas terpisah pada jalur khusus
-      passCumul = totalScore >= trackCfg.total;
+      passCumul = skdTotalScore >= trackCfg.total;
       passTotal = passCumul && passTIU;
     }
 
     return {
       trackKey,
       trackCfg,
+      examStage,
+      hasSKD,
+      hasSKB,
       twkScore,
       tiuScore,
       tkpScore,
+      skbScore,
+      skdTotalScore,
       totalScore,
       twkCount,
       tiuCount,
       tkpCount,
+      skbCount,
+      skdMax,
+      skbMax,
+      skdPct,
+      skbPct,
+      integratedScore,
       maxScoreTotal: state.questions.length * 5,
       passTWK,
       passTIU,
@@ -980,6 +1062,7 @@
       twkCorrectCount,
       tiuCorrectCount,
       tkpMaxCount,
+      skbCorrectCount,
       answeredCount,
       detailedList
     };
@@ -1083,6 +1166,8 @@
         DOM.badgeQuestionWeight.textContent = `Bobot: Benar +5, Salah 0 (${pgInfo})`;
       } else if (q.kategori === 'TIU') {
         DOM.badgeQuestionWeight.textContent = `Bobot: Benar +5, Salah 0 (Ambang Batas: ${trackCfg.tiu})`;
+      } else if (q.kategori === 'SKB') {
+        DOM.badgeQuestionWeight.textContent = 'Bobot SKB CAT: Benar +5, Salah 0 (Kontribusi Integrasi 60%)';
       } else {
         const pgInfo = trackCfg.tkp !== null ? `Ambang Batas: ${trackCfg.tkp}` : `Jalur ${trackCfg.shortLabel}`;
         DOM.badgeQuestionWeight.textContent = `Bobot: Nilai 1 s.d. 5, Kosong 0 (${pgInfo})`;
@@ -1400,11 +1485,13 @@
     const twkCount = state.questions.filter(q => q.kategori === 'TWK').length;
     const tiuCount = state.questions.filter(q => q.kategori === 'TIU').length;
     const tkpCount = state.questions.filter(q => q.kategori === 'TKP').length;
+    const skbCount = state.questions.filter(q => q.kategori === 'SKB').length;
 
     if (DOM.countFilterAll) DOM.countFilterAll.textContent = totalQuestions;
     if (DOM.countFilterTwk) DOM.countFilterTwk.textContent = twkCount;
     if (DOM.countFilterTiu) DOM.countFilterTiu.textContent = tiuCount;
     if (DOM.countFilterTkp) DOM.countFilterTkp.textContent = tkpCount;
+    if (DOM.countFilterSkb) DOM.countFilterSkb.textContent = skbCount;
 
     renderGridButtons();
   }
@@ -1463,6 +1550,7 @@
     const twkCount = results.detailedList.filter(item => item.question.kategori === 'TWK').length;
     const tiuCount = results.detailedList.filter(item => item.question.kategori === 'TIU').length;
     const tkpCount = results.detailedList.filter(item => item.question.kategori === 'TKP').length;
+    const skbCount = results.detailedList.filter(item => item.question.kategori === 'SKB').length;
 
     if (DOM.reviewFilterChips) {
       DOM.reviewFilterChips.forEach(chip => {
@@ -1474,6 +1562,7 @@
         else if (filterKey === 'TWK') chip.textContent = `TWK (${twkCount})`;
         else if (filterKey === 'TIU') chip.textContent = `TIU (${tiuCount})`;
         else if (filterKey === 'TKP') chip.textContent = `TKP (${tkpCount})`;
+        else if (filterKey === 'SKB') chip.textContent = `SKB (${skbCount})`;
       });
     }
 
@@ -1486,6 +1575,7 @@
         case 'TWK': return q.kategori === 'TWK';
         case 'TIU': return q.kategori === 'TIU';
         case 'TKP': return q.kategori === 'TKP';
+        case 'SKB': return q.kategori === 'SKB';
         case 'all':
         default: return true;
       }
@@ -1711,20 +1801,42 @@
       DOM.certExamTrack.textContent = `${trackCfg.label} • ${pkgMeta.shortLabel}`;
     }
 
+    if (DOM.scoreRowTwk) DOM.scoreRowTwk.style.display = results.twkCount > 0 ? '' : 'none';
+    if (DOM.scoreRowTiu) DOM.scoreRowTiu.style.display = results.tiuCount > 0 ? '' : 'none';
+    if (DOM.scoreRowTkp) DOM.scoreRowTkp.style.display = results.tkpCount > 0 ? '' : 'none';
+    if (DOM.scoreRowSkb) DOM.scoreRowSkb.style.display = results.hasSKB ? '' : 'none';
+
     if (DOM.scoreCntTwk) DOM.scoreCntTwk.textContent = `${results.twkCount} Soal`;
     if (DOM.scoreCntTiu) DOM.scoreCntTiu.textContent = `${results.tiuCount} Soal`;
     if (DOM.scoreCntTkp) DOM.scoreCntTkp.textContent = `${results.tkpCount} Soal`;
+    if (DOM.scoreCntSkb) DOM.scoreCntSkb.textContent = `${results.skbCount} Soal`;
     if (DOM.scoreCntTotal) DOM.scoreCntTotal.textContent = `${state.questions.length} Soal`;
 
     if (DOM.scorePgTwk) DOM.scorePgTwk.textContent = trackCfg.twk !== null ? trackCfg.twk : 'Ikut Kumulatif';
     if (DOM.scorePgTiu) DOM.scorePgTiu.textContent = trackCfg.tiu;
     if (DOM.scorePgTkp) DOM.scorePgTkp.textContent = trackCfg.tkp !== null ? trackCfg.tkp : 'Ikut Kumulatif';
-    if (DOM.scorePgTotal) DOM.scorePgTotal.textContent = `${trackCfg.total} (Kumulatif)`;
+    if (DOM.scorePgSkb) DOM.scorePgSkb.textContent = `Pemeringkatan (Maks ${results.skbMax})`;
+
+    if (DOM.scoreTotalLabel) {
+      DOM.scoreTotalLabel.textContent = results.examStage === 'skb'
+        ? 'TOTAL SKOR SKB CAT BKN'
+        : (results.examStage === 'skd_skb' ? 'TOTAL GABUNGAN (SKD + SKB)' : 'TOTAL SKOR SKD');
+    }
+    if (DOM.scorePgTotal) {
+      if (results.examStage === 'skb') {
+        DOM.scorePgTotal.textContent = `Skala 100: ${results.skbPct.toFixed(2)}`;
+      } else if (results.examStage === 'skd_skb') {
+        DOM.scorePgTotal.textContent = `Integrasi 40%/60%: ${results.integratedScore.toFixed(2)}`;
+      } else {
+        DOM.scorePgTotal.textContent = `${trackCfg.total} (Kumulatif)`;
+      }
+    }
     if (DOM.scoreMaxTotal) DOM.scoreMaxTotal.textContent = results.maxScoreTotal;
 
     if (DOM.scoreValTwk) DOM.scoreValTwk.textContent = results.twkScore;
     if (DOM.scoreValTiu) DOM.scoreValTiu.textContent = results.tiuScore;
     if (DOM.scoreValTkp) DOM.scoreValTkp.textContent = results.tkpScore;
+    if (DOM.scoreValSkb) DOM.scoreValSkb.textContent = results.skbScore;
     if (DOM.scoreValTotal) DOM.scoreValTotal.textContent = results.totalScore;
 
     const setStatusBadge = (el, passed, hasSeparatePg) => {
@@ -1742,9 +1854,19 @@
     setStatusBadge(DOM.badgeStatusTiu, results.passTIU, true);
     setStatusBadge(DOM.badgeStatusTkp, results.passTKP, trackCfg.tkp !== null);
 
+    if (DOM.badgeStatusSkb) {
+      DOM.badgeStatusSkb.className = 'score-badge-status pass';
+      DOM.badgeStatusSkb.textContent = `NILAI ${results.skbPct.toFixed(2)} / 100`;
+    }
+
     if (DOM.badgeStatusTotal) {
-      DOM.badgeStatusTotal.className = 'score-badge-status ' + (results.passTotal ? 'pass' : 'fail');
-      DOM.badgeStatusTotal.textContent = results.passTotal ? 'MEMENUHI NILAI' : 'TIDAK MEMENUHI';
+      if (results.examStage === 'skb') {
+        DOM.badgeStatusTotal.className = 'score-badge-status pass';
+        DOM.badgeStatusTotal.textContent = `SELESAI (${results.skbPct.toFixed(2)})`;
+      } else {
+        DOM.badgeStatusTotal.className = 'score-badge-status ' + (results.passTotal ? 'pass' : 'fail');
+        DOM.badgeStatusTotal.textContent = results.passTotal ? 'MEMENUHI NILAI' : 'TIDAK MEMENUHI';
+      }
     }
 
     if (DOM.finalStatusBanner) {
@@ -1752,13 +1874,27 @@
     }
 
     if (DOM.finalStatusTitle) {
-      DOM.finalStatusTitle.textContent = results.passTotal
-        ? `SELAMAT! MEMENUHI AMBANG BATAS (${trackCfg.shortLabel.toUpperCase()})`
-        : `TIDAK MEMENUHI AMBANG BATAS (${trackCfg.shortLabel.toUpperCase()})`;
+      if (results.examStage === 'skb') {
+        DOM.finalStatusTitle.textContent = `HASIL SIMULASI SKB PRANATA KOMPUTER: ${results.skbPct.toFixed(2)} / 100`;
+      } else if (results.examStage === 'skd_skb') {
+        DOM.finalStatusTitle.textContent = results.passTotal
+          ? `LULUS PG SKD • NILAI INTEGRASI (40%/60%): ${results.integratedScore.toFixed(2)}`
+          : `BELUM PENUHI PG SKD • INTEGRASI: ${results.integratedScore.toFixed(2)}`;
+      } else {
+        DOM.finalStatusTitle.textContent = results.passTotal
+          ? `SELAMAT! MEMENUHI AMBANG BATAS (${trackCfg.shortLabel.toUpperCase()})`
+          : `TIDAK MEMENUHI AMBANG BATAS (${trackCfg.shortLabel.toUpperCase()})`;
+      }
     }
 
     if (DOM.finalStatusDesc) {
-      if (results.passTotal) {
+      if (results.examStage === 'skb') {
+        DOM.finalStatusDesc.textContent =
+          `Anda menjawab benar ${results.skbCorrectCount} dari ${results.skbCount} butir SKB Pranata Komputer Ahli Pertama (Skor CAT ${results.skbScore}/${results.skbMax} = ${results.skbPct.toFixed(2)} skala 100, kontribusi 60% = ${(results.skbPct * 0.60).toFixed(2)} poin akhir).`;
+      } else if (results.examStage === 'skd_skb') {
+        DOM.finalStatusDesc.textContent =
+          `Rincian Gabungan: SKD ${results.skdTotalScore}/${results.skdMax} (${results.skdPct.toFixed(2)}% × 40% = ${(results.skdPct * 0.40).toFixed(2)}) + SKB ${results.skbScore}/${results.skbMax} (${results.skbPct.toFixed(2)}% × 60% = ${(results.skbPct * 0.60).toFixed(2)}) -> Nilai Akhir Integrasi = ${results.integratedScore.toFixed(2)}.`;
+      } else if (results.passTotal) {
         if (trackCfg.requiresAllSubtests) {
           DOM.finalStatusDesc.textContent =
             `Nilai Anda memenuhi seluruh passing grade KepmenPAN-RB 674/2026 jalur ${trackCfg.label} (TWK: ${results.twkScore}/${trackCfg.twk}, TIU: ${results.tiuScore}/${trackCfg.tiu}, TKP: ${results.tkpScore}/${trackCfg.tkp}). Berpeluang lolos ke tahapan SKB!`;
@@ -1804,6 +1940,7 @@
     saveSessionToSQLite({
       session_name: `${pkgMeta.shortLabel} (${trackCfg.shortLabel}) - ${formatIndonesianDate()}`,
       mode: 'simulasi',
+      exam_stage: results.examStage,
       track: results.trackKey,
       exam_package: state.examPackage,
       question_ids: state.questions.map(q => q.id),
@@ -1811,6 +1948,8 @@
       twk_score: results.twkScore,
       tiu_score: results.tiuScore,
       tkp_score: results.tkpScore,
+      skb_score: results.skbScore,
+      integrated_score: results.integratedScore,
       total_score: results.totalScore,
       pass_twk: results.passTWK ? 1 : 0,
       pass_tiu: results.passTIU ? 1 : 0,
@@ -1993,6 +2132,15 @@
       if (!existingCols.includes('question_ids_json')) {
         db.run("ALTER TABLE exam_sessions ADD COLUMN question_ids_json TEXT;");
       }
+      if (!existingCols.includes('exam_stage')) {
+        db.run("ALTER TABLE exam_sessions ADD COLUMN exam_stage TEXT DEFAULT 'skd';");
+      }
+      if (!existingCols.includes('skb_score')) {
+        db.run("ALTER TABLE exam_sessions ADD COLUMN skb_score INTEGER DEFAULT 0;");
+      }
+      if (!existingCols.includes('integrated_score')) {
+        db.run("ALTER TABLE exam_sessions ADD COLUMN integrated_score REAL DEFAULT 0;");
+      }
     } catch (e) {
     }
   }
@@ -2009,7 +2157,7 @@
         return;
       }
       const script = document.createElement('script');
-      script.src = 'data/questions.js?v=20261126d';
+      script.src = 'data/questions.js?v=20261204a';
       script.onload = () => resolve();
       script.onerror = () => resolve();
       document.head.appendChild(script);
@@ -2132,7 +2280,7 @@
       });
 
       // 1. Cek versi data dan IndexedDB
-      const DATA_VERSION = 'v10_674_2026_modes';
+      const DATA_VERSION = 'v11_skb_prakom_2026';
       const storedVer = localStorage.getItem('CAT_DB_DATA_VERSION');
       let binary = null;
       let previousSessionsBackup = [];
@@ -2146,7 +2294,7 @@
           if (oldBinary && oldBinary.byteLength > 0) {
             const oldDb = new SQL.Database(oldBinary);
             createTablesIfNotExist(oldDb);
-            const res = oldDb.exec("SELECT session_name, mode, duration_seconds, twk_score, tiu_score, tkp_score, total_score, pass_twk, pass_tiu, pass_tkp, pass_total, total_answered, total_questions, answers_json, results_json, track, exam_package, question_ids_json, created_at FROM exam_sessions ORDER BY id ASC;");
+            const res = oldDb.exec("SELECT session_name, mode, duration_seconds, twk_score, tiu_score, tkp_score, total_score, pass_twk, pass_tiu, pass_tkp, pass_total, total_answered, total_questions, answers_json, results_json, track, exam_package, question_ids_json, exam_stage, skb_score, integrated_score, created_at FROM exam_sessions ORDER BY id ASC;");
             if (res && res.length > 0 && res[0].values) {
               previousSessionsBackup = res[0].values;
             }
@@ -2196,8 +2344,9 @@
                 total_answered, total_questions,
                 answers_json, results_json,
                 track, exam_package, question_ids_json,
+                exam_stage, skb_score, integrated_score,
                 created_at
-              ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+              ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
             `);
             previousSessionsBackup.forEach(rowVals => migStmt.run(rowVals));
             migStmt.free();
@@ -2373,12 +2522,15 @@
         const questionIdsJson = JSON.stringify(sessionData.question_ids || []);
         const sessionName = sessionData.session_name || `Simulasi CAT ${new Date().toLocaleDateString('id-ID')}`;
         const mode = sessionData.mode || 'simulasi';
+        const examStage = sessionData.exam_stage || 'skd';
         const track = sessionData.track || 'umum';
         const examPackage = sessionData.exam_package || 'standar_2026';
         const duration = sessionData.duration_seconds || 0;
         const twkScore = sessionData.twk_score || 0;
         const tiuScore = sessionData.tiu_score || 0;
         const tkpScore = sessionData.tkp_score || 0;
+        const skbScore = sessionData.skb_score || 0;
+        const integratedScore = sessionData.integrated_score || 0;
         const totalScore = sessionData.total_score || 0;
         const passTwk = sessionData.pass_twk ? 1 : 0;
         const passTiu = sessionData.pass_tiu ? 1 : 0;
@@ -2395,6 +2547,7 @@
             total_answered, total_questions,
             answers_json, results_json,
             track, exam_package, question_ids_json,
+            exam_stage, skb_score, integrated_score,
             created_at
           ) VALUES (
             ?, ?, ?,
@@ -2402,6 +2555,7 @@
             ?, ?, ?, ?,
             ?, ?,
             ?, ?,
+            ?, ?, ?,
             ?, ?, ?,
             datetime('now', 'localtime')
           );
@@ -2412,7 +2566,8 @@
           passTwk, passTiu, passTkp, passTotal,
           totalAnswered, totalQuestions,
           answersJson, resultsJson,
-          track, examPackage, questionIdsJson
+          track, examPackage, questionIdsJson,
+          examStage, skbScore, integratedScore
         ]);
         stmt.free();
 
@@ -2522,11 +2677,14 @@
             mode: r.mode,
             track: r.track || 'umum',
             exam_package: r.exam_package || 'standar_2026',
+            exam_stage: r.exam_stage || 'skd',
             question_ids: Array.isArray(questionIds) ? questionIds : null,
             duration_seconds: r.duration_seconds,
             twk_score: r.twk_score,
             tiu_score: r.tiu_score,
             tkp_score: r.tkp_score,
+            skb_score: r.skb_score || 0,
+            integrated_score: r.integrated_score || 0,
             total_score: r.total_score,
             pass_twk: r.pass_twk,
             pass_tiu: r.pass_tiu,
@@ -3249,7 +3407,7 @@
     if (!DOM.historyTableBody) return;
     DOM.historyTableBody.innerHTML = `
       <tr>
-        <td colspan="8" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+        <td colspan="9" style="text-align: center; padding: 2rem; color: var(--text-muted);">
           Memuat data riwayat dari database SQLite...
         </td>
       </tr>
@@ -3291,17 +3449,23 @@
     sessions.forEach(s => {
       const tr = document.createElement('tr');
       const isPassed = Number(s.pass_total) === 1;
+      const stage = s.exam_stage || 'skd';
       const trackCfg = CONFIG.TRACKS[s.track || 'umum'] || CONFIG.TRACKS.umum;
       const pkgMeta = CONFIG.PACKAGES[s.exam_package || 'standar_2026'] || { shortLabel: 'CAT SKD' };
       const maxTotal = (Number(s.total_questions) || 110) * 5;
+      const hasSkdCols = stage !== 'skb';
+      const hasSkbCol = stage === 'skb' || stage === 'skd_skb';
 
-      const twkColor = trackCfg.twk !== null
-        ? (s.twk_score >= trackCfg.twk ? 'var(--success)' : 'var(--danger)')
-        : 'var(--text-main)';
-      const tiuColor = s.tiu_score >= trackCfg.tiu ? 'var(--success)' : 'var(--danger)';
-      const tkpColor = trackCfg.tkp !== null
-        ? (s.tkp_score >= trackCfg.tkp ? 'var(--success)' : 'var(--danger)')
-        : 'var(--text-main)';
+      const twkColor = !hasSkdCols
+        ? 'var(--text-muted)'
+        : (trackCfg.twk !== null ? (s.twk_score >= trackCfg.twk ? 'var(--success)' : 'var(--danger)') : 'var(--text-main)');
+      const tiuColor = !hasSkdCols
+        ? 'var(--text-muted)'
+        : (s.tiu_score >= trackCfg.tiu ? 'var(--success)' : 'var(--danger)');
+      const tkpColor = !hasSkdCols
+        ? 'var(--text-muted)'
+        : (trackCfg.tkp !== null ? (s.tkp_score >= trackCfg.tkp ? 'var(--success)' : 'var(--danger)') : 'var(--text-main)');
+      const skbDisplay = hasSkbCol ? `${s.skb_score || 0}` : '-';
 
       let dateDisplay = s.created_at || '-';
       try {
@@ -3311,6 +3475,14 @@
         }
       } catch (e) {}
 
+      let statusLabel = isPassed ? 'LULUS PG' : 'TIDAK LULUS';
+      if (stage === 'skb') {
+        const pct = maxTotal > 0 ? ((Number(s.skb_score || 0) / maxTotal) * 100).toFixed(1) : '0.0';
+        statusLabel = `SKB ${pct}%`;
+      } else if (stage === 'skd_skb') {
+        statusLabel = `${isPassed ? 'LULUS SKD' : 'BLUM PG'} • ${Number(s.integrated_score || 0).toFixed(1)}`;
+      }
+
       tr.innerHTML = `
         <td><strong>#${s.id}</strong></td>
         <td>
@@ -3319,17 +3491,22 @@
         </td>
         <td>
           <span style="font-weight: 700; color: ${twkColor};">
-            ${s.twk_score}
+            ${hasSkdCols ? s.twk_score : '-'}
           </span>
         </td>
         <td>
           <span style="font-weight: 700; color: ${tiuColor};">
-            ${s.tiu_score}
+            ${hasSkdCols ? s.tiu_score : '-'}
           </span>
         </td>
         <td>
           <span style="font-weight: 700; color: ${tkpColor};">
-            ${s.tkp_score}
+            ${hasSkdCols ? s.tkp_score : '-'}
+          </span>
+        </td>
+        <td>
+          <span style="font-weight: 700; color: ${hasSkbCol ? '#5b21b6' : 'var(--text-muted)'};">
+            ${skbDisplay}
           </span>
         </td>
         <td>
@@ -3338,7 +3515,7 @@
         </td>
         <td>
           <span class="score-badge-status ${isPassed ? 'pass' : 'fail'}">
-            ${isPassed ? 'LULUS PG' : 'TIDAK LULUS'}
+            ${escapeHTML(statusLabel)}
           </span>
         </td>
         <td>
@@ -3431,11 +3608,14 @@
       } catch (e) {}
 
       if (DOM.reviewSessionInfoText) {
+        const skbInfo = (sessionDetail.exam_stage === 'skb' || sessionDetail.exam_stage === 'skd_skb')
+          ? `, SKB: <strong>${sessionDetail.skb_score || 0}</strong>`
+          : '';
         DOM.reviewSessionInfoText.innerHTML = `
           <strong>Evaluasi Sesi #${sessionDetail.id}</strong> (${escapeHTML(dateText)} • ${escapeHTML(pkgMeta.shortLabel)} • Jalur ${escapeHTML(trackCfg.shortLabel)}):
-          TWK: <strong>${sessionDetail.twk_score}</strong>, TIU: <strong>${sessionDetail.tiu_score}</strong>, TKP: <strong>${sessionDetail.tkp_score}</strong> • 
+          TWK: <strong>${sessionDetail.twk_score}</strong>, TIU: <strong>${sessionDetail.tiu_score}</strong>, TKP: <strong>${sessionDetail.tkp_score}</strong>${skbInfo} • 
           Total: <strong style="color:var(--cat-primary);">${sessionDetail.total_score}</strong> 
-          <span class="score-badge-status ${isPassed ? 'pass' : 'fail'}" style="margin-left:6px;">${isPassed ? 'LULUS PG' : 'TIDAK LULUS'}</span>
+          <span class="score-badge-status ${isPassed ? 'pass' : 'fail'}" style="margin-left:6px;">${isPassed ? 'MEMENUHI' : 'TIDAK LULUS'}</span>
         `;
       }
     }
@@ -3451,6 +3631,51 @@
 
   // --- 21. START NEW SIMULATION & STUDY MODES ---
 
+  function updateIntegrationCalculator() {
+    const skdRaw = Math.min(550, Math.max(0, parseFloat(DOM.calcSkdRaw ? DOM.calcSkdRaw.value : 0) || 0));
+    const skbCat = Math.min(500, Math.max(0, parseFloat(DOM.calcSkbCat ? DOM.calcSkbCat.value : 0) || 0));
+    const catWeight = Math.min(100, Math.max(50, parseFloat(DOM.calcSkbCatWeight ? DOM.calcSkbCatWeight.value : 100) || 100));
+    const extraScore = Math.min(100, Math.max(0, parseFloat(DOM.calcSkbExtra ? DOM.calcSkbExtra.value : 0) || 0));
+
+    const skdPct = (skdRaw / 550) * 100;
+    const skdContrib = skdPct * 0.40;
+    const skbCatPct = (skbCat / 500) * 100;
+    const skbComposite = (skbCatPct * (catWeight / 100)) + (extraScore * ((100 - catWeight) / 100));
+    const skbContrib = skbComposite * 0.60;
+    const totalIntegrasi = skdContrib + skbContrib;
+
+    if (DOM.calcOutSkdContrib) DOM.calcOutSkdContrib.textContent = skdContrib.toFixed(2);
+    if (DOM.calcOutSkbContrib) DOM.calcOutSkbContrib.textContent = skbContrib.toFixed(2);
+    if (DOM.calcOutFinal) DOM.calcOutFinal.textContent = totalIntegrasi.toFixed(2);
+  }
+
+  async function pullLatestScoresToCalculator() {
+    const sessions = await fetchHistoryFromSQLite();
+    if (!sessions || sessions.length === 0) {
+      alert('Belum ada riwayat simulasi tersimpan di SQLite.');
+      return;
+    }
+    const latestSkd = sessions.find(s => (s.exam_stage || 'skd') !== 'skb');
+    const latestSkb = sessions.find(s => (s.exam_stage === 'skb' || s.exam_stage === 'skd_skb'));
+
+    if (latestSkd && DOM.calcSkdRaw) {
+      const skdOnly = Number(latestSkd.twk_score || 0) + Number(latestSkd.tiu_score || 0) + Number(latestSkd.tkp_score || 0);
+      DOM.calcSkdRaw.value = Math.min(550, skdOnly);
+    }
+    if (latestSkb && DOM.calcSkbCat) {
+      DOM.calcSkbCat.value = Math.min(500, Number(latestSkb.skb_score || 0));
+    }
+    updateIntegrationCalculator();
+  }
+
+  function getRecommendedDurationForPackage(pkgKey, trackKey) {
+    const isDisab = trackKey === 'disabilitas_papua';
+    if (pkgKey === 'skb_prakom' || pkgKey === 'skb_prakom_random') return isDisab ? '7200' : '5400';
+    if (pkgKey === 'skd_skb_210') return '11400';
+    if (pkgKey === 'all') return '18000';
+    return isDisab ? '7800' : '6000';
+  }
+
   function updateLandingSimConfigUI() {
     const pkgKey = DOM.simPackageSelect ? DOM.simPackageSelect.value : state.examPackage;
     const trackKey = DOM.simTrackSelect ? DOM.simTrackSelect.value : state.track;
@@ -3463,9 +3688,15 @@
     const previewSet = state.allActiveQuestions.length > 0
       ? buildQuestionSet(pkgKey, state.allActiveQuestions)
       : [];
+    const fallbackCounts = {
+      skb_prakom: 100,
+      skb_prakom_random: 100,
+      skd_skb_210: 210,
+      all: 340
+    };
     const totalCount = previewSet.length > 0
       ? previewSet.length
-      : (pkgKey === 'all' ? 240 : 110);
+      : (fallbackCounts[pkgKey] || 110);
     const mins = Math.round(state.examDurationSeconds / 60);
 
     if (DOM.btnStartSimLabel) {
@@ -3655,6 +3886,39 @@
     if (DOM.btnCloseKisiX) DOM.btnCloseKisiX.addEventListener('click', closeKisiModal);
     if (DOM.btnCloseKisi) DOM.btnCloseKisi.addEventListener('click', closeKisiModal);
 
+    // SKB Quick Action Buttons & Integrasi Calculator
+    if (DOM.btnQuickSimSkb) {
+      DOM.btnQuickSimSkb.addEventListener('click', () => {
+        if (DOM.simPackageSelect) DOM.simPackageSelect.value = 'skb_prakom';
+        if (DOM.simDurationSelect) DOM.simDurationSelect.value = getRecommendedDurationForPackage('skb_prakom', state.track);
+        updateLandingSimConfigUI();
+    updateIntegrationCalculator();
+        startSimulationMode();
+      });
+    }
+    if (DOM.btnQuickSimSkdSkb) {
+      DOM.btnQuickSimSkdSkb.addEventListener('click', () => {
+        if (DOM.simPackageSelect) DOM.simPackageSelect.value = 'skd_skb_210';
+        if (DOM.simDurationSelect) DOM.simDurationSelect.value = getRecommendedDurationForPackage('skd_skb_210', state.track);
+        updateLandingSimConfigUI();
+    updateIntegrationCalculator();
+        startSimulationMode();
+      });
+    }
+    if (DOM.btnQuickStudySkb) {
+      DOM.btnQuickStudySkb.addEventListener('click', () => {
+        if (DOM.studyPackageSelect) DOM.studyPackageSelect.value = 'skb_prakom';
+        state.studyPackage = 'skb_prakom';
+        startStudyMode();
+      });
+    }
+    if (DOM.btnPullLatestScores) {
+      DOM.btnPullLatestScores.addEventListener('click', pullLatestScoresToCalculator);
+    }
+    [DOM.calcSkdRaw, DOM.calcSkbCat, DOM.calcSkbCatWeight, DOM.calcSkbExtra].forEach(inp => {
+      if (inp) inp.addEventListener('input', updateIntegrationCalculator);
+    });
+
     if (DOM.studyPackageSelect) {
       DOM.studyPackageSelect.addEventListener('change', () => {
         state.studyPackage = DOM.studyPackageSelect.value || 'all';
@@ -3672,18 +3936,22 @@
 
     if (DOM.simPackageSelect) {
       DOM.simPackageSelect.addEventListener('change', () => {
-        if (DOM.simPackageSelect.value === 'all' && DOM.simDurationSelect && DOM.simDurationSelect.value === '6000') {
-          DOM.simDurationSelect.value = '13200';
-        } else if (DOM.simPackageSelect.value !== 'all' && DOM.simDurationSelect && DOM.simDurationSelect.value === '13200') {
-          DOM.simDurationSelect.value = (DOM.simTrackSelect && DOM.simTrackSelect.value === 'disabilitas_papua') ? '7800' : '6000';
+        if (DOM.simDurationSelect) {
+          const trackVal = DOM.simTrackSelect ? DOM.simTrackSelect.value : state.track;
+          DOM.simDurationSelect.value = getRecommendedDurationForPackage(DOM.simPackageSelect.value, trackVal);
         }
         updateLandingSimConfigUI();
+    updateIntegrationCalculator();
       });
     }
 
     if (DOM.simTrackSelect) {
       DOM.simTrackSelect.addEventListener('change', () => {
+        if (DOM.simDurationSelect && DOM.simPackageSelect) {
+          DOM.simDurationSelect.value = getRecommendedDurationForPackage(DOM.simPackageSelect.value, DOM.simTrackSelect.value);
+        }
         updateLandingSimConfigUI();
+    updateIntegrationCalculator();
       });
     }
 
@@ -4480,6 +4748,7 @@
     }
 
     updateLandingSimConfigUI();
+    updateIntegrationCalculator();
 
     // Resume exam if reload occurred during active simulation
     if (hasPrevious && state.mode === 'simulasi' && !state.isFinished && state.timeRemaining > 0) {
