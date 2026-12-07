@@ -62,10 +62,12 @@
       standar_2026_pool: { label: 'SKD Pool Resmi 674/2026 (236 Soal)', shortLabel: 'SKD Pool 674/2026', stage: 'skd' },
       fokus_2026: { label: 'SKD Fokus Kisi-Kisi Baru 2026 (130 Soal)', shortLabel: 'SKD Fokus 2026 (1–130)', stage: 'skd' },
       bkn_v2: { label: 'SKD Arsip Resmi CAT BKN v2.0 (110 Soal)', shortLabel: 'SKD Arsip CAT BKN v2.0', stage: 'skd' },
-      skb_prakom: { label: 'SKB Pranata Komputer Ahli Pertama (100 Soal)', shortLabel: 'SKB Prakom Kementan', stage: 'skb' },
-      skb_prakom_random: { label: 'SKB Pranata Komputer Acak (100 Soal)', shortLabel: 'SKB Prakom Acak', stage: 'skb' },
+      skb_prakom: { label: 'SKB CAT BKN Pranata Komputer (100 Soal)', shortLabel: 'SKB CAT BKN', stage: 'skb' },
+      skb_prakom_random: { label: 'SKB CAT BKN Pranata Komputer Acak (100 Soal)', shortLabel: 'SKB CAT Acak', stage: 'skb' },
+      skb_praktik_wawancara: { label: 'SKB Praktik Coding/SQL & Wawancara Kementan (30 Soal)', shortLabel: 'Praktik/Wawancara Kementan', stage: 'skb' },
+      skb_lengkap: { label: 'SKB Lengkap: CAT BKN + Praktik/Wawancara (130 Soal)', shortLabel: 'SKB Lengkap (130)', stage: 'skb' },
       skd_skb_210: { label: 'Gabungan Lengkap SKD + SKB (210 Soal)', shortLabel: 'Gabungan SKD+SKB', stage: 'skd_skb' },
-      all: { label: 'Semua Bank Soal Aktif (SKD + SKB)', shortLabel: 'Marathon SKD+SKB', stage: 'skd_skb' }
+      all: { label: 'Semua Bank Soal Aktif (370 Soal: SKD + SKB)', shortLabel: 'Marathon SKD+SKB', stage: 'skd_skb' }
     },
     PASSING_GRADES: {
       TWK: 65,  // Nilai Ambang Batas TWK
@@ -184,8 +186,10 @@
     countFilterTkp: document.getElementById('count-filter-tkp'),
     countFilterSkb: document.getElementById('count-filter-skb'),
     btnQuickSimSkb: document.getElementById('btn-quick-sim-skb'),
+    btnQuickSimSkbPw: document.getElementById('btn-quick-sim-skb-pw'),
     btnQuickSimSkdSkb: document.getElementById('btn-quick-sim-skd-skb'),
     btnQuickStudySkb: document.getElementById('btn-quick-study-skb'),
+    btnQuickStudySkbPw: document.getElementById('btn-quick-study-skb-pw'),
     btnPullLatestScores: document.getElementById('btn-pull-latest-scores'),
     calcSkdRaw: document.getElementById('calc-skd-raw'),
     calcSkbCat: document.getElementById('calc-skb-cat'),
@@ -451,6 +455,10 @@
       .replace(/'/g, '&#039;');
   }
 
+  function formatInlineCode(escapedStr) {
+    return String(escapedStr || '').replace(/`([^`\n]+)`/g, '<code>$1</code>');
+  }
+
   function renderOptionContent(val) {
     const str = String(val || '').trim();
     if (/^assets\/bkn\/[^\s"'<>]+\.(jpg|jpeg|png|webp)$/i.test(str)) {
@@ -459,7 +467,7 @@
     if (/^<svg[\s>]/i.test(str) && /<\/svg>$/i.test(str) && !/<script|on\w+\s*=/i.test(str)) {
       return `<div class="option-svg-wrap">${str}</div>`;
     }
-    return escapeHTML(str);
+    return formatInlineCode(escapeHTML(str));
   }
 
   function extractYouTubeVideoId(url) {
@@ -843,8 +851,18 @@
       return pool.filter(q => q.kategori !== 'SKB' && !isDeprecated2026(q));
     }
 
+    if (packageKey === 'skb_praktik_wawancara') {
+      const pw = pool.filter(q => q.kategori === 'SKB' && q.id >= 341);
+      return pw.length > 0 ? pw : pool.filter(q => q.kategori === 'SKB').slice(-30);
+    }
+
+    if (packageKey === 'skb_lengkap') {
+      return pool.filter(q => q.kategori === 'SKB');
+    }
+
     if (packageKey === 'skb_prakom' || packageKey === 'skb_prakom_random') {
-      const skbPool = pool.filter(q => q.kategori === 'SKB');
+      const catOnly = pool.filter(q => q.kategori === 'SKB' && q.id <= 340);
+      const skbPool = catOnly.length > 0 ? catOnly : pool.filter(q => q.kategori === 'SKB');
       const ordered = packageKey === 'skb_prakom_random' ? shuffleList(skbPool) : skbPool;
       return ordered.slice(0, 100);
     }
@@ -1389,13 +1407,14 @@
       breakdownEl.innerHTML = `
         <span class="option-breakdown-letter ${isKey ? 'key' : ''}">${k}</span>
         <div class="option-breakdown-desc">
-          <strong>Opsi ${k}:</strong> ${badgeHtml} ${escapeHTML(analysisText)}
+          <strong>Opsi ${k}:</strong> ${badgeHtml} ${formatInlineCode(escapeHTML(analysisText))}
         </div>
       `;
     });
 
     if (DOM.tipsText) {
-      DOM.tipsText.innerHTML = q.tips || 'Gunakan eliminasi opsi yang tidak logis dan perhatikan kata kunci pokok soal.';
+      const tipRaw = q.tips || 'Gunakan eliminasi opsi yang tidak logis dan perhatikan kata kunci pokok soal.';
+      DOM.tipsText.innerHTML = /<[a-z][\s\S]*>/i.test(tipRaw) ? tipRaw : formatInlineCode(escapeHTML(tipRaw));
     }
 
     if (DOM.videoSection) {
@@ -1493,6 +1512,38 @@
     if (DOM.countFilterTkp) DOM.countFilterTkp.textContent = tkpCount;
     if (DOM.countFilterSkb) DOM.countFilterSkb.textContent = skbCount;
 
+    const catCounts = {
+      all: totalQuestions,
+      TWK: twkCount,
+      TIU: tiuCount,
+      TKP: tkpCount,
+      SKB: skbCount
+    };
+
+    if (state.categoryFilter !== 'all' && !(catCounts[state.categoryFilter] > 0)) {
+      state.categoryFilter = 'all';
+    }
+    if (DOM.categoryFilterBtns) {
+      DOM.categoryFilterBtns.forEach(btn => {
+        const key = btn.getAttribute('data-category-filter') || 'all';
+        const show = (key === 'all') || ((catCounts[key] || 0) > 0);
+        btn.style.display = show ? '' : 'none';
+        btn.classList.toggle('active', key === state.categoryFilter);
+      });
+    }
+
+    if (state.gridRangeFilter !== 'all' && !(catCounts[state.gridRangeFilter] > 0)) {
+      state.gridRangeFilter = 'all';
+    }
+    if (DOM.gridSubfilterTabs) {
+      DOM.gridSubfilterTabs.forEach(tab => {
+        const key = tab.getAttribute('data-grid-range') || 'all';
+        const show = (key === 'all') || ((catCounts[key] || 0) > 0);
+        tab.style.display = show ? '' : 'none';
+        tab.classList.toggle('active', key === state.gridRangeFilter);
+      });
+    }
+
     renderGridButtons();
   }
 
@@ -1552,6 +1603,11 @@
     const tkpCount = results.detailedList.filter(item => item.question.kategori === 'TKP').length;
     const skbCount = results.detailedList.filter(item => item.question.kategori === 'SKB').length;
 
+    const revCatCounts = { TWK: twkCount, TIU: tiuCount, TKP: tkpCount, SKB: skbCount };
+    if (Object.prototype.hasOwnProperty.call(revCatCounts, state.reviewFilter) && revCatCounts[state.reviewFilter] === 0) {
+      state.reviewFilter = 'all';
+    }
+
     if (DOM.reviewFilterChips) {
       DOM.reviewFilterChips.forEach(chip => {
         const filterKey = chip.getAttribute('data-review-filter');
@@ -1559,10 +1615,20 @@
         else if (filterKey === 'wrong') chip.textContent = `Salah / Suboptimal (${wrongCount})`;
         else if (filterKey === 'correct') chip.textContent = `Benar / Skor Maks (${correctCount})`;
         else if (filterKey === 'ragu') chip.textContent = `Ragu-Ragu (${raguCount})`;
-        else if (filterKey === 'TWK') chip.textContent = `TWK (${twkCount})`;
-        else if (filterKey === 'TIU') chip.textContent = `TIU (${tiuCount})`;
-        else if (filterKey === 'TKP') chip.textContent = `TKP (${tkpCount})`;
-        else if (filterKey === 'SKB') chip.textContent = `SKB (${skbCount})`;
+        else if (filterKey === 'TWK') {
+          chip.textContent = `TWK (${twkCount})`;
+          chip.style.display = twkCount > 0 ? '' : 'none';
+        } else if (filterKey === 'TIU') {
+          chip.textContent = `TIU (${tiuCount})`;
+          chip.style.display = tiuCount > 0 ? '' : 'none';
+        } else if (filterKey === 'TKP') {
+          chip.textContent = `TKP (${tkpCount})`;
+          chip.style.display = tkpCount > 0 ? '' : 'none';
+        } else if (filterKey === 'SKB') {
+          chip.textContent = `SKB (${skbCount})`;
+          chip.style.display = skbCount > 0 ? '' : 'none';
+        }
+        chip.classList.toggle('active', filterKey === state.reviewFilter);
       });
     }
 
@@ -1697,7 +1763,7 @@
         const optText = (q.analisis_opsi && q.analisis_opsi[k]) ? q.analisis_opsi[k] : '';
         breakdownHtml += `
           <div style="font-size:0.875rem; line-height:1.5; margin-bottom:0.4rem; padding-left:0.5rem; border-left:3px solid ${isKey ? 'var(--success)' : 'var(--border-color)'};">
-            <strong>Opsi ${k} (${q.kategori === 'TKP' ? 'Skor ' + optWeight : (isKey ? 'Kunci +5' : '0 Poin')}):</strong> ${escapeHTML(optText)}
+            <strong>Opsi ${k} (${q.kategori === 'TKP' ? 'Skor ' + optWeight : (isKey ? 'Kunci +5' : '0 Poin')}):</strong> ${formatInlineCode(escapeHTML(optText))}
           </div>
         `;
       });
@@ -1737,7 +1803,7 @@
               </svg>
               <div class="tips-content">
                 <div class="tips-title">Tips & Trik Cepat:</div>
-                <div class="tips-text">${escapeHTML(q.tips)}</div>
+                <div class="tips-text">${formatInlineCode(escapeHTML(q.tips))}</div>
               </div>
             </div>
 
@@ -2157,7 +2223,7 @@
         return;
       }
       const script = document.createElement('script');
-      script.src = 'data/questions.js?v=20261204a';
+      script.src = 'data/questions.js?v=20261207a';
       script.onload = () => resolve();
       script.onerror = () => resolve();
       document.head.appendChild(script);
@@ -2280,7 +2346,7 @@
       });
 
       // 1. Cek versi data dan IndexedDB
-      const DATA_VERSION = 'v11_skb_prakom_2026';
+      const DATA_VERSION = 'v12_skb_praktik_wawancara_2026';
       const storedVer = localStorage.getItem('CAT_DB_DATA_VERSION');
       let binary = null;
       let previousSessionsBackup = [];
@@ -2998,7 +3064,7 @@
       }
 
       // Snippet text
-      const cleanSnippet = (q.soal || '').replace(/<[^>]*>?/gm, '').trim();
+      const cleanSnippet = (q.soal || '').replace(/<[^>]*>?/gm, ' ').replace(/\s+/g, ' ').trim();
       const snippetShort = cleanSnippet.length > 105 ? cleanSnippet.substring(0, 105) + '...' : cleanSnippet;
 
       tr.innerHTML = `
@@ -3163,14 +3229,17 @@
           <span class="option-breakdown-letter ${isKey ? 'key' : ''}">${k}</span>
           <div class="option-breakdown-desc">
             <strong>Opsi ${k} (${q.kategori === 'TKP' ? 'Skor ' + weight : (isKey ? 'Kunci +5' : '0 Poin')}):</strong> 
-            ${escapeHTML(optText)}
+            ${formatInlineCode(escapeHTML(optText))}
           </div>
         `;
         DOM.detailAnalysisContainer.appendChild(item);
       });
     }
 
-    if (DOM.detailTipsText) DOM.detailTipsText.innerHTML = q.tips || '-';
+    if (DOM.detailTipsText) {
+      const tipStr = q.tips || '-';
+      DOM.detailTipsText.innerHTML = /<[a-z][\s\S]*>/i.test(tipStr) ? tipStr : formatInlineCode(escapeHTML(tipStr));
+    }
 
     // Video Player (Tangguh Terhadap Error 153 & Dilengkapi Timestamp)
     if (DOM.detailVideoContainer) {
@@ -3670,6 +3739,8 @@
 
   function getRecommendedDurationForPackage(pkgKey, trackKey) {
     const isDisab = trackKey === 'disabilitas_papua';
+    if (pkgKey === 'skb_praktik_wawancara') return '2700';
+    if (pkgKey === 'skb_lengkap') return '6900';
     if (pkgKey === 'skb_prakom' || pkgKey === 'skb_prakom_random') return isDisab ? '7200' : '5400';
     if (pkgKey === 'skd_skb_210') return '11400';
     if (pkgKey === 'all') return '18000';
@@ -3689,10 +3760,12 @@
       ? buildQuestionSet(pkgKey, state.allActiveQuestions)
       : [];
     const fallbackCounts = {
+      skb_praktik_wawancara: 30,
+      skb_lengkap: 130,
       skb_prakom: 100,
       skb_prakom_random: 100,
       skd_skb_210: 210,
-      all: 340
+      all: 370
     };
     const totalCount = previewSet.length > 0
       ? previewSet.length
@@ -3892,7 +3965,14 @@
         if (DOM.simPackageSelect) DOM.simPackageSelect.value = 'skb_prakom';
         if (DOM.simDurationSelect) DOM.simDurationSelect.value = getRecommendedDurationForPackage('skb_prakom', state.track);
         updateLandingSimConfigUI();
-    updateIntegrationCalculator();
+        startSimulationMode();
+      });
+    }
+    if (DOM.btnQuickSimSkbPw) {
+      DOM.btnQuickSimSkbPw.addEventListener('click', () => {
+        if (DOM.simPackageSelect) DOM.simPackageSelect.value = 'skb_praktik_wawancara';
+        if (DOM.simDurationSelect) DOM.simDurationSelect.value = getRecommendedDurationForPackage('skb_praktik_wawancara', state.track);
+        updateLandingSimConfigUI();
         startSimulationMode();
       });
     }
@@ -3901,14 +3981,20 @@
         if (DOM.simPackageSelect) DOM.simPackageSelect.value = 'skd_skb_210';
         if (DOM.simDurationSelect) DOM.simDurationSelect.value = getRecommendedDurationForPackage('skd_skb_210', state.track);
         updateLandingSimConfigUI();
-    updateIntegrationCalculator();
         startSimulationMode();
       });
     }
     if (DOM.btnQuickStudySkb) {
       DOM.btnQuickStudySkb.addEventListener('click', () => {
-        if (DOM.studyPackageSelect) DOM.studyPackageSelect.value = 'skb_prakom';
-        state.studyPackage = 'skb_prakom';
+        if (DOM.studyPackageSelect) DOM.studyPackageSelect.value = 'skb_lengkap';
+        state.studyPackage = 'skb_lengkap';
+        startStudyMode();
+      });
+    }
+    if (DOM.btnQuickStudySkbPw) {
+      DOM.btnQuickStudySkbPw.addEventListener('click', () => {
+        if (DOM.studyPackageSelect) DOM.studyPackageSelect.value = 'skb_praktik_wawancara';
+        state.studyPackage = 'skb_praktik_wawancara';
         startStudyMode();
       });
     }
@@ -3941,7 +4027,6 @@
           DOM.simDurationSelect.value = getRecommendedDurationForPackage(DOM.simPackageSelect.value, trackVal);
         }
         updateLandingSimConfigUI();
-    updateIntegrationCalculator();
       });
     }
 
@@ -3951,7 +4036,6 @@
           DOM.simDurationSelect.value = getRecommendedDurationForPackage(DOM.simPackageSelect.value, DOM.simTrackSelect.value);
         }
         updateLandingSimConfigUI();
-    updateIntegrationCalculator();
       });
     }
 

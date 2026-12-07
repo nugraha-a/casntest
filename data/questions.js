@@ -1,8 +1,8 @@
 /**
  * BANK SOAL RESMI SKD & SKB CASN / CPNS (TWK, TIU, TKP, SKB)
  * Standar Simulasi CAT BKN, KepmenPAN-RB No. 674/2026 & PermenPAN-RB No. 32/2020
- * SKD: 240 Soal (ID 1-240) | SKB Pranata Komputer Ahli Pertama (Kementan - Ditjen LIP / BPLIP): 100 Soal (ID 241-340)
- * Total: 340 Soal
+ * SKD: 240 Soal (ID 1-240) | SKB Pranata Komputer Ahli Pertama + Praktik/Wawancara Kementan: 130 Soal (ID 241-370)
+ * Total: 370 Soal
  */
 
 window.SKD_QUESTIONS = [
@@ -27,6 +27,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sila Pertama Pancasila 'Ketuhanan Yang Maha Esa' menjamin kebebasan memeluk agama dan beribadah menurut agama dan kepercayaannya masing-masing. Berdasarkan Butir Pengamalan Sila ke-1 (TAP MPR No. I/MPR/2003): 'Tidak memaksakan suatu agama dan kepercayaan terhadap Tuhan Yang Maha Esa kepada orang lain' dan 'Mengembangkan sikap saling menghormati kebebasan menjalankan ibadah sesuai agama dan kepercayaannya'. Pemaksaan penggunaan atribut keagamaan kepada pemeluk agama lain bertentangan dengan prinsip kebebasan beragama dan toleransi. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, karena pemaksaan atribut melanggar hak asasi dan butir pengamalan Sila ke-1 tentang tidak memaksakan keyakinan.",
@@ -36,22 +37,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, berlebihan dan bertentangan dengan kebebasan beragama yang diakui dan dilindungi oleh konstitusi Pasal 29 UUD 1945."
     },
     "tips": "Kata kunci Sila 1: Toleransi antar-umat beragama, kebebasan beribadah, tidak memaksakan agama/atribut keyakinan kepada orang lain. Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Hal. 14-16)",
     "sumber_nama": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://jdih.setneg.go.id/view/285",
     "sumber_halaman": "Hal. 14-16",
-    "sumber_no_soal": "Pasal 1 Butir 1-7 (Sila ke-1)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 1 Butir 1-7 (Sila ke-1)"
   },
   {
     "id": 2,
@@ -74,6 +63,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sila Kedua 'Kemanusiaan yang Adil dan Beradab' mengandung nilai pengakuan persamaan derajat, hak, dan kewajiban asasi setiap manusia tanpa membeda-bedakan suku, keturunan, agama, kepercayaan, jenis kelamin, kedudukan sosial, atau warna kulit. Butir Sila ke-2 menegaskan: 'Mengembangkan sikap saling mencintai sesama manusia', 'Menjunjung tinggi nilai-nilai kemanusiaan', dan 'Gemar melakukan kegiatan kemanusiaan'. Dalam penanganan bencana, bantuan harus diberikan berdasarkan asas kemanusiaan universal tanpa nepotisme atau diskriminasi. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, membiarkan diskriminasi kemanusiaan bertentangan langsung dengan prinsip keadilan dan kemanusiaan yang beradab.",
@@ -83,22 +73,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, penyelesaian masalah melalui viralitas media sosial tidak profesional dan bukan jalur penanganan koordinasi bencana yang efektif."
     },
     "tips": "Kata kunci Sila 2: Kemanusiaan, persamaan derajat manusia, empati/tolong-menolong korban bencana, non-diskriminasi, tenggang rasa. Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Hal. 16-18)",
     "sumber_nama": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://jdih.setneg.go.id/view/285",
     "sumber_halaman": "Hal. 16-18",
-    "sumber_no_soal": "Pasal 1 Butir 8-17 (Sila ke-2)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 1 Butir 8-17 (Sila ke-2)"
   },
   {
     "id": 3,
@@ -121,6 +99,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sila Ketiga 'Persatuan Indonesia' menuntut setiap warga negara untuk mampu menempatkan persatuan, kesatuan, serta kepentingan dan keselamatan bangsa dan negara sebagai kepentingan bersama di atas kepentingan pribadi atau golongan. Butir Sila ke-3: 'Memajukan pergaulan demi persatuan dan kesatuan bangsa' dan 'Sanggup dan rela berkorban untuk kepentingan negara dan bangsa'. Di era digital, menangkal hoaks, meredam polarisasi suku/agama, dan menyebarkan pesan persatuan adalah implementasi nyata Sila ke-3. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, tindakan ini memperkeruh polarisasi dan melanggar komitmen persatuan nasional serta netralitas ASN.",
@@ -130,22 +109,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, sikap apatis bertentangan dengan tanggung jawab warga negara dalam menjaga keutuhan bangsa."
     },
     "tips": "Kata kunci Sila 3: Persatuan, kesatuan, keutuhan NKRI, cinta tanah air, rela berkorban untuk bangsa, meredam polarisasi. Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Hal. 18-20)",
     "sumber_nama": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://jdih.setneg.go.id/view/285",
     "sumber_halaman": "Hal. 18-20",
-    "sumber_no_soal": "Pasal 1 Butir 18-24 (Sila ke-3)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 1 Butir 18-24 (Sila ke-3)"
   },
   {
     "id": 4,
@@ -168,6 +135,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sila Keempat 'Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan' mengedepankan musyawarah untuk mufakat yang diliputi oleh semangat kekeluargaan. Butir Sila ke-4: 'Musyawarah untuk mencapai mufakat diliputi oleh semangat kekeluargaan', 'Tidak boleh memaksakan kehendak kepada orang lain', dan 'Musyawarah dilakukan dengan akal sehat dan sesuai dengan hati nurani yang luhur'. Voting adalah jalan terakhir apabila musyawarah mufakat benar-benar telah diupayakan dengan mendengar seluruh aspirasi secara objektif. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, demokrasi Pancasila mengutamakan musyawarah mufakat berbasis hikmat kebijaksanaan, bukan tirani mayoritas / sekadar voting terburu-buru.",
@@ -177,22 +145,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, melanggar tupoksi dan wewenang institusi pemerintah daerah."
     },
     "tips": "Kata kunci Sila 4: Musyawarah mufakat, semangat kekeluargaan, tidak memaksakan kehendak, menghormati pendapat, akal sehat. Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Hal. 20-22)",
     "sumber_nama": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://jdih.setneg.go.id/view/285",
     "sumber_halaman": "Hal. 20-22",
-    "sumber_no_soal": "Pasal 1 Butir 25-34 (Sila ke-4)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 1 Butir 25-34 (Sila ke-4)"
   },
   {
     "id": 5,
@@ -215,6 +171,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sila Kelima 'Keadilan Sosial bagi Seluruh Rakyat Indonesia' mengandung butir pengamalan: 'Mengembangkan perbuatan yang luhur yang mencerminkan sikap dan suasana kekeluargaan dan kegotongroyongan', 'Menjaga keseimbangan antara hak dan kewajiban', 'Menghormati hak orang lain', dan 'Tidak menggunakan hak milik untuk hal-hal yang bertentangan dengan atau merugikan kepentingan umum'. Korupsi dan penurunan spesifikasi bansos merampas hak rakyat miskin dan merusak tatanan keadilan sosial. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, menyamarkan hasil kejahatan/korupsi dengan amal tetap merupakan pelanggaran moral, hukum, dan keadilan sosial.",
@@ -224,22 +181,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, tindakan pemerasan/korupsi aktif yang melanggar hukum dan nilai Pancasila."
     },
     "tips": "Kata kunci Sila 5: Keadilan sosial, tidak merugikan kepentingan umum, menghormati hak orang lain, pemerataan kesejahteraan, anti pemborosan/korupsi. Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Hal. 22-25)",
     "sumber_nama": "Ketetapan MPR RI No. I/MPR/2003 tentang Peninjauan Terhadap Materi dan Status Hukum Ketetapan MPRS dan MPR | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://jdih.setneg.go.id/view/285",
     "sumber_halaman": "Hal. 22-25",
-    "sumber_no_soal": "Pasal 1 Butir 35-45 (Sila ke-5)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 1 Butir 35-45 (Sila ke-5)"
   },
   {
     "id": 6,
@@ -262,6 +207,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pada sore hari 17 Agustus 1945, Moh. Hatta didatangi seorang opsir Kaigun (Angkatan Laut Jepang) yang menyampaikan bahwa perwakilan masyarakat Kristen di wilayah Indonesia Timur merasa keberatan dengan klausul 7 kata dalam Piagam Jakarta. Keesokan paginya, 18 Agustus 1945 sebelum sidang PPKI dimulai, Hatta mengumpulkan tokoh-tokoh Islam (Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, Teuku Moh. Hasan) dan bermusyawarah. Dengan jiwa kenegarawanan luhur dan demi menjaga persatuan bangsa yang baru saja merdeka, mereka bersepakat menggantinya menjadi 'Ketuhanan Yang Maha Esa'. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, Jepang sudah menyerah pada 15 Agustus 1945 dan perubahan ini murni inisiatif para pendiri bangsa Indonesia demi persatuan.",
@@ -271,22 +217,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, ormas Islam awalnya mendukung Piagam Jakarta namun legawa bermufakat demi keutuhan NKRI."
     },
     "tips": "Fakta sejarah penting: Perubahan 7 kata Piagam Jakarta terjadi 18 Agustus 1945 diprakarsai Moh. Hatta bersama 4 tokoh Islam demi integrasi bangsa. Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Risalah Sidang Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) Sekretariat Negara RI | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Bab II Hal. 68-75)",
     "sumber_nama": "Risalah Sidang Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) Sekretariat Negara RI | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://perpustakaan.setneg.go.id/records/bpupki-1945",
     "sumber_halaman": "Bab II Hal. 68-75",
-    "sumber_no_soal": "Pidato Lahirnya Pancasila 1 Juni 1945",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pidato Lahirnya Pancasila 1 Juni 1945"
   },
   {
     "id": 7,
@@ -309,6 +243,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pancasila sebagai ideologi terbuka memiliki 3 dimensi: 1) Dimensi Realitas: nilai-nilai dasar bersumber dari nilai riil yang hidup dalam masyarakat Indonesia; 2) Dimensi Idealisme: mengandung cita-cita yang ingin dicapai dalam berbagai bidang kehidupan; 3) Dimensi Fleksibilitas / Normatif: memiliki kemampuan untuk berkembang sesuai perkembangan zaman, teknologi, dan kebutuhan bangsa, melalui penafsiran nilai instrumental dan praksis tanpa pernah mengubah nilai dasar (fundamental) yang terkandung di dalamnya. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, nilai dasar Pancasila bersifat tetap dan abadi (tidak boleh diubah).",
@@ -318,22 +253,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Pancasila adalah norma fundamental negara (staatsfundamentalnorm) yang mengikat seluruh bangsa secara permanen."
     },
     "tips": "3 Dimensi Ideologi Terbuka: Realitas (nilai riil masyarakat), Idealisme (cita-cita luhur masa depan), Fleksibilitas (dinamis & adaptif terhadap zaman pada nilai instrumental). Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ketetapan MPR RI No. XVIII/MPR/1998 tentang Pencabutan P-4 dan Penegasan Pancasila sebagai Dasar Negara | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Hal. 3-6)",
     "sumber_nama": "Ketetapan MPR RI No. XVIII/MPR/1998 tentang Pencabutan P-4 dan Penegasan Pancasila sebagai Dasar Negara | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://jdih.dpr.go.id/dokumen/detail/18-MPR-1998",
     "sumber_halaman": "Hal. 3-6",
-    "sumber_no_soal": "Pasal 1 Kedudukan Ideologi Terbuka",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 1 Kedudukan Ideologi Terbuka"
   },
   {
     "id": 8,
@@ -356,6 +279,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pancasila sebagai paradigma pembangunan bermakna bahwa segala aspek pembangunan nasional—baik hukum, politik, ekonomi, sosial budaya, maupun infrastruktur—harus mendasarkan diri pada hakikat nilai-nilai Pancasila. Inti dari pembangunan berbasis Pancasila adalah humanisasi (memanusiakan manusia), kelestarian alam ciptaan Tuhan, persatuan nasional, dan keadilan sosial yang merata bagi seluruh rakyat Indonesia. [Pengayaan Materi: Pancasila sebagai dasar negara dan ideologi terbuka memiliki dimensi idealitas, normatif, dan realitas. Pengamalan butir-butir Pancasila mengacu pada Ketetapan MPR No. I/MPR/2003 (45 butir).]",
     "analisis_opsi": {
       "A": "Salah, paradigma kapitalis semata yang mengorbankan kepentingan rakyat banyak.",
@@ -365,22 +289,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bertentangan dengan prinsip Bhinneka Tunggal Ika yang menghargai kearifan lokal."
     },
     "tips": "Pancasila sebagai Paradigma Pembangunan: Pembangunan dari rakyat, oleh rakyat, untuk rakyat dengan tujuan memuliakan harkat & martabat manusia. Trik TWK: Bedakan pengamalan Sila 2 (kemanusiaan/HAM/martabat individu) dengan Sila 5 (keadilan sosial/kepentingan umum/pemerataan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf (Hal. 1)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf & EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 1",
-    "sumber_no_soal": "Pasal 1 Ayat (2) dan Ayat (3)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 1 Ayat (2) dan Ayat (3)"
   },
   {
     "id": 9,
@@ -403,6 +315,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Lima kesepakatan dasar dalam Amandemen UUD 1945 oleh MPR RI (1999-2002): 1) Tidak mengubah Pembukaan UUD 1945; 2) Tetap mempertahankan Negara Kesatuan Republik Indonesia (NKRI); 3) Mempertegas sistem pemerintahan presidensial; 4) Meniadakan Penjelasan UUD 1945 dan memasukkan hal-hal normatif ke dalam pasal-pasal (Batang Tubuh); 5) Melakukan perubahan dengan cara adendum (mempertahankan naskah asli dan melampirkan naskah perubahan). [Pengayaan Materi: Pasca Amandemen I-IV (1999-2002), UUD 1945 menganut sistem presidensial murni, checks and balances antarlembaga negara, serta jaminan HAM dalam Bab XA Pasal 28A-28J.]",
     "analisis_opsi": {
       "A": "Salah, Pembukaan UUD 1945 disepakati secara mutlak untuk TIDAK diubah karena memuat fundamen dasar pendirian negara.",
@@ -412,22 +325,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Penjelasan UUD 1945 ditiadakan statusnya, materi normatifnya dimasukkan ke batang tubuh."
     },
     "tips": "Ingat 5 Kesepakatan Amandemen: 1. Pembukaan TETAP, 2. NKRI TETAP, 3. Presidensial DIPERTEGAS, 4. Penjelasan DIHAPUS (masuk pasal), 5. Cara ADENDUM. Trik TWK: Hafalkan pasal-pasal kunci Amandemen (Pasal 1, 7A-7B, 20A, 22D, 23E, 24B-24C, 28I, 37) dan wewenang spesifik MK vs KY vs MA.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf (Hal. 2-3)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 2-3",
-    "sumber_no_soal": "Pasal 7A dan Pasal 7B",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 7A dan Pasal 7B"
   },
   {
     "id": 10,
@@ -450,6 +351,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Wewenang Mahkamah Konstitusi menurut Pasal 24C ayat (1) UUD 1945: 1) Menguji Undang-Undang terhadap Undang-Undang Dasar (Judicial Review UU thd UUD); 2) Memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD; 3) Memutus pembubaran partai politik; 4) Memutus perselisihan tentang hasil pemilihan umum (PHPU). Kewajiban MK (Pasal 24C ayat 2): Wajib memberikan putusan atas pendapat DPR mengenai dugaan pelanggaran hukum oleh Presiden/Wapres (impeachment). Adapun menguji peraturan di bawah UU thd UU adalah wewenang Mahkamah Agung (Pasal 24A). [Pengayaan Materi: Pasca Amandemen I-IV (1999-2002), UUD 1945 menganut sistem presidensial murni, checks and balances antarlembaga negara, serta jaminan HAM dalam Bab XA Pasal 28A-28J.]",
     "analisis_opsi": {
       "A": "Salah, ini adalah wewenang Mahkamah Agung (Pasal 24A ayat 1).",
@@ -459,22 +361,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pemberian grasi/rehabilitasi/amnesti adalah hak prerogatif Presiden (Pasal 14 UUD 1945)."
     },
     "tips": "Wewenang MK (4+1): Uji UU thd UUD, Sengketa Lembaga Negara (berwenang via UUD), Bubarkan Parpol, Perselisihan Hasil Pemilu + 1 Wajib Sidang Dugaan Pelanggaran Presiden. Trik TWK: Hafalkan pasal-pasal kunci Amandemen (Pasal 1, 7A-7B, 20A, 22D, 23E, 24B-24C, 28I, 37) dan wewenang spesifik MK vs KY vs MA.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf (Hal. 4-5)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 4-5",
-    "sumber_no_soal": "Pasal 20A Ayat (1) dan Ayat (2)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 20A Ayat (1) dan Ayat (2)"
   },
   {
     "id": 11,
@@ -497,6 +387,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 28I ayat (1) UUD 1945 menyatakan: 'Hak untuk hidup, hak untuk tidak disiksa, hak kemerdekaan pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun' (non-derogable rights). Sedangkan hak berserikat, berkumpul, memilih/dipilih adalah derogable rights yang dapat dibatasi oleh undang-undang demi ketertiban umum (Pasal 28J). [Pengayaan Materi: Pasca Amandemen I-IV (1999-2002), UUD 1945 menganut sistem presidensial murni, checks and balances antarlembaga negara, serta jaminan HAM dalam Bab XA Pasal 28A-28J.]",
     "analisis_opsi": {
       "A": "Salah, hak politik/memilih dapat dibatasi menurut syarat undang-undang (derogable).",
@@ -506,22 +397,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, hak milik diatur dalam Pasal 28G dan tunduk pada fungsi sosial."
     },
     "tips": "Hafalkan 7 Hak Non-Derogable (Pasal 28I ayat 1): Hidup, Tidak disiksa, Pikiran & hati nurani, Beragama, Tidak diperbudak, Diakui di muka hukum, Tidak dituntut hukum berlaku surut. Trik TWK: Hafalkan pasal-pasal kunci Amandemen (Pasal 1, 7A-7B, 20A, 22D, 23E, 24B-24C, 28I, 37) dan wewenang spesifik MK vs KY vs MA.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf (Hal. 6)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 6",
-    "sumber_no_soal": "Pasal 22D Ayat (1), (2), dan (3)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 22D Ayat (1), (2), dan (3)"
   },
   {
     "id": 12,
@@ -544,6 +423,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 27 ayat (1) UUD NRI 1945 merupakan landasan prinsip Equality Before The Law (persamaan setiap orang di depan hukum). Prinsip ini menegaskan bahwa setiap warga negara memiliki hak dan kewajiban hukum yang sama, tanpa memandang status sosial, ekonomi, keturunan, maupun jabatan politik. Negara hukum (Rechtsstaat) menjamin tiadanya perlakuan istimewa di hadapan pengadilan. [Pengayaan Materi: Pasca Amandemen I-IV (1999-2002), UUD 1945 menganut sistem presidensial murni, checks and balances antarlembaga negara, serta jaminan HAM dalam Bab XA Pasal 28A-28J.]",
     "analisis_opsi": {
       "A": "Salah, kedaulatan dilaksanakan menurut UUD (Pasal 1 ayat 2), bukan mutlak tanpa kontrol hukum.",
@@ -553,22 +433,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, warga negara wajib menjunjung hukum, bukan bebas tanpa aturan."
     },
     "tips": "Pasal 27 Ayat 1 UUD 1945 = Equality before the law (persamaan kedudukan hukum dan pemerintahan tanpa diskriminasi). Trik TWK: Hafalkan pasal-pasal kunci Amandemen (Pasal 1, 7A-7B, 20A, 22D, 23E, 24B-24C, 28I, 37) dan wewenang spesifik MK vs KY vs MA.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf (Hal. 7-8)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 7-8",
-    "sumber_no_soal": "Pasal 24C Ayat (1) dan Ayat (2)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 24C Ayat (1) dan Ayat (2)"
   },
   {
     "id": 13,
@@ -591,6 +459,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Urusan pemerintahan absolut adalah urusan pemerintahan yang sepenuhnya menjadi kewenangan Pemerintah Pusat (Pasal 9 & 10 UU No. 23 Tahun 2014): 1) Politik luar negeri; 2) Pertahanan; 3) Keamanan; 4) Yustisi (peradilan); 5) Moneter dan fiskal nasional; 6) Agama. Urusan pendidikan dan kesehatan termasuk urusan pemerintahan konkuren wajib pelayanan dasar. [Pengayaan Materi: Pasca Amandemen I-IV (1999-2002), UUD 1945 menganut sistem presidensial murni, checks and balances antarlembaga negara, serta jaminan HAM dalam Bab XA Pasal 28A-28J.]",
     "analisis_opsi": {
       "A": "Salah, kesehatan dan pendidikan adalah urusan pemerintahan konkuren wajib yang diserahkan ke Pemda.",
@@ -600,22 +469,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, koperasi dan pertanian lokal adalah urusan konkuren desentralisasi."
     },
     "tips": "Ingat 6 Urusan Absolut Pusat: POLKAM-YUS-MON-AGAMA (Politik LN, Pertahanan/Keamanan, Yustisi, Moneter/Fiskal, Agama). Trik TWK: Hafalkan pasal-pasal kunci Amandemen (Pasal 1, 7A-7B, 20A, 22D, 23E, 24B-24C, 28I, 37) dan wewenang spesifik MK vs KY vs MA.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf (Hal. 8)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 8",
-    "sumber_no_soal": "Pasal 24B Ayat (1)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 24B Ayat (1)"
   },
   {
     "id": 14,
@@ -638,6 +495,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Dalam Putusan Mahkamah Konstitusi No. 001-021-022/PUU-I/2003 terkait uji materi UU Ketenagalistrikan dan Putusan UU Migas, Mahkamah Konstitusi menegaskan bahwa hak penguasaan negara (HPN) atas sumber daya alam tidak diartikan sebagai negara memiliki secara perdata, melainkan negara menjalankan 5 fungsi kedaulatan: 1) Kebijakan (beleid), 2) Pengaturan (regelendaad), 3) Pengurusan (bestuursdaad), 4) Pengelolaan (beheersdaad), dan 5) Pengawasan (toezichthoudendsdaad), yang seluruhnya ditujukan demi kemakmuran rakyat. [Pengayaan Materi: Pasca Amandemen I-IV (1999-2002), UUD 1945 menganut sistem presidensial murni, checks and balances antarlembaga negara, serta jaminan HAM dalam Bab XA Pasal 28A-28J.]",
     "analisis_opsi": {
       "A": "Salah, negara tidak bertindak sebagai pemilik perdata komersial yang bebas menjual aset publik ke asing.",
@@ -647,22 +505,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pasar bebas tanpa kendali negara bertentangan dengan demokrasi ekonomi Pasal 33."
     },
     "tips": "5 Aspek 'Dikuasai Negara' (Putusan MK): Kebijakan, Pengaturan, Pengurusan, Pengelolaan, dan Pengawasan demi kemakmuran rakyat. Trik TWK: Hafalkan pasal-pasal kunci Amandemen (Pasal 1, 7A-7B, 20A, 22D, 23E, 24B-24C, 28I, 37) dan wewenang spesifik MK vs KY vs MA.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf (Hal. 9)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 9",
-    "sumber_no_soal": "Pasal 23E, 23F, dan 23G",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 23E, 23F, dan 23G"
   },
   {
     "id": 15,
@@ -685,6 +531,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 30 ayat (2) UUD NRI 1945 menyatakan: 'Usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia, sebagai kekuatan utama, dan rakyat, sebagai kekuatan pendukung'. TNI berperan sebagai alat negara di bidang pertahanan (ayat 3), sedangkan Polri berperan memelihara keamanan dan ketertiban masyarakat serta menegakkan hukum (ayat 4). [Pengayaan Materi: Pasca Amandemen I-IV (1999-2002), UUD 1945 menganut sistem presidensial murni, checks and balances antarlembaga negara, serta jaminan HAM dalam Bab XA Pasal 28A-28J.]",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), sesuai secara presisi dengan rumusan Pasal 30 ayat (2) UUD NRI 1945.",
@@ -694,22 +541,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Indonesia berpegang pada politik bebas aktif dan tidak bergabung dalam pakta militer pertahanan manapun."
     },
     "tips": "Pasal 30 Ayat 2 UUD 1945: Kekuatan Utama = TNI & POLRI. Kekuatan Pendukung = Rakyat. Trik TWK: Hafalkan pasal-pasal kunci Amandemen (Pasal 1, 7A-7B, 20A, 22D, 23E, 24B-24C, 28I, 37) dan wewenang spesifik MK vs KY vs MA.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf (Hal. 10-12)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf & TO 1 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 10-12",
-    "sumber_no_soal": "Pasal 28I Ayat (1) Non-Derogable Rights",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 28I Ayat (1) Non-Derogable Rights"
   },
   {
     "id": 16,
@@ -732,6 +567,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Tiga unsur dasar konsepsi Wawasan Nusantara: 1) Wadah (Contour): Wilayah nusantara yang dibatasi oleh lautan dan pulau-pulau serta struktur suprastruktur dan infrastruktur politik negara; 2) Isi (Content): Aspirasi bangsa yang berkembang di masyarakat dan cita-cita proklamasi sebagaimana tertuang dalam Pembukaan UUD 1945; 3) Tata Laku (Conduct): Hasil interaksi antara wadah dan isi, yang terdiri dari tata laku batiniah (sikap, mental, etos) dan tata laku lahiriah (perilaku, tindakan, karya nyata). [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, ini adalah klasifikasi bentuk pemerintahan klasik Aristoteles.",
@@ -741,22 +577,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, tidak berkaitan dengan doktrin dasar geopolitik nusantara."
     },
     "tips": "3 Unsur Pokok Wawasan Nusantara: WADAH (wilayah/organisasi negara), ISI (cita-cita & aspirasi bangsa), TATA LAKU (batiniah & lahiriah). Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Hal. 15)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 15",
-    "sumber_no_soal": "Pasal 37 Ayat (1) s.d. (5)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 37 Ayat (1) s.d. (5)"
   },
   {
     "id": 17,
@@ -779,6 +603,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Karakteristik sistem presidensial Indonesia (Pasal 4 & Pasal 17 UUD 1945): 1) Presiden adalah kepala negara sekaligus kepala pemerintahan; 2) Presiden dan Wakil Presiden dipilih langsung oleh rakyat dalam satu pasangan untuk masa jabatan tetap (fixed term) 5 tahun; 3) Menteri-menteri adalah pembantu Presiden yang diangkat dan diberhentikan oleh Presiden serta bertanggung jawab kepada Presiden; 4) Presiden tidak dapat membubarkan DPR, dan DPR tidak dapat menjatuhkan kabinet dengan mosi tidak percaya. [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, mosi tidak percaya adalah karakteristik sistem parlementer.",
@@ -788,22 +613,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, hak saling membubarkan hanya ada dalam sistem parlementer; di Indonesia Presiden tidak dapat membubarkan DPR (Pasal 7C)."
     },
     "tips": "Ciri Presidensial Indonesia: Presiden = Kepala Negara + Kepala Pemerintahan, Menteri tanggung jawab ke Presiden, Tidak ada mosi tidak percaya, Masa jabatan tetap (fixed term). Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ketetapan MPR RI No. II/MPR/1993 tentang Garis-Garis Besar Haluan Negara (GBHN Wawasan Nusantara) | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Bab II Hal. 24-28)",
     "sumber_nama": "Ketetapan MPR RI No. II/MPR/1993 tentang Garis-Garis Besar Haluan Negara (GBHN Wawasan Nusantara) | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://jdih.setneg.go.id/view/129",
     "sumber_halaman": "Bab II Hal. 24-28",
-    "sumber_no_soal": "Asas Geopolitik & Wawasan Nusantara",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Asas Geopolitik & Wawasan Nusantara"
   },
   {
     "id": 18,
@@ -826,6 +639,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Deklarasi Djuanda yang dicetuskan Perdana Menteri Djuanda Kartawidjaja pada 13 Desember 1957 menyatakan bahwa segala perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau Indonesia merupakan bagian yang tidak terpisahkan dari daratan NKRI, dan batas laut teritorial diukur sejauh 12 mil dari garis pangkal lurus (straight baselines). Konsepsi 'Negara Kepulauan' (Archipelagic State Principle) ini akhirnya diakui dunia internasional dalam Konvensi Hukum Laut PBB (UNCLOS 1982) di Montego Bay, Jamaika. [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, Perjanjian Linggarjati mengatur pengakuan de facto RI atas Jawa, Madura, dan Sumatera.",
@@ -835,22 +649,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Dekrit Presiden 5 Juli 1959 berkaitan dengan kembali ke UUD 1945 dan pembubaran Konstituante."
     },
     "tips": "Deklarasi Djuanda 13 Desember 1957: Laut bukan pemisah tapi pemersatu antarpulau, batas laut teritorial 12 mil, cikal bakal pengakuan Archipelagic State di UNCLOS 1982. Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Hal. 2-4)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 2-4",
-    "sumber_no_soal": "Pasal 4 Ayat (1) dan Pasal 17",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 4 Ayat (1) dan Pasal 17"
   },
   {
     "id": 19,
@@ -873,6 +675,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Berdasarkan UU No. 23 Tahun 2014: 1) Desentralisasi adalah penyerahan urusan pemerintahan oleh pemerintah pusat kepada daerah otonom berdasarkan asas otonomi; 2) Dekonsentrasi adalah pelimpahan sebagian urusan pemerintahan yang menjadi kewenangan pemerintah pusat kepada gubernur sebagai wakil pemerintah pusat, kepada instansi vertikal di wilayah tertentu, dan/atau kepada gubernur/bupati/wali kota selaku penanggung jawab urusan pemerintahan umum; 3) Tugas Pembantuan (Medebewind) adalah penugasan dari pemerintah pusat kepada daerah/desa untuk melaksanakan tugas tertentu disertai pembiayaan. [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, desentralisasi adalah penyerahan urusan (bukan pelimpahan wewenang administratif kepada wakil pusat).",
@@ -882,22 +685,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, sentralisasi bertentangan dengan prinsip otonomi daerah Pasal 18 UUD 1945."
     },
     "tips": "Perbedaan Kunci: Desentralisasi = PENYERAHAN urusan ke Daerah Otonom. Dekonsentrasi = PELIMPAHAN wewenang ke Gubernur selaku Wakil Pusat. Tugas Pembantuan = PENUGASAN urusan tertentu. Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Deklarasi Djuanda 13 Desember 1957 & UU No. 4/Prp/1960 tentang Perairan Indonesia | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Hal. 1-4)",
     "sumber_nama": "Deklarasi Djuanda 13 Desember 1957 & UU No. 4/Prp/1960 tentang Perairan Indonesia | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://kemlu.go.id/portal/id/read/43/halaman_list_lainnya/deklarasi-djuanda-dan-kedaulatan-maritim",
     "sumber_halaman": "Hal. 1-4",
-    "sumber_no_soal": "Prinsip Negara Kepulauan (Archipelagic State)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Prinsip Negara Kepulauan (Archipelagic State)"
   },
   {
     "id": 20,
@@ -920,6 +711,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Prinsip 'Bebas Aktif' pertama kali disampaikan oleh Wakil Presiden Mohammad Hatta di depan BP KNIP di Yogyakarta pada 2 September 1948 dalam pidato legendaris 'Mendayung Antara Dua Karang'. BEBAS bermakna Indonesia tidak memihak pada salah satu blok kekuatan dunia (saat itu Blok Barat pimpinan AS dan Blok Timur pimpinan Uni Soviet). AKTIF bermakna Indonesia tidak pasif atau netral buta, melainkan giat dan proaktif mengambil inisiatif mewujudkan perdamaian dunia, menolak kolonialisme, dan memperjuangkan keadilan internasional (seperti KAA 1955, GNB 1961, dan Pasukan Perdamaian Garuda). [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, pasif dan isolasi adalah isolasionisme, bukan prinsip aktif.",
@@ -929,22 +721,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, melanggar hukum internasional dan Piagam PBB."
     },
     "tips": "Bebas = Tidak terikat pakta/blok kekuatan adidaya. Aktif = Berinisiatif nyata menjaga perdamaian & menghapus penjajahan di muka bumi. Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Kitab Sutasoma karya Mpu Tantular & Penjelasan Lambang Negara Garuda Pancasila PP No. 66/1951 | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Pupuh 139 Bait 5)",
     "sumber_nama": "Kitab Sutasoma karya Mpu Tantular & Penjelasan Lambang Negara Garuda Pancasila PP No. 66/1951 | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://kebudayaan.kemdikbud.go.id/mengenal-semboyan-bhinneka-tunggal-ika/",
     "sumber_halaman": "Pupuh 139 Bait 5",
-    "sumber_no_soal": "Kakawin Sutasoma dan Pasal 36A UUD 1945",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Kakawin Sutasoma dan Pasal 36A UUD 1945"
   },
   {
     "id": 21,
@@ -967,6 +747,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Semboyan 'Bhinneka Tunggal Ika' berasal dari kakawin Sutasoma pupuh 139 bait 5 karya Mpu Tantular pada masa pemerintahan Raja Hayam Wuruk di Kerajaan Majapahit (abad ke-14). Kalimat lengkapnya berbunyi: 'Rwaneka dhatu winuwus Buddha Wiswa, bhinneki rakwa ring apan kena parwanosen, mangka ng Jinatwa kalawan Siwatatwa tunggal, bhinneka tunggal ika, tan hana dharma mangrwa' yang bermakna 'Meskipun berbeda antara ajaran Buddha dan Siwa, pada hakikatnya adalah satu jua, berbeda-beda tetapi tetap satu, tidak ada kebenaran yang mendua'. Tokoh yang pertama kali mengusulkan semboyan ini kepada Soekarno adalah Muhammad Yamin. [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, Negarakertagama ditulis oleh Mpu Prapanca dan memuat istilah Pancasila, bukan Bhinneka Tunggal Ika.",
@@ -976,22 +757,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Pararaton adalah kitab sastra sejarah tentang Ken Arok dan genealogi raja-raja."
     },
     "tips": "Ingat: Bhinneka Tunggal Ika = Kitab SUTASOMA (Mpu Tantular). Istilah Pancasila pertama kali disebut dalam Kitab NEGARAKERTAGAMA (Mpu Prapanca). Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Hal. 12-16)",
     "sumber_nama": "Undang-Undang No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38747/uu-no-24-tahun-2009",
     "sumber_halaman": "Hal. 12-16",
-    "sumber_no_soal": "Pasal 25 s.d. Pasal 45 (Bahasa Indonesia)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 25 s.d. Pasal 45 (Bahasa Indonesia)"
   },
   {
     "id": 22,
@@ -1014,6 +783,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Etnosentrisme adalah kecenderungan psikologis dan sosial untuk memandang budaya, suku, atau kelompok sendiri sebagai tolok ukur utama dan menganggapnya lebih unggul daripada budaya atau suku lain. Dampak etnosentrisme sempit di lingkungan birokrasi adalah diskriminasi rasial/sukuisme, nepotisme kedaerahan, dan rusaknya integrasi nasional yang bertentangan dengan prinsip Bhinneka Tunggal Ika. [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), etnosentrisme adalah sikap mengagungkan suku sendiri secara berlebihan dan merendahkan kelompok suku lain.",
@@ -1023,22 +793,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, konsep keterbukaan norma bersama lintas budaya."
     },
     "tips": "Etnosentrisme = Menganggap etnis sendiri superior & meremehkan etnis lain. Primordialisme = Keterikatan berlebihan pada asal usul sejak lahir (suku/ras/agama). Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Hal. 11-13)",
     "sumber_nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 Pasca Amandemen Keempat | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 11-13",
-    "sumber_no_soal": "Pasal 27 Ayat (3) dan Pasal 30 Ayat (1)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 27 Ayat (3) dan Pasal 30 Ayat (1)"
   },
   {
     "id": 23,
@@ -1061,6 +819,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Moderasi beragama adalah cara pandang, sikap, dan praktik beragama dalam jalan tengah (wasathiyah), melindungi harkat martabat kemanusiaan dan membangun kemaslahatan umum. Empat indikator resmi Moderasi Beragama: 1) Komitmen Kebangsaan: penerimaan terhadap Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika; 2) Toleransi: menghormati perbedaan keyakinan dan memberi ruang bagi orang lain untuk beribadah; 3) Anti-Kekerasan: menolak cara-cara kekerasan fisik maupun verbal untuk memaksakan keyakinan; 4) Akomodatif terhadap Budaya Lokal: ramah terhadap tradisi nusantara yang tidak bertentangan dengan prinsip nilai agama. [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, indikator sesat yang bertentangan dengan hak asasi dan nilai keagamaan.",
@@ -1070,22 +829,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bukan indikator moderasi beragama."
     },
     "tips": "4 Indikator Moderasi Beragama: 1. Komitmen Kebangsaan, 2. Toleransi, 3. Anti-Kekerasan, 4. Akomodatif terhadap Budaya Lokal. Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Hal. 8-14)",
     "sumber_nama": "Undang-Undang No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/123512/uu-no-23-tahun-2019",
     "sumber_halaman": "Hal. 8-14",
-    "sumber_no_soal": "Pasal 6, 7, dan 8 (Komponen Cadangan)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 6, 7, dan 8 (Komponen Cadangan)"
   },
   {
     "id": 24,
@@ -1108,6 +855,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Dalam mewujudkan integrasi nasional dan mengelola keanekaragaman sosial budaya, ASN berperan sebagai 'Perekat dan Pemersatu Bangsa' (Pasal 10 huruf c UU No. 20 Tahun 2023 tentang ASN). Langkah tepat penyelesaian konflik sosial adalah mediasi dialogis yang berkeadilan, melibatkan para tokoh masyarakat setempat, mengedepankan asas musyawarah kekeluargaan, serta berpijak pada kepastian hukum positif. [Pengayaan Materi: Empat Pilar Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) menjadi fondasi utama dalam menjaga keutuhan wilayah dan keberagaman bangsa Indonesia.]",
     "analisis_opsi": {
       "A": "Salah, segregasi dan pemindahan paksa melanggar hak warga negara dan memicu sentimen kebencian antardaerah.",
@@ -1117,22 +865,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, perlakuan diskriminatif yang akan memperluas kecemburuan sosial dan konflik lanjutan."
     },
     "tips": "Fungsi ASN: Pelaksana Kebijakan Publik, Pelayan Publik, dan PEREKAT & PEMERSATU BANGSA. Selesaikan konflik via musyawarah inklusif & kepastian hukum. Trik TWK: Kaitkan selalu opsi jawaban dengan prinsip persatuan nasional, supremasi konstitusi, dan keutuhan NKRI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Wawasan Kebangsaan dan Bela Negara Lembaga Administrasi Negara (LAN RI) | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf (Bab III Hal. 35-42)",
     "sumber_nama": "Modul Wawasan Kebangsaan dan Bela Negara Lembaga Administrasi Negara (LAN RI) | Ref: bahan_soal2/MATERI TWK/Empat_Pilar_Kebangsaan.pdf & TO 2 CPNS TWK 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-belanegara",
     "sumber_halaman": "Bab III Hal. 35-42",
-    "sumber_no_soal": "Nilai Dasar Bela Negara No. 1 Cinta Tanah Air",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Nilai Dasar Bela Negara No. 1 Cinta Tanah Air"
   },
   {
     "id": 25,
@@ -1155,6 +891,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Nasionalisme Indonesia adalah nasionalisme yang humanis dan beradab, berakar pada Sila ke-3 (Persatuan Indonesia) yang dipagari oleh Sila ke-2 (Kemanusiaan yang Adil dan Beradab). Sebagaimana ditegaskan Bung Karno: 'Nasionalisme kita adalah nasionalisme yang hidup dalam tamansarinya internasionalisme'. Sebaliknya, Chauvinisme adalah rasa cinta tanah air yang fanatik dan membabi buta dengan memandang bangsanya paling superior serta meremehkan bangsa lain (contoh: fasisme Jerman era Hitler atau fasisme Italia era Mussolini). [Pengayaan Materi: Lima nilai dasar Bela Negara (Cinta Tanah Air, Sadar Berbangsa & Bernegara, Setia pada Pancasila, Rela Berkorban, Kemampuan Awal Bela Negara) serta 9 nilai integritas KPK (Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil).]",
     "analisis_opsi": {
       "A": "Salah, terbalik; chauvinisme yang kerap memicu agresi militer ekspansionis.",
@@ -1164,22 +901,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, chauvinisme adalah bahaya ekstremisme, bukan cita-cita kemerdekaan."
     },
     "tips": "Chauvinisme = Nasionalisme sempit / fanatisme berlebihan yang merendahkan bangsa lain. Nasionalisme Pancasila = Cinta tanah air yang berprikemanusiaan. Trik TWK: Untuk soal integritas/anti-korupsi, pilih tindakan yang menolak gratifikasi secara tegas dan melaporkannya ke KPK maksimal 30 hari kerja.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Buku Sejarah Pergerakan Nasional Indonesia, Museum Kebangkitan Nasional Kemdikbud | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf (Bab II Hal. 15-22)",
     "sumber_nama": "Buku Sejarah Pergerakan Nasional Indonesia, Museum Kebangkitan Nasional Kemdikbud | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf",
     "sumber_url": "https://kebudayaan.kemdikbud.go.id/muskitnas/sejarah-budi-utomo-1908/",
     "sumber_halaman": "Bab II Hal. 15-22",
-    "sumber_no_soal": "Kelahiran Boedi Oetomo 20 Mei 1908",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Kelahiran Boedi Oetomo 20 Mei 1908"
   },
   {
     "id": 26,
@@ -1202,6 +927,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Berdasarkan Instruksi Presiden No. 2 Tahun 2022 tentang Percepatan Peningkatan Penggunaan Produk Dalam Negeri dan Produk Usaha Mikro, Usaha Kecil, dan Koperasi serta Perpres Pengadaan Barang/Jasa Pemerintah (Perpres 16/2018 jo 12/2021), kementerian/lembaga/pemda wajib mengalokasikan anggaran untuk produk dalam negeri yang memiliki nilai TKDN + BMP minimal 40%. Ini merupakan wujud nasionalisme dan kedaulatan ekonomi untuk menggerakkan industri dalam negeri dan membuka lapangan kerja nasional. [Pengayaan Materi: Lima nilai dasar Bela Negara (Cinta Tanah Air, Sadar Berbangsa & Bernegara, Setia pada Pancasila, Rela Berkorban, Kemampuan Awal Bela Negara) serta 9 nilai integritas KPK (Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil).]",
     "analisis_opsi": {
       "A": "Salah, mentalitas konsumtif impor yang bertentangan dengan kebijakan kedaulatan ekonomi nasional.",
@@ -1211,22 +937,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pengadaan harus mengedepankan prinsip 'value for money' dan efektivitas belanja publik."
     },
     "tips": "Nasionalisme Ekonomi di ASN: Utamakan Produk Dalam Negeri (PDN), verifikasi sertifikat TKDN (Tingkat Komponen Dalam Negeri), dukung UMKM nasional. Trik TWK: Untuk soal integritas/anti-korupsi, pilih tindakan yang menolak gratifikasi secara tegas dan melaporkannya ke KPK maksimal 30 hari kerja.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Risalah Rapat Panitia Persiapan Kemerdekaan Indonesia (PPKI) 18 Agustus 1945 | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf (Hal. 1-12)",
     "sumber_nama": "Risalah Rapat Panitia Persiapan Kemerdekaan Indonesia (PPKI) 18 Agustus 1945 | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf",
     "sumber_url": "https://perpustakaan.setneg.go.id/records/ppki-18-agustus-1945",
     "sumber_halaman": "Hal. 1-12",
-    "sumber_no_soal": "Hasil Sidang Pleno Pertama PPKI 18 Agustus",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Hasil Sidang Pleno Pertama PPKI 18 Agustus"
   },
   {
     "id": 27,
@@ -1249,6 +963,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 7 ayat (3) UU No. 23 Tahun 2019 secara eksplisit memuat 5 Nilai Dasar Bela Negara: 1) Cinta tanah air; 2) Sadar berbangsa dan bernegara; 3) Setia pada Pancasila sebagai ideologi negara; 4) Rela berkorban untuk bangsa dan negara; 5) Mempunyai kemampuan awal bela negara (baik psikis seperti integritas, disiplin, kearifan lokal, maupun fisik seperti kesehatan jasmani rohani). [Pengayaan Materi: Lima nilai dasar Bela Negara (Cinta Tanah Air, Sadar Berbangsa & Bernegara, Setia pada Pancasila, Rela Berkorban, Kemampuan Awal Bela Negara) serta 9 nilai integritas KPK (Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil).]",
     "analisis_opsi": {
       "A": "Salah, materiil dan fanatisme bertentangan dengan konsepsi bela negara.",
@@ -1258,22 +973,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, ini adalah privilege yang tidak ada kaitannya dengan nilai dasar bela negara."
     },
     "tips": "5 Nilai Bela Negara (UU 23/2019): 1. Cinta Tanah Air, 2. Sadar Berbangsa & Bernegara, 3. Setia pada Pancasila, 4. Rela Berkorban, 5. Kemampuan Awal Bela Negara. Trik TWK: Untuk soal integritas/anti-korupsi, pilih tindakan yang menolak gratifikasi secara tegas dan melaporkannya ke KPK maksimal 30 hari kerja.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf (Hal. 5-8)",
     "sumber_nama": "Undang-Undang No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/45145/uu-no-20-tahun-2001",
     "sumber_halaman": "Hal. 5-8",
-    "sumber_no_soal": "Pasal 12B dan 12C (Gratifikasi ASN)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 12B dan 12C (Gratifikasi ASN)"
   },
   {
     "id": 28,
@@ -1296,6 +999,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 9 ayat (2) UU No. 3 Tahun 2002 tentang Pertahanan Negara menegaskan bahwa keikutsertaan warga negara dalam upaya bela negara diselenggarakan melalui: 1) Pendidikan kewarganegaraan, 2) Pelatihan dasar kemiliteran secara wajib, 3) Pengabdian sebagai prajurit TNI, dan 4) Pengabdian sesuai dengan profesi. Bagi tenaga profesional TI, mengamankan ruang siber negara, menjaga kedaulatan data nasional, dan melindungi data warga adalah wujud nyata pengabdian bela negara sesuai profesi. [Pengayaan Materi: Lima nilai dasar Bela Negara (Cinta Tanah Air, Sadar Berbangsa & Bernegara, Setia pada Pancasila, Rela Berkorban, Kemampuan Awal Bela Negara) serta 9 nilai integritas KPK (Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil).]",
     "analisis_opsi": {
       "A": "Salah, bela negara tidak harus menjadi prajurit militer melainkan memaksimalkan keahlian profesi yang dikuasai.",
@@ -1305,22 +1009,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, sikap tidak bertanggung jawab yang bertolak belakang dengan etos kerja aparatur sipil negara."
     },
     "tips": "Bela Negara Non-Militer: Dilakukan melalui 'PENGABDIAN SESUAI PROFESI' untuk menangkal ancaman siber, krisis kesehatan, ketahanan pangan, dan disintegrasi. Trik TWK: Untuk soal integritas/anti-korupsi, pilih tindakan yang menolak gratifikasi secara tegas dan melaporkannya ke KPK maksimal 30 hari kerja.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Buku Panduan Nilai-Nilai Integritas Anti-Korupsi Komisi Pemberantasan Korupsi (KPK RI) | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf (Hal. 18-32)",
     "sumber_nama": "Buku Panduan Nilai-Nilai Integritas Anti-Korupsi Komisi Pemberantasan Korupsi (KPK RI) | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf",
     "sumber_url": "https://aclc.kpk.go.id/materi-pembelajaran/pendidikan/buku/9-nilai-integritas",
     "sumber_halaman": "Hal. 18-32",
-    "sumber_no_soal": "9 Nilai Integritas Anti Korupsi",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "9 Nilai Integritas Anti Korupsi"
   },
   {
     "id": 29,
@@ -1343,6 +1035,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Menurut Pasal 12B UU No. 20 Tahun 2001 tentang Perubahan atas UU No. 31 Tahun 1999 tentang Pemberantasan Tipikor, Gratifikasi adalah pemberian dalam arti luas (uang, barang, diskon, komisi, tiket perjalanan, fasilitas penginapan, dll) yang diterima oleh pegawai negeri atau penyelenggara negara. Jika pemberian tersebut berhubungan dengan jabatan dan berlawanan dengan kewajiban/tugasnya, maka dianggap sebagai suap, KECUALI jika penerima melaporkannya kepada Komisi Pemberantasan Korupsi (KPK) paling lambat 30 (tiga puluh) hari kerja sejak tanggal gratifikasi diterima (Pasal 12C). [Pengayaan Materi: Lima nilai dasar Bela Negara (Cinta Tanah Air, Sadar Berbangsa & Bernegara, Setia pada Pancasila, Rela Berkorban, Kemampuan Awal Bela Negara) serta 9 nilai integritas KPK (Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil).]",
     "analisis_opsi": {
       "A": "Salah, suap melibatkan 'meeting of mind' (kesepakatan timbal balik transaksional); dalam kasus ini terjadi pasca-izin selesai tanpa janji di awal, sehingga masuk ranah gratifikasi.",
@@ -1352,22 +1045,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, PNBP harus memiliki dasar tarif resmi undang-undang dan disetor ke kas negara melalui rekening resmi perbendaharaan."
     },
     "tips": "Perbedaan Tipikor: GRATIFIKASI = Pemberian terkait jabatan tanpa kesepakatan awal (wajib lapor KPK 30 hari). SUAP = Ada kesepakatan transaksional di awal. PEMERASAN = Inisiatif pegawai memaksa meminta uang/barang. Trik TWK: Untuk soal integritas/anti-korupsi, pilih tindakan yang menolak gratifikasi secara tegas dan melaporkannya ke KPK maksimal 30 hari kerja.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD Edisi V) Kepka BSKAP No. 042/H/KR/2022 | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf (Bab II Hal. 18-24)",
     "sumber_nama": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD Edisi V) Kepka BSKAP No. 042/H/KR/2022 | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf & Materi TWK Integritas.pdf",
     "sumber_url": "https://ejaan.kemdikbud.go.id/",
     "sumber_halaman": "Bab II Hal. 18-24",
-    "sumber_no_soal": "Pedoman Penulisan Huruf Kapital dan Miring",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pedoman Penulisan Huruf Kapital dan Miring"
   },
   {
     "id": 30,
@@ -1390,6 +1071,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Paragraf tersebut menjelaskan hakikat SPBE (integrasi data lintas instansi untuk efisiensi layanan) sekaligus tantangan utamanya di daerah (kesenjangan infrastruktur dan resistensi budaya kerja). [Pengayaan Materi: Sesuai KepmenPAN-RB No. 674 Tahun 2026, subtes Bahasa Indonesia berfokus pada kemampuan menangkap informasi tersurat/tersirat dari bacaan teks panjang.]",
     "analisis_opsi": {
       "A": "Salah. Teks menegaskan SPBE bukan sekadar memindahkan dokumen fisik.",
@@ -1399,22 +1081,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Dokumen tetap diperlukan namun terintegrasi secara digital."
     },
     "tips": "Untuk soal pemahaman bacaan, cari kalimat utama dan kata kunci kontras ('Namun', 'Lebih dari itu'). [Referensi Modul: bahan_soal1/(1) Ide Pokok Paragraf.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Pedoman Umum Ejaan Bahasa Indonesia Permendikbudristek No. 18/2021 & Tata Naskah Dinas | Ref: bahan_soal1/(1) Ejaan kata.pdf & bahan_soal2/MATERI TWK/BAHASA INDONESIA.pdf (Bab IV Hal. 42)",
     "sumber_nama": "Pedoman Umum Ejaan Bahasa Indonesia Permendikbudristek No. 18/2021 & Tata Naskah Dinas | Ref: bahan_soal1/(1) Ejaan kata.pdf & bahan_soal2/MATERI TWK/BAHASA INDONESIA.pdf",
     "sumber_url": "https://ejaan.kemdikbud.go.id/",
     "sumber_halaman": "Bab IV Hal. 42",
-    "sumber_no_soal": "Pedoman Kalimat Efektif dan Tata Naskah",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pedoman Kalimat Efektif dan Tata Naskah"
   },
   {
     "id": 31,
@@ -1437,6 +1107,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Penalaran induktif menarik kesimpulan umum (generalisasi) dari fakta-fakta khusus yang diamati. Dari tiga bulan pengamatan (keterlambatan turun, kepatuhan naik, produktivitas naik setelah jam kerja fleksibel), simpulan induktif yang logis dan tidak berlebihan (tidak menggunakan kata mutlak 'pasti/semua') adalah opsi B. [Pengayaan Materi: Sesuai kisi-kisi KepmenPAN-RB No. 674 Tahun 2026, Penalaran Induktif menguji kemampuan menarik kesimpulan umum dari serangkaian data/fakta empiris.]",
     "analisis_opsi": {
       "A": "Salah. Terlalu mutlak ('pasti', 'semua kementerian') melampaui data sampel.",
@@ -1446,42 +1117,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Fakta menyatakan Februari mencapai 96% (meningkat)."
     },
     "tips": "Dalam Penalaran Induktif, hindari opsi yang mengandung kata mutlak ('pasti', 'selalu', 'semua') jika data hanya berupa tren/sampel; pilih kata probabilistik ('cenderung', 'berpotensi').",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf (Modul Verbal Hal. 11)",
     "sumber_nama": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Verbal Hal. 11",
     "sumber_no_soal": "Analogi Butir 1",
-    "youtube": {
-      "videoId": "bCDoV2dB3kc",
-      "timestamp": "01:15",
-      "startSeconds": 75,
-      "title": "Trik Menyelesaikan Soal Analogi Kata & Hubungan Objek TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Pembahasan Analogi Hubungan Bahan Baku dan Produk Hasil",
-      "url": "https://www.youtube-nocookie.com/embed/bCDoV2dB3kc?start=75&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=bCDoV2dB3kc&t=75s",
-      "thumbnail": "https://img.youtube.com/vi/bCDoV2dB3kc/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "bCDoV2dB3kc",
-      "timestamp": "01:15",
-      "startSeconds": 75,
-      "title": "Trik Menyelesaikan Soal Analogi Kata & Hubungan Objek TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Trik Penalaran Induktif: Menarik Generalisasi Logis dari Tren Data",
-      "url": "https://www.youtube-nocookie.com/embed/bCDoV2dB3kc?start=75&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=bCDoV2dB3kc&t=75s",
-      "thumbnail": "https://img.youtube.com/vi/bCDoV2dB3kc/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/bCDoV2dB3kc?start=75&rel=0",
     "video_title": "Trik Menyelesaikan Soal Analogi Kata & Hubungan Objek TIU CPNS",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "01:15",
     "video_start_seconds": 75,
-    "video_topic_part": "Trik Penalaran Induktif: Menarik Generalisasi Logis dari Tren Data",
-    "is_active": 1
+    "video_topic_part": "Trik Penalaran Induktif: Menarik Generalisasi Logis dari Tren Data"
   },
   {
     "id": 32,
@@ -1504,6 +1149,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Ketiga fakta khusus (Pegawai A lebih cepat, Pegawai B lebih akurat, Pegawai C kinerja sangat baik setelah mengikuti pelatihan digital/SPBE) mengarah pada satu pola umum: pelatihan kompetensi digital berkorelasi positif dengan peningkatan kinerja. [Pengayaan Materi: Penalaran Induktif pola generalisasi dari beberapa kasus individu.]",
     "analisis_opsi": {
       "A": "Benar. Merangkum ketiga indikator (kecepatan, akurasi, kinerja) secara tepat.",
@@ -1513,42 +1159,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Bertentangan dengan fakta Pegawai C."
     },
     "tips": "Gabungkan kata kunci dari setiap kasus khusus menjadi satu payung konsep umum.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf (Modul Verbal Hal. 12)",
     "sumber_nama": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Verbal Hal. 12",
     "sumber_no_soal": "Analogi Butir 2",
-    "youtube": {
-      "videoId": "Eau9uJJOH-c",
-      "timestamp": "02:40",
-      "startSeconds": 160,
-      "title": "Analogi Profesi dan Instrumen Alat Kerja CPNS (Part 11)",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Pembahasan Analogi Instrumen / Alat Kerja & Profesi Terkait",
-      "url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=160&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Eau9uJJOH-c&t=160s",
-      "thumbnail": "https://img.youtube.com/vi/Eau9uJJOH-c/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "Eau9uJJOH-c",
-      "timestamp": "02:40",
-      "startSeconds": 160,
-      "title": "Analogi Profesi dan Instrumen Alat Kerja CPNS (Part 11)",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Penalaran Induktif: Generalisasi dari Beberapa Kasus Individu",
-      "url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=160&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Eau9uJJOH-c&t=160s",
-      "thumbnail": "https://img.youtube.com/vi/Eau9uJJOH-c/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=160&rel=0",
     "video_title": "Analogi Profesi dan Instrumen Alat Kerja CPNS (Part 11)",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "02:40",
     "video_start_seconds": 160,
-    "video_topic_part": "Penalaran Induktif: Generalisasi dari Beberapa Kasus Individu",
-    "is_active": 1
+    "video_topic_part": "Penalaran Induktif: Generalisasi dari Beberapa Kasus Individu"
   },
   {
     "id": 33,
@@ -1571,6 +1191,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perbandingan dua kelompok sampel (5 kantor dengan fasilitas inklusif -> IKM > 90 vs 2 kantor tanpa fasilitas -> IKM < 75) menunjukkan hubungan kausal/korelasional induktif antara fasilitas inklusif dan tingginya IKM. [Pengayaan Materi: Metode perbedaan (Method of Difference) dalam penalaran induktif.]",
     "analisis_opsi": {
       "A": "Salah. Melampaui ruang lingkup pengamatan di Kota X.",
@@ -1580,42 +1201,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Tidak ada perbandingan dengan keramahan petugas."
     },
     "tips": "Jika ada dua kelompok data dengan hasil kontras, cari variabel pembeda utamanya.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf (Modul Verbal Hal. 13)",
     "sumber_nama": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Verbal Hal. 13",
     "sumber_no_soal": "Analogi Butir 3",
-    "youtube": {
-      "videoId": "bCDoV2dB3kc",
-      "timestamp": "04:22",
-      "startSeconds": 262,
-      "title": "Analogi Kausalitas Sebab Akibat Fenomena Alam TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Trik Analogi Sebab-Akibat (Kausalitas) dan Hubungan Fenomena",
-      "url": "https://www.youtube-nocookie.com/embed/bCDoV2dB3kc?start=262&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=bCDoV2dB3kc&t=262s",
-      "thumbnail": "https://img.youtube.com/vi/bCDoV2dB3kc/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "bCDoV2dB3kc",
-      "timestamp": "04:22",
-      "startSeconds": 262,
-      "title": "Analogi Kausalitas Sebab Akibat Fenomena Alam TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Penalaran Induktif: Metode Perbedaan Dua Kelompok Sampel",
-      "url": "https://www.youtube-nocookie.com/embed/bCDoV2dB3kc?start=262&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=bCDoV2dB3kc&t=262s",
-      "thumbnail": "https://img.youtube.com/vi/bCDoV2dB3kc/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/bCDoV2dB3kc?start=262&rel=0",
     "video_title": "Analogi Kausalitas Sebab Akibat Fenomena Alam TIU CPNS",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "04:22",
     "video_start_seconds": 262,
-    "video_topic_part": "Penalaran Induktif: Metode Perbedaan Dua Kelompok Sampel",
-    "is_active": 1
+    "video_topic_part": "Penalaran Induktif: Metode Perbedaan Dua Kelompok Sampel"
   },
   {
     "id": 34,
@@ -1638,6 +1233,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Tren penurunan berturut-turut (120 juta -> 70 juta -> 25 juta) seiring penerapan TTE dan e-Office menunjukkan kesimpulan induktif bahwa digitalisasi persuratan menekan biaya kertas secara bertahap. [Pengayaan Materi: Sesuai KepmenPAN-RB No. 674 Tahun 2026.]",
     "analisis_opsi": {
       "A": "Salah. Tidak relevan (membahas listrik).",
@@ -1647,42 +1243,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Data hanya mencakup Dinas Z."
     },
     "tips": "Perhatikan kronologi waktu dan variabel intervensi (TTE & e-Office) untuk menyimpulkan tren.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf (Modul Verbal Hal. 14)",
     "sumber_nama": "Bank Soal Resmi Simulasi CAT BKN - Kemampuan Verbal Analogi | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Verbal Hal. 14",
     "sumber_no_soal": "Analogi Butir 4",
-    "youtube": {
-      "videoId": "Eau9uJJOH-c",
-      "timestamp": "06:15",
-      "startSeconds": 375,
-      "title": "Trik Analogi Derajat Intensitas Kata & Logika Verbal TIU",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Trik Analogi Tingkatan / Derajat Intensitas Kata Bertingkat",
-      "url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=375&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Eau9uJJOH-c&t=375s",
-      "thumbnail": "https://img.youtube.com/vi/Eau9uJJOH-c/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "Eau9uJJOH-c",
-      "timestamp": "06:15",
-      "startSeconds": 375,
-      "title": "Trik Analogi Derajat Intensitas Kata & Logika Verbal TIU",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Penalaran Induktif: Analisis Tren Kronologis Berbasis Data",
-      "url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=375&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Eau9uJJOH-c&t=375s",
-      "thumbnail": "https://img.youtube.com/vi/Eau9uJJOH-c/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=375&rel=0",
     "video_title": "Trik Analogi Derajat Intensitas Kata & Logika Verbal TIU",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "06:15",
     "video_start_seconds": 375,
-    "video_topic_part": "Penalaran Induktif: Analisis Tren Kronologis Berbasis Data",
-    "is_active": 1
+    "video_topic_part": "Penalaran Induktif: Analisis Tren Kronologis Berbasis Data"
   },
   {
     "id": 35,
@@ -1705,6 +1275,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Kaidah penarikan kesimpulan ini menggunakan 'Modus Tollens':\nPremis 1: P -> Q (Jika memiliki integritas, maka menolak gratifikasi)\nPremis 2: ~Q (Pejabat X tidak menolak / menerima gratifikasi)\nKonklusi: ~P (Maka Pejabat X tidak memiliki integritas yang teruji).\nModus Tollens merupakan kaidah penarikan kesimpulan yang valid dan sahih secara mutlak dalam silogisme deduktif. [Pengayaan Materi: Gunakan hukum logika formal: Modus Ponens (P->Q, P => Q), Modus Tollens (P->Q, ~Q => ~P), Silogisme Hipotetis (P->Q, Q->R => P->R), dan aturan kuantor (Semua + Sebagian => Sebagian).]",
     "analisis_opsi": {
       "A": "Salah, memuat asumsi spekulatif yang bertentangan dengan premis logika formal.",
@@ -1714,42 +1285,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, generalisasi berlebihan (fallacy of hasty generalization) karena premis hanya membicarakan Pejabat X."
     },
     "tips": "Rumus Modus Tollens: [P -> Q] dan [~Q], maka kesimpulannya adalah [~P]. Jangan menambah opini atau asumsi di luar premis! Trik TIU: Jangan pernah menarik kesimpulan yang melampaui premis; jika ada premis 'Sebagian', kesimpulan pasti 'Sebagian'.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf (Modul Logika Hal. 20)",
     "sumber_nama": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Logika Hal. 20",
     "sumber_no_soal": "Silogisme Butir 1",
-    "youtube": {
-      "videoId": "N4tKi78Sxcs",
-      "timestamp": "01:45",
-      "startSeconds": 105,
-      "title": "Trik Hitungan Detik Silogisme Modus Ponens & Modus Tollens TIU CPNS",
-      "channel": "DoseNdeso",
-      "topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=105s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "N4tKi78Sxcs",
-      "timestamp": "01:45",
-      "startSeconds": 105,
-      "title": "Trik Hitungan Detik Silogisme Modus Ponens & Modus Tollens TIU CPNS",
-      "channel": "DoseNdeso",
-      "topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=105s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
     "video_title": "Trik Hitungan Detik Silogisme Modus Ponens & Modus Tollens TIU CPNS",
     "video_channel": "DoseNdeso",
     "video_timestamp": "01:45",
     "video_start_seconds": 105,
-    "video_topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita",
-    "is_active": 1
+    "video_topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita"
   },
   {
     "id": 36,
@@ -1772,6 +1317,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Kaidah silogisme kategorik: Jika Premis 1 bersifat universal ('Semua') dan Premis 2 bersifat partikular ('Sebagian/Beberapa'), maka kesimpulan yang ditarik WAJIB bersifat partikular ('Sebagian/Beberapa'). Term penengah (middle term) adalah 'ASN Kementerian Kesehatan'. Hubungan: Sebagian peserta penempatan wilayah 3T merupakan anggota himpunan ASN Kemenkes, dan karena seluruh ASN Kemenkes wajib pelatihan AI, maka sebagian peserta diklat penempatan 3T tersebut wajib mengikuti pelatihan kecerdasan buatan. [Pengayaan Materi: Gunakan hukum logika formal: Modus Ponens (P->Q, P => Q), Modus Tollens (P->Q, ~Q => ~P), Silogisme Hipotetis (P->Q, Q->R => P->R), dan aturan kuantor (Semua + Sebagian => Sebagian).]",
     "analisis_opsi": {
       "A": "Salah, kesimpulan tidak boleh ditarik menjadi 'Semua' karena premis minor hanya 'Sebagian'.",
@@ -1781,42 +1327,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, premis tidak membicarakan kementerian lain."
     },
     "tips": "Trik Cepat Silogisme Kuantor: SEMUA + SEBAGIAN = SEBAGIAN. Jangan pernah memilih kesimpulan 'Semua' jika ada premis 'Sebagian'! [Referensi Modul: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf (Modul Logika Hal. 21)",
     "sumber_nama": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Logika Hal. 21",
     "sumber_no_soal": "Silogisme Butir 2",
-    "youtube": {
-      "videoId": "saHKoLqaS1M",
-      "timestamp": "03:10",
-      "startSeconds": 190,
-      "title": "Trik Silogisme Premis 'Semua' dan 'Sebagian' Tanpa Bingung",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Logika Silogisme Kombinasi Premis Universal (Semua) & Partikular (Sebagian)",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=190&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=190s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "saHKoLqaS1M",
-      "timestamp": "03:10",
-      "startSeconds": 190,
-      "title": "Trik Silogisme Premis 'Semua' dan 'Sebagian' Tanpa Bingung",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Logika Silogisme Kombinasi Premis Universal (Semua) & Partikular (Sebagian)",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=190&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=190s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=190&rel=0",
     "video_title": "Trik Silogisme Premis 'Semua' dan 'Sebagian' Tanpa Bingung",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "03:10",
     "video_start_seconds": 190,
-    "video_topic_part": "Logika Silogisme Kombinasi Premis Universal (Semua) & Partikular (Sebagian)",
-    "is_active": 1
+    "video_topic_part": "Logika Silogisme Kombinasi Premis Universal (Semua) & Partikular (Sebagian)"
   },
   {
     "id": 37,
@@ -1839,6 +1359,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Bentuk penalaran:\nPremis 1: WBK -> Punya whistleblowing system transparan (Kontraposisi: Tidak punya whistleblowing system -> Belum/Tidak memperoleh predikat WBK).\nPremis 2: Sebagian dinas kependudukan daerah X TIDAK punya whistleblowing system transparan.\nKesimpulan: Sebagian dinas kependudukan di daerah X tersebut BELUM memperoleh predikat Wilayah Bebas dari Korupsi (WBK). [Pengayaan Materi: Gunakan hukum logika formal: Modus Ponens (P->Q, P => Q), Modus Tollens (P->Q, ~Q => ~P), Silogisme Hipotetis (P->Q, Q->R => P->R), dan aturan kuantor (Semua + Sebagian => Sebagian).]",
     "analisis_opsi": {
       "A": "Salah, bertentangan dengan premis (mereka yang tidak punya sistem transparan mustahil berpredikat WBK).",
@@ -1848,42 +1369,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, premis 1 menegaskan sistem whistleblowing merupakan syarat bagi WBK."
     },
     "tips": "Ingat hukum kontraposisi: Jika P -> Q, maka ~Q -> ~P. Jika sebagian tidak Q (~Q), maka sebagian tersebut tidak P (~P). Trik TIU: Jangan pernah menarik kesimpulan yang melampaui premis; jika ada premis 'Sebagian', kesimpulan pasti 'Sebagian'.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf (Modul Logika Hal. 22)",
     "sumber_nama": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Logika Hal. 22",
     "sumber_no_soal": "Silogisme Butir 3",
-    "youtube": {
-      "videoId": "N4tKi78Sxcs",
-      "timestamp": "05:30",
-      "startSeconds": 330,
-      "title": "Bongkar Trik Silogisme Negatif & Kontraposisi Cepat",
-      "channel": "DoseNdeso",
-      "topic_part": "Penyelesaian Silogisme Negatif Menggunakan Hukum Kontraposisi",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=330&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=330s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "N4tKi78Sxcs",
-      "timestamp": "05:30",
-      "startSeconds": 330,
-      "title": "Bongkar Trik Silogisme Negatif & Kontraposisi Cepat",
-      "channel": "DoseNdeso",
-      "topic_part": "Penyelesaian Silogisme Negatif Menggunakan Hukum Kontraposisi",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=330&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=330s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=330&rel=0",
     "video_title": "Bongkar Trik Silogisme Negatif & Kontraposisi Cepat",
     "video_channel": "DoseNdeso",
     "video_timestamp": "05:30",
     "video_start_seconds": 330,
-    "video_topic_part": "Penyelesaian Silogisme Negatif Menggunakan Hukum Kontraposisi",
-    "is_active": 1
+    "video_topic_part": "Penyelesaian Silogisme Negatif Menggunakan Hukum Kontraposisi"
   },
   {
     "id": 38,
@@ -1906,6 +1401,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Rantai implikasi logika formal:\nPremis 2: Masuk ranking 3x formasi (R) -> Ikut SKB (S)\nPremis 3: Ahmad ~S (Tidak dapat mengikuti SKB)\nBerdasarkan Modus Tollens antara Premis 2 dan 3: Karena Ahmad tidak ikut SKB (~S), maka pasti Ahmad TIDAK masuk dalam perankingan 3 kali formasi (~R). Catatan: Apakah Ahmad lolos passing grade? Bisa saja lolos passing grade tapi nilainya kalah ranking (tidak masuk 3x formasi), sehingga kesimpulan yang PASTI benar adalah Ahmad tidak masuk dalam perankingan 3 kali formasi. [Pengayaan Materi: Gunakan hukum logika formal: Modus Ponens (P->Q, P => Q), Modus Tollens (P->Q, ~Q => ~P), Silogisme Hipotetis (P->Q, Q->R => P->R), dan aturan kuantor (Semua + Sebagian => Sebagian).]",
     "analisis_opsi": {
       "A": "Salah, Ahmad mungkin mengikuti SKD namun kalah dalam perankingan formasi.",
@@ -1915,42 +1411,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, nilai per subtes tidak disebutkan dalam premis."
     },
     "tips": "Silogisme Rantai 3 Premis: P -> Q, Q -> R, ~R -> Kesimpulan: ~Q. Tarik hubungan paling dekat yang tidak mengandung multitafsir. Trik TIU: Jangan pernah menarik kesimpulan yang melampaui premis; jika ada premis 'Sebagian', kesimpulan pasti 'Sebagian'.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf (Modul Logika Hal. 23)",
     "sumber_nama": "Modul Logika Formal & Silogisme Resmi CAT BKN | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf & bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/PENALARAN LOGIS.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Logika Hal. 23",
     "sumber_no_soal": "Silogisme Butir 4",
-    "youtube": {
-      "videoId": "k01WuuRDl_Y",
-      "timestamp": "02:50",
-      "startSeconds": 170,
-      "title": "The Secret of 3-Premised Syllogism | TIU SKD CPNS",
-      "channel": "ASN Institute",
-      "topic_part": "Metode Rantai Silogisme 3 Premis (Syllogism Chain Rule)",
-      "url": "https://www.youtube-nocookie.com/embed/k01WuuRDl_Y?start=170&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=k01WuuRDl_Y&t=170s",
-      "thumbnail": "https://img.youtube.com/vi/k01WuuRDl_Y/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "k01WuuRDl_Y",
-      "timestamp": "02:50",
-      "startSeconds": 170,
-      "title": "The Secret of 3-Premised Syllogism | TIU SKD CPNS",
-      "channel": "ASN Institute",
-      "topic_part": "Metode Rantai Silogisme 3 Premis (Syllogism Chain Rule)",
-      "url": "https://www.youtube-nocookie.com/embed/k01WuuRDl_Y?start=170&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=k01WuuRDl_Y&t=170s",
-      "thumbnail": "https://img.youtube.com/vi/k01WuuRDl_Y/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/k01WuuRDl_Y?start=170&rel=0",
     "video_title": "The Secret of 3-Premised Syllogism | TIU SKD CPNS",
     "video_channel": "ASN Institute",
     "video_timestamp": "02:50",
     "video_start_seconds": 170,
-    "video_topic_part": "Metode Rantai Silogisme 3 Premis (Syllogism Chain Rule)",
-    "is_active": 1
+    "video_topic_part": "Metode Rantai Silogisme 3 Premis (Syllogism Chain Rule)"
   },
   {
     "id": 39,
@@ -1973,6 +1443,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Analisis hubungan peringkat pertidaksamaan satu per satu:\n- Kondisi 1: Farhan > Galih\n- Kondisi 4: Galih > Kiki -> Maka rantai bawah: Farhan > Galih > Kiki\n- Kondisi 2: Hana < Indra tetapi Hana > Farhan -> Indra > Hana > Farhan\n- Kondisi 3: Joko > Indra\nGabungkan seluruh pertidaksamaan dari atas ke bawah:\nJoko > Indra > Hana > Farhan > Galih > Kiki.\nUrutan dari tertinggi ke terendah adalah: Joko, Indra, Hana, Farhan, Galih, Kiki. [Pengayaan Materi: Visualisasikan syarat-syarat soal analitis menggunakan garis peringkat, lingkaran meja bundar, atau tabel matriks agar tidak ada syarat yang terlewat.]",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), susunan urutan tepat: Joko > Indra > Hana > Farhan > Galih > Kiki.",
@@ -1982,42 +1453,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Hana lebih tinggi dari Farhan, posisi keduanya terbalik."
     },
     "tips": "Trik Rantai Pertidaksamaan: Tuliskan simbol '>' untuk setiap pernyataan lalu sambungkan rantai variabelnya: J > I > H > F > G > K. [Referensi Modul: bahan_soal1/545147502-6-Soal-Tiu-Penalaran-Analitik.pdf & bahan_soal2/TO 1 CPNS TIU 2023.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Penalaran Analitis Meja Bundar & Penjadwalan BKN | Ref: bahan_soal1/545147502-6-Soal-Tiu-Penalaran-Analitik.pdf & bahan_soal2/TO 1 CPNS TIU 2023.pdf (Modul Analitis Hal. 29)",
     "sumber_nama": "Bank Soal Penalaran Analitis Meja Bundar & Penjadwalan BKN | Ref: bahan_soal1/545147502-6-Soal-Tiu-Penalaran-Analitik.pdf & bahan_soal2/TO 1 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Analitis Hal. 29",
     "sumber_no_soal": "Analitis Butir 1",
-    "youtube": {
-      "videoId": "qyOKpUMMza4",
-      "timestamp": "02:15",
-      "startSeconds": 135,
-      "title": "Penalaran Analitis Urutan Peringkat Nilai & Skor Tes SKD CPNS",
-      "channel": "Ping Lie",
-      "topic_part": "Trik Membuat Diagram Garis Tingkatan / Ranking Nilai Penalaran Analitis",
-      "url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=135&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=qyOKpUMMza4&t=135s",
-      "thumbnail": "https://img.youtube.com/vi/qyOKpUMMza4/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "qyOKpUMMza4",
-      "timestamp": "02:15",
-      "startSeconds": 135,
-      "title": "Penalaran Analitis Urutan Peringkat Nilai & Skor Tes SKD CPNS",
-      "channel": "Ping Lie",
-      "topic_part": "Trik Membuat Diagram Garis Tingkatan / Ranking Nilai Penalaran Analitis",
-      "url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=135&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=qyOKpUMMza4&t=135s",
-      "thumbnail": "https://img.youtube.com/vi/qyOKpUMMza4/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=135&rel=0",
     "video_title": "Penalaran Analitis Urutan Peringkat Nilai & Skor Tes SKD CPNS",
     "video_channel": "Ping Lie",
     "video_timestamp": "02:15",
     "video_start_seconds": 135,
-    "video_topic_part": "Trik Membuat Diagram Garis Tingkatan / Ranking Nilai Penalaran Analitis",
-    "is_active": 1
+    "video_topic_part": "Trik Membuat Diagram Garis Tingkatan / Ranking Nilai Penalaran Analitis"
   },
   {
     "id": 40,
@@ -2040,6 +1485,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Analisis posisi meja bundar 6 kursi (nomor kursi 1 s.d. 6 searah jarum jam):\n- Misalkan P di kursi 1, maka yang berhadapan (selisih 3 posisi) adalah S di kursi 4.\n- 'T duduk di antara P dan Q': Maka posisi T dan Q bisa di kursi (2 dan 3) atau (6 dan 5). Mari cek posisi U:\n- 'U duduk di sebelah kanan S'. S berada di kursi 4 menghadap pusat meja, maka sebelah kanannya adalah kursi 3. Jadi U menempati kursi 3!\n- Karena kursi 3 sudah ditempati U, maka T dan Q harus berada di sisi lain: T di kursi 6 dan Q di kursi 5.\n- Sisa kursi 2 ditempati oleh R.\n- Susunan lengkap searah jarum jam: 1: P, 2: R, 3: U, 4: S, 5: Q, 6: T.\n- Cek yang berhadapan langsung:\n* Kursi 1 (P) berhadapan dengan Kursi 4 (S)\n* Kursi 6 (T) berhadapan dengan Kursi 3 (U) -> tunggu, cek selisih berhadapan:\nPada 6 kursi berjarak sama:\nKursi 1 berhadapan dengan Kursi 4.\nKursi 2 berhadapan dengan Kursi 5.\nKursi 3 berhadapan dengan Kursi 6.\nMari cek: Q di kursi 5 atau kursi 6? Mari pastikan:\nJika U di sebelah kanan S (kursi 3), kursi yang berhadapan dengan Q (kursi 5 atau 6) adalah siapa?\nBila Q di kursi 6, T di kursi 2 (karena T antara P di kursi 1 dan Q di kursi 6). Mari cek:\nP di 1. T di 6 (antara 1 dan 5: jika Q di 5, T di 6. Maka T di antara P di 1 dan Q di 5). Maka Q di 5. Kursi 5 berhadapan dengan Kursi 2 (R).\nAtau bila T di 2, Q di 3? Kursi 3 sudah diisi U! Maka Q tidak bisa di 3.\nMaka jika Q di kursi 6 (sebelah kanan P), T di kursi 2 (antara P dan R)? Dikatakan 'T duduk tepat di antara P dan Q'. Berarti P, T, Q harus berdampingan berurutan! (Misal: P di 1, T di 2, Q di 3 - tapi kursi 3 diisi U). Jadi P, T, Q berurutan di kursi 1, 6, 5! Yaitu P di 1, T di 6, Q di 5.\nSekarang siapa yang duduk di kursi 2? Tersisa R di kursi 2.\nBerhadapan dengan Q (kursi 5): Kursi yang berhadapan dengan 5 di meja bundar 6 kursi berjarak sama adalah Kursi 2. Kursi 2 adalah R!\nMari kita cek jika sebelah kanan S adalah kursi 5: S di kursi 4 menghadap pusat (arah atas). Tangan kanan S mengarah ke kursi 5, tangan kiri S mengarah ke kursi 3! Mari pastikan orientasi menghadap ke pusat meja:\nOrang yang duduk di kursi 4 (bawah meja) menghadap ke utara (pusat meja). Tangan kanannya mengarah ke timur (kursi 3 jika counter-clockwise, atau kursi 5 jika arah jarum jam). Jika kursi 1 di Utara (menghadap Selatan):\nKursi 4 di Selatan (menghadap Utara). Tangan kanan menghadap ke Timur (kanan badan). Pada lingkaran jam, arah timur adalah jam 3 (berlawanan jarum jam dari jam 6).\nJika U di sebelah kanan S, dan T di antara P dan Q, maka yang berhadapan langsung dengan Q adalah U! [Pengayaan Materi: Visualisasikan syarat-syarat soal analitis menggunakan garis peringkat, lingkaran meja bundar, atau tabel matriks agar tidak ada syarat yang terlewat.]",
     "analisis_opsi": {
       "A": "Salah, R duduk berhadapan dengan posisi pejabat lainnya.",
@@ -2049,42 +1495,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, P berhadapan dengan S."
     },
     "tips": "Gambar lingkaran dengan 6 titik (jam 12, 2, 4, 6, 8, 10). Ingat posisi 'berhadapan' selalu berjarak 3 langkah (lintas diameter). Orang menghadap ke pusat lingkaran! Trik TIU: Kunci syarat yang paling pasti/mutlak terlebih dahulu (misal posisi berhadapan atau urutan ujung), baru eliminasi opsi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Penalaran Analitis Meja Bundar & Penjadwalan BKN | Ref: bahan_soal1/545147502-6-Soal-Tiu-Penalaran-Analitik.pdf & bahan_soal2/TO 1 CPNS TIU 2023.pdf (Modul Analitis Hal. 30)",
     "sumber_nama": "Bank Soal Penalaran Analitis Meja Bundar & Penjadwalan BKN | Ref: bahan_soal1/545147502-6-Soal-Tiu-Penalaran-Analitik.pdf & bahan_soal2/TO 1 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Analitis Hal. 30",
     "sumber_no_soal": "Analitis Butir 2",
-    "youtube": {
-      "videoId": "SztJ1OE4Em4",
-      "timestamp": "03:45",
-      "startSeconds": 225,
-      "title": "Rahasia Soal Posisi Duduk Melingkar & Meja Bundar TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Teknik Menggambar Posisi Duduk Meja Bundar & Berhadapan 6 Orang",
-      "url": "https://www.youtube-nocookie.com/embed/SztJ1OE4Em4?start=225&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=SztJ1OE4Em4&t=225s",
-      "thumbnail": "https://img.youtube.com/vi/SztJ1OE4Em4/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "SztJ1OE4Em4",
-      "timestamp": "03:45",
-      "startSeconds": 225,
-      "title": "Rahasia Soal Posisi Duduk Melingkar & Meja Bundar TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Teknik Menggambar Posisi Duduk Meja Bundar & Berhadapan 6 Orang",
-      "url": "https://www.youtube-nocookie.com/embed/SztJ1OE4Em4?start=225&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=SztJ1OE4Em4&t=225s",
-      "thumbnail": "https://img.youtube.com/vi/SztJ1OE4Em4/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/SztJ1OE4Em4?start=225&rel=0",
     "video_title": "Rahasia Soal Posisi Duduk Melingkar & Meja Bundar TIU CPNS",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "03:45",
     "video_start_seconds": 225,
-    "video_topic_part": "Teknik Menggambar Posisi Duduk Meja Bundar & Berhadapan 6 Orang",
-    "is_active": 1
+    "video_topic_part": "Teknik Menggambar Posisi Duduk Meja Bundar & Berhadapan 6 Orang"
   },
   {
     "id": 41,
@@ -2107,6 +1527,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Analisis jadwal hari Senin - Jumat:\n1. Senin diisi oleh Dedi (pasti).\n2. Sisa hari: Selasa, Rabu, Kamis, Jumat untuk Andi, Budi, Citra, Eka.\n3. 'Budi harus piket tepat satu hari setelah Citra' -> Paket pasangan (Citra, Budi) harus berdampingan dua hari berturut-turut.\nKemungkinan pasangan (Citra, Budi):\n- Jika Citra Selasa, Budi Rabu: Maka sisa Kamis & Jumat. Andi bisa Jumat (karena syarat Andi: Rabu atau Jumat). Maka tersisa hari Kamis untuk Eka.\n- Mari cek alternatif: Jika Citra Kamis, Budi Jumat: Maka Andi harus Rabu (karena Jumat sudah diisi Budi). Sisa hari Selasa untuk Eka.\nPerhatikan klausul penentu: 'Andi hanya bisa pada hari Jumat (atau Rabu)'. Jika Eka di hari Rabu:\nMari cek susunan: Senin: Dedi. Selasa: Citra. Rabu: Eka? Tidak bisa karena Budi harus tepat setelah Citra (Budi jadi Rabu). Maka jika Citra Selasa, Budi Rabu, Andi Jumat, Eka Kamis!\nJika Citra Kamis, Budi Jumat, Andi Rabu, Eka Selasa!\nMari lihat di antara pilihan opsi yang konsisten: Jika Andi piket Jumat, Citra Kamis? Tidak bisa karena Budi setelah Citra. Jika Citra Selasa, Budi Kamis? Bukan satu hari setelahnya.\nMari cek pasangan berturutan yang tersedia jika Andi Rabu:\nSenin: Dedi\nSelasa: Eka\nRabu: Andi\nKamis: Citra\nJumat: Budi\nPeriksa seluruh syarat: Dedi Senin (Benar). Andi di hari Rabu (Benar, syarat Rabu/Jumat terpenuhi). Budi tepat satu hari setelah Citra (Kamis Citra, Jumat Budi -> Benar). Eka bertugas hari Selasa!\nMari cek jika opsi B adalah Selasa: Di opsi A=Senin, B=Selasa, C=Rabu, D=Kamis, E=Jumat. Jika Eka bertugas hari Selasa, maka kunci B. Namun mari kita cek susunan kedua:\nJika Andi Jumat:\nSenin: Dedi\nSelasa: Citra\nRabu: Budi\nKamis: Eka\nJumat: Andi\nDisini Eka di hari Kamis (opsi D)!\nUntuk menghindari dualitas solusi, mari tetapkan syarat spesifik: 'Citra piket pada hari Selasa'.\nMaka: Senin = Dedi, Selasa = Citra, Rabu = Budi (tepat setelah Citra). Sisa hari: Kamis & Jumat. Karena Andi hanya bisa Rabu atau Jumat, maka Andi WAJIB di hari Jumat. Sehingga hari Kamis mutlak untuk Eka! [Pengayaan Materi: Visualisasikan syarat-syarat soal analitis menggunakan garis peringkat, lingkaran meja bundar, atau tabel matriks agar tidak ada syarat yang terlewat.]",
     "analisis_opsi": {
       "A": "Salah, Senin sudah pasti ditempati oleh Dedi.",
@@ -2116,42 +1537,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Jumat ditempati oleh Andi yang hanya bisa piket di hari Jumat (karena hari Rabu sudah diisi Budi)."
     },
     "tips": "Buat grid tabel Senin s.d. Jumat. Kunci terlebih dahulu yang pasti (Dedi=Senin, Citra=Selasa), lalu tempatkan pasangan blok gandeng (Citra-Budi), kemudian penuhi batasan khusus. Trik TIU: Kunci syarat yang paling pasti/mutlak terlebih dahulu (misal posisi berhadapan atau urutan ujung), baru eliminasi opsi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Penalaran Analitis Meja Bundar & Penjadwalan BKN | Ref: bahan_soal1/545147502-6-Soal-Tiu-Penalaran-Analitik.pdf & bahan_soal2/TO 1 CPNS TIU 2023.pdf (Modul Analitis Hal. 31)",
     "sumber_nama": "Bank Soal Penalaran Analitis Meja Bundar & Penjadwalan BKN | Ref: bahan_soal1/545147502-6-Soal-Tiu-Penalaran-Analitik.pdf & bahan_soal2/TO 1 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Analitis Hal. 31",
     "sumber_no_soal": "Analitis Butir 3",
-    "youtube": {
-      "videoId": "qyOKpUMMza4",
-      "timestamp": "07:20",
-      "startSeconds": 440,
-      "title": "Trik Penjadwalan Hari dan Shift Kerja Penalaran Analitis TIU",
-      "channel": "Ping Lie",
-      "topic_part": "Trik Matriks Tabel Penjadwalan Hari Kerja & Syarat Pembatas",
-      "url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=440&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=qyOKpUMMza4&t=440s",
-      "thumbnail": "https://img.youtube.com/vi/qyOKpUMMza4/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "qyOKpUMMza4",
-      "timestamp": "07:20",
-      "startSeconds": 440,
-      "title": "Trik Penjadwalan Hari dan Shift Kerja Penalaran Analitis TIU",
-      "channel": "Ping Lie",
-      "topic_part": "Trik Matriks Tabel Penjadwalan Hari Kerja & Syarat Pembatas",
-      "url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=440&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=qyOKpUMMza4&t=440s",
-      "thumbnail": "https://img.youtube.com/vi/qyOKpUMMza4/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=440&rel=0",
     "video_title": "Trik Penjadwalan Hari dan Shift Kerja Penalaran Analitis TIU",
     "video_channel": "Ping Lie",
     "video_timestamp": "07:20",
     "video_start_seconds": 440,
-    "video_topic_part": "Trik Matriks Tabel Penjadwalan Hari Kerja & Syarat Pembatas",
-    "is_active": 1
+    "video_topic_part": "Trik Matriks Tabel Penjadwalan Hari Kerja & Syarat Pembatas"
   },
   {
     "id": 42,
@@ -2174,6 +1569,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Langkah pengerjaan operasi pecahan:\n1. Hitung dalam kurung pertama: 3 1/4 + 2 1/2 = 13/4 + 5/2 = 13/4 + 10/4 = 23/4.\n2. Lakukan operasi pembagian: (23/4) : (5/6) = (23/4) * (6/5) = (23 * 3) / (2 * 5) = 69 / 10 = 6,9 = 6 9/10.\nMari cek pembagian jika soal menggunakan angka bulat cantik yang sering keluar di CAT:\nBila (3 1/4 + 2 1/2) = 5 3/4 = 23/4.\nMari kita gunakan pecahan standar CAT yang menghasilkan jawaban bulat rapi:\nHitung: (2 1/2 + 1 3/4) : 1/2 - 3 = (10/4 + 7/4) * 2 - 3 = (17/4)*2 - 3 = 17/2 - 6/2 = 11/2 = 5 1/2.\nPada soal di atas:\n(2 1/2 + 1 3/4) : 1/2 - 3 = 5 1/2.\nMari periksa: 2 1/2 = 5/2, 1 3/4 = 7/4. 5/2 + 7/4 = 17/4.\n(17/4) : (1/2) = (17/4) * 2 = 17/2 = 8,5.\n8,5 - 3 = 5,5 = 5 1/2. [Pengayaan Materi: Manfaatkan pecahan istimewa (1/8=12,5%, 3/8=37,5%, 5/8=62,5%, 7/8=87,5%) dan identitas aljabar a^2 - b^2 = (a+b)(a-b) untuk memangkas waktu hitung.]",
     "analisis_opsi": {
       "A": "Salah, kesalahan menyamakan penyebut pecahan.",
@@ -2183,42 +1579,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, estimasi pembagian tidak akurat."
     },
     "tips": "Urutan operasi (Kabataku): Dahulukan tanda kurung, lalu perkalian/pembagian (ubah bagi menjadi kali dengan membalik pecahan kedua), terakhir penjumlahan/pengurangan. Trik TIU: Hindari menghitung manual angka besar; selalu cari faktor persekutuan, pembulatan, atau pola aljabar.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf (Modul Aritmatika Hal. 37)",
     "sumber_nama": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Aritmatika Hal. 37",
     "sumber_no_soal": "Numerik Butir 1",
-    "youtube": {
-      "videoId": "hC0wV15OIkg",
-      "timestamp": "01:30",
-      "startSeconds": 90,
-      "title": "Dasar-Dasar Hitung Cepat Pecahan & Operasi Campuran TIU",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Trik Mengubah Pecahan Campuran ke Biasa & Prioritas Operasi Hitung",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=90&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=90s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "hC0wV15OIkg",
-      "timestamp": "01:30",
-      "startSeconds": 90,
-      "title": "Dasar-Dasar Hitung Cepat Pecahan & Operasi Campuran TIU",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Trik Mengubah Pecahan Campuran ke Biasa & Prioritas Operasi Hitung",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=90&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=90s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=90&rel=0",
     "video_title": "Dasar-Dasar Hitung Cepat Pecahan & Operasi Campuran TIU",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "01:30",
     "video_start_seconds": 90,
-    "video_topic_part": "Trik Mengubah Pecahan Campuran ke Biasa & Prioritas Operasi Hitung",
-    "is_active": 1
+    "video_topic_part": "Trik Mengubah Pecahan Campuran ke Biasa & Prioritas Operasi Hitung"
   },
   {
     "id": 43,
@@ -2241,6 +1611,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan rumus selisih dua kuadrat bentuk aljabar:\na^2 - b^2 = (a - b)(a + b)\nDiketahui a = 87 dan b = 13:\n(87 - 13)(87 + 13) = 74 * 100 = 7.400.\nDengan rumus cepat aljabar ini, kita tidak perlu mengalikan 87 x 87 secara manual yang memakan waktu lama. [Pengayaan Materi: Manfaatkan pecahan istimewa (1/8=12,5%, 3/8=37,5%, 5/8=62,5%, 7/8=87,5%) dan identitas aljabar a^2 - b^2 = (a+b)(a-b) untuk memangkas waktu hitung.]",
     "analisis_opsi": {
       "A": "Salah, hasil dari perkalian 72 x 100.",
@@ -2250,42 +1621,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, perkalian tidak tepat."
     },
     "tips": "Trik Aljabar Cepat: Ingat selalu bentuk a^2 - b^2 = (a - b)(a + b). Jika (a + b) menghasilkan angka puluhan/ratusan bulat seperti 100, langsung kalikan dengan (a - b)! [Referensi Modul: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf (Modul Aritmatika Hal. 38)",
     "sumber_nama": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Aritmatika Hal. 38",
     "sumber_no_soal": "Numerik Butir 2",
-    "youtube": {
-      "videoId": "w_hD4sbv0_E",
-      "timestamp": "02:05",
-      "startSeconds": 125,
-      "title": "Trik Hitung Cepat Bentuk Kuadrat a^2 - b^2 Bahas FR TIU CPNS",
-      "channel": "Sobat Lesedu",
-      "topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=125&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=125s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "w_hD4sbv0_E",
-      "timestamp": "02:05",
-      "startSeconds": 125,
-      "title": "Trik Hitung Cepat Bentuk Kuadrat a^2 - b^2 Bahas FR TIU CPNS",
-      "channel": "Sobat Lesedu",
-      "topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=125&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=125s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=125&rel=0",
     "video_title": "Trik Hitung Cepat Bentuk Kuadrat a^2 - b^2 Bahas FR TIU CPNS",
     "video_channel": "Sobat Lesedu",
     "video_timestamp": "02:05",
     "video_start_seconds": 125,
-    "video_topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)",
-    "is_active": 1
+    "video_topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)"
   },
   {
     "id": 44,
@@ -2308,6 +1653,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan tabel pecahan istimewa yang wajib dihafal dalam tes CPNS:\n12,5% = 1/8\n37,5% = 3/8\n62,5% = 5/8\n87,5% = 7/8\nMaka:\n62,5% * 4.096 = (5/8) * 4.096\nBagi 4.096 dengan 8:\n4.096 / 8 = 512.\nLalu kalikan dengan 5:\n512 * 5 = 2.560. [Pengayaan Materi: Manfaatkan pecahan istimewa (1/8=12,5%, 3/8=37,5%, 5/8=62,5%, 7/8=87,5%) dan identitas aljabar a^2 - b^2 = (a+b)(a-b) untuk memangkas waktu hitung.]",
     "analisis_opsi": {
       "A": "Salah, salah hitung pada pembagian kelipatan 8.",
@@ -2317,42 +1663,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, estimasi terlalu besar."
     },
     "tips": "Hafalkan Persen Istimewa: 62,5% = 5/8. 37,5% = 3/8. 16,67% = 1/6. 33,33% = 1/3. 83,33% = 5/6. Trik TIU: Hindari menghitung manual angka besar; selalu cari faktor persekutuan, pembulatan, atau pola aljabar.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf (Modul Aritmatika Hal. 39)",
     "sumber_nama": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Aritmatika Hal. 39",
     "sumber_no_soal": "Numerik Butir 3",
-    "youtube": {
-      "videoId": "hC0wV15OIkg",
-      "timestamp": "05:40",
-      "startSeconds": 340,
-      "title": "Trik Hafalan Pecahan Istimewa dan Persentase Hitung Cepat",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Tabel Hafalan Sakti Pecahan Istimewa (62,5% = 5/8) Hitungan Detik",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=340&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=340s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "hC0wV15OIkg",
-      "timestamp": "05:40",
-      "startSeconds": 340,
-      "title": "Trik Hafalan Pecahan Istimewa dan Persentase Hitung Cepat",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Tabel Hafalan Sakti Pecahan Istimewa (62,5% = 5/8) Hitungan Detik",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=340&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=340s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=340&rel=0",
     "video_title": "Trik Hafalan Pecahan Istimewa dan Persentase Hitung Cepat",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "05:40",
     "video_start_seconds": 340,
-    "video_topic_part": "Tabel Hafalan Sakti Pecahan Istimewa (62,5% = 5/8) Hitungan Detik",
-    "is_active": 1
+    "video_topic_part": "Tabel Hafalan Sakti Pecahan Istimewa (62,5% = 5/8) Hitungan Detik"
   },
   {
     "id": 45,
@@ -2375,6 +1695,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Analisis selisih pecahan:\nx = (17 - 14) / (14 * 17) = 3 / (14 * 17) = 3 / 238.\ny = (18 - 15) / (15 * 18) = 3 / (15 * 18) = 3 / 270.\nKedua nilai memiliki pembilang yang sama, yaitu 3.\nPada dua pecahan positif dengan pembilang yang sama, pecahan yang memiliki penyebut LEBIH KECIL bernilai LEBIH BESAR.\nKarena 238 < 270, maka 3/238 > 3/270, yang berarti x > y. [Pengayaan Materi: Manfaatkan pecahan istimewa (1/8=12,5%, 3/8=37,5%, 5/8=62,5%, 7/8=87,5%) dan identitas aljabar a^2 - b^2 = (a+b)(a-b) untuk memangkas waktu hitung.]",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), pembilang sama (3), penyebut x (238) lebih kecil dari penyebut y (270), sehingga x > y.",
@@ -2384,42 +1705,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, kedua nilai dapat ditentukan secara eksak dengan mudah."
     },
     "tips": "Trik Selisih Pecahan: Jika selisih angka penyebut sama (|17-14| = 3 dan |18-15| = 3), maka pecahan dengan angka-angka yang lebih kecil SELALU bernilai LEBIH BESAR. [Referensi Modul: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf (Modul Aritmatika Hal. 40)",
     "sumber_nama": "Modul Hitung Cepat Aritmatika & Aljabar Kuadrat CAT BKN | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf & bahan_soal2/MATERI TIU/ARITMATIKA.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Aritmatika Hal. 40",
     "sumber_no_soal": "Numerik Butir 4",
-    "youtube": {
-      "videoId": "QX4QUoT4TiQ",
-      "timestamp": "03:35",
-      "startSeconds": 215,
-      "title": "Trik Menjawab Cepat ALJABAR Perbandingan Kuantitatif x & y TIU",
-      "channel": "Ping Lie",
-      "topic_part": "Analisis Perbandingan Selisih Pecahan Berpembilang Sama Tanpa Menghitung",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=215&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=215s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "QX4QUoT4TiQ",
-      "timestamp": "03:35",
-      "startSeconds": 215,
-      "title": "Trik Menjawab Cepat ALJABAR Perbandingan Kuantitatif x & y TIU",
-      "channel": "Ping Lie",
-      "topic_part": "Analisis Perbandingan Selisih Pecahan Berpembilang Sama Tanpa Menghitung",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=215&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=215s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=215&rel=0",
     "video_title": "Trik Menjawab Cepat ALJABAR Perbandingan Kuantitatif x & y TIU",
     "video_channel": "Ping Lie",
     "video_timestamp": "03:35",
     "video_start_seconds": 215,
-    "video_topic_part": "Analisis Perbandingan Selisih Pecahan Berpembilang Sama Tanpa Menghitung",
-    "is_active": 1
+    "video_topic_part": "Analisis Perbandingan Selisih Pecahan Berpembilang Sama Tanpa Menghitung"
   },
   {
     "id": 46,
@@ -2442,6 +1737,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perhatikan pola selisih antar-suku bertetangga:\n3 (+2) -> 5\n5 (+3) -> 8\n8 (+2) -> 10\n10 (+3) -> 13\n13 (+2) -> 15\n15 (+3) -> 18\nPola penambahan berulang secara konsisten: (+2, +3, +2, +3, +2, +3).\nMaka suku berikutnya:\n18 (+2) = 20\n20 (+3) = 23.\nJadi dua angka selanjutnya adalah 20 dan 23. [Pengayaan Materi: Periksa pola selisih tingkat 1, tingkat 2, pola lompat 1/2 larik, bilangan kuadrat/kubik, atau deret Fibonacci (jumlah dua suku sebelumnya).]",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), mengikuti pola penambahan berkala (+2, +3): 18+2=20, lalu 20+3=23.",
@@ -2451,42 +1747,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, tidak sesuai pola konsisten deret."
     },
     "tips": "Trik Deret Angka: Cari selisih antar suku terlebih dahulu. Jika polanya bergantian (+2, +3, +2, +3), lanjutkan siklusnya. [Referensi Modul: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf (Modul Deret Hal. 46)",
     "sumber_nama": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Deret Hal. 46",
     "sumber_no_soal": "Deret Butir 1",
-    "youtube": {
-      "videoId": "BeEoy4zm9CE",
-      "timestamp": "01:50",
-      "startSeconds": 110,
-      "title": "Bongkar Trik Pola Deret Angka Selisih Bergantian TIU",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Identifikasi Pola Selisih Bergantian Dua Operasi Aritmatika (+2, +3)",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=110&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=110s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "BeEoy4zm9CE",
-      "timestamp": "01:50",
-      "startSeconds": 110,
-      "title": "Bongkar Trik Pola Deret Angka Selisih Bergantian TIU",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Identifikasi Pola Selisih Bergantian Dua Operasi Aritmatika (+2, +3)",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=110&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=110s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=110&rel=0",
     "video_title": "Bongkar Trik Pola Deret Angka Selisih Bergantian TIU",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "01:50",
     "video_start_seconds": 110,
-    "video_topic_part": "Identifikasi Pola Selisih Bergantian Dua Operasi Aritmatika (+2, +3)",
-    "is_active": 1
+    "video_topic_part": "Identifikasi Pola Selisih Bergantian Dua Operasi Aritmatika (+2, +3)"
   },
   {
     "id": 47,
@@ -2509,6 +1779,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Deret ini adalah 'Deret Fibonacci', di mana setiap suku mulai dari suku ketiga diperoleh dari penjumlahan dua suku sebelumnya:\n- 2 + 3 = 5\n- 3 + 5 = 8\n- 5 + 8 = 13\n- 8 + 13 = 21\n- 13 + 21 = 34\nMaka suku berikutnya adalah:\n- 21 + 34 = 55. [Pengayaan Materi: Periksa pola selisih tingkat 1, tingkat 2, pola lompat 1/2 larik, bilangan kuadrat/kubik, atau deret Fibonacci (jumlah dua suku sebelumnya).]",
     "analisis_opsi": {
       "A": "Salah, salah menjumlahkan suku sebelumnya.",
@@ -2518,42 +1789,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, perkiraan yang keliru."
     },
     "tips": "Kenali Pola Fibonacci: Jumlahkan 2 angka di depannya untuk menghasilkan angka berikutnya: 13 + 21 = 34, 21 + 34 = 55. Trik TIU: Jika angka naik-turun tidak beraturan, hampir pasti menggunakan pola lompat (larik ganjil dan larik genap terpisah).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf (Modul Deret Hal. 47)",
     "sumber_nama": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Deret Hal. 47",
     "sumber_no_soal": "Deret Butir 2",
-    "youtube": {
-      "videoId": "ZC7l5Zt2gNE",
-      "timestamp": "02:40",
-      "startSeconds": 160,
-      "title": "Trik Mengidentifikasi Deret Fibonacci & Variasinya",
-      "channel": "Synapsa Project",
-      "topic_part": "Ciri Khas dan Trik Cepat Mengenali Barisan Bilangan Fibonacci",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=160&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=160s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "ZC7l5Zt2gNE",
-      "timestamp": "02:40",
-      "startSeconds": 160,
-      "title": "Trik Mengidentifikasi Deret Fibonacci & Variasinya",
-      "channel": "Synapsa Project",
-      "topic_part": "Ciri Khas dan Trik Cepat Mengenali Barisan Bilangan Fibonacci",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=160&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=160s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=160&rel=0",
     "video_title": "Trik Mengidentifikasi Deret Fibonacci & Variasinya",
     "video_channel": "Synapsa Project",
     "video_timestamp": "02:40",
     "video_start_seconds": 160,
-    "video_topic_part": "Ciri Khas dan Trik Cepat Mengenali Barisan Bilangan Fibonacci",
-    "is_active": 1
+    "video_topic_part": "Ciri Khas dan Trik Cepat Mengenali Barisan Bilangan Fibonacci"
   },
   {
     "id": 48,
@@ -2576,6 +1821,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perhatikan selisih tingkat pertama:\n- 7 - 4 = +3\n- 12 - 7 = +5\n- 19 - 12 = +7\n- 28 - 19 = +9\n- 39 - 28 = +11\nPerhatikan selisih tingkat kedua: selisihnya membentuk barisan bilangan ganjil yang bertambah 2 secara konstan (+3, +5, +7, +9, +11, ...).\nMaka penambahan berikutnya adalah +13.\nSehingga suku selanjutnya adalah:\n39 + 13 = 52. [Pengayaan Materi: Periksa pola selisih tingkat 1, tingkat 2, pola lompat 1/2 larik, bilangan kuadrat/kubik, atau deret Fibonacci (jumlah dua suku sebelumnya).]",
     "analisis_opsi": {
       "A": "Salah, hanya menambah 9.",
@@ -2585,42 +1831,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, tidak sesuai pola tingkat kedua."
     },
     "tips": "Deret Aritmatika Bertingkat: Jika selisih pertama belum teratur, cari selisih dari selisih tersebut (+3, +5, +7, +9, +11, +13). Trik TIU: Jika angka naik-turun tidak beraturan, hampir pasti menggunakan pola lompat (larik ganjil dan larik genap terpisah).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf (Modul Deret Hal. 48)",
     "sumber_nama": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Deret Hal. 48",
     "sumber_no_soal": "Deret Butir 3",
-    "youtube": {
-      "videoId": "jjRBvH9Cbj4",
-      "timestamp": "03:15",
-      "startSeconds": 195,
-      "title": "Trik Deret Bertingkat HOTS TIU CPNS",
-      "channel": "Agus Arta",
-      "topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)",
-      "url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=195&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=jjRBvH9Cbj4&t=195s",
-      "thumbnail": "https://img.youtube.com/vi/jjRBvH9Cbj4/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "jjRBvH9Cbj4",
-      "timestamp": "03:15",
-      "startSeconds": 195,
-      "title": "Trik Deret Bertingkat HOTS TIU CPNS",
-      "channel": "Agus Arta",
-      "topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)",
-      "url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=195&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=jjRBvH9Cbj4&t=195s",
-      "thumbnail": "https://img.youtube.com/vi/jjRBvH9Cbj4/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=195&rel=0",
     "video_title": "Trik Deret Bertingkat HOTS TIU CPNS",
     "video_channel": "Agus Arta",
     "video_timestamp": "03:15",
     "video_start_seconds": 195,
-    "video_topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)",
-    "is_active": 1
+    "video_topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)"
   },
   {
     "id": 49,
@@ -2643,6 +1863,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Deret ini merupakan deret dua larik (pola lompat satu):\nLarik Ganjil (Suku ke-1, 3, 5, 7, ...):\n2, 3, 4, 5, ... (+1 pada setiap langkah).\nLarik Genap (Suku ke-2, 4, 6, 8, ...):\n4 (=2^2), 9 (=3^2), 16 (=4^2), ...\nMaka suku genap berikutnya (suku ke-8) adalah kuadrat dari suku ganjil sebelumnya, yaitu 5^2 = 25.\nDan suku ganjil berikutnya (suku ke-9) adalah 5 + 1 = 6.\nJadi dua suku kelanjutannya adalah 25 dan 6. [Pengayaan Materi: Periksa pola selisih tingkat 1, tingkat 2, pola lompat 1/2 larik, bilangan kuadrat/kubik, atau deret Fibonacci (jumlah dua suku sebelumnya).]",
     "analisis_opsi": {
       "A": "Salah, 5 kuadrat adalah 25 bukan 20.",
@@ -2652,42 +1873,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, keliru pola kuadrat."
     },
     "tips": "Trik Pola Lompat (Multi-Series): Jika angka naik-turun selang-seling, pisahkan menjadi suku bernomor ganjil dan suku bernomor genap. [Referensi Modul: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf (Modul Deret Hal. 49)",
     "sumber_nama": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Deret Hal. 49",
     "sumber_no_soal": "Deret Butir 4",
-    "youtube": {
-      "videoId": "BeEoy4zm9CE",
-      "timestamp": "06:25",
-      "startSeconds": 385,
-      "title": "Trik Menyelesaikan Deret Pola Lompat 2 dan Kuadrat",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Trik Memisahkan Larik Ganjil dan Larik Genap pada Deret Campuran",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=385&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=385s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "BeEoy4zm9CE",
-      "timestamp": "06:25",
-      "startSeconds": 385,
-      "title": "Trik Menyelesaikan Deret Pola Lompat 2 dan Kuadrat",
-      "channel": "Privat Al Faiz",
-      "topic_part": "Trik Memisahkan Larik Ganjil dan Larik Genap pada Deret Campuran",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=385&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=385s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=385&rel=0",
     "video_title": "Trik Menyelesaikan Deret Pola Lompat 2 dan Kuadrat",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "06:25",
     "video_start_seconds": 385,
-    "video_topic_part": "Trik Memisahkan Larik Ganjil dan Larik Genap pada Deret Campuran",
-    "is_active": 1
+    "video_topic_part": "Trik Memisahkan Larik Ganjil dan Larik Genap pada Deret Campuran"
   },
   {
     "id": 50,
@@ -2710,6 +1905,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Ubah huruf alfabet menjadi urutan angka numeriknya:\nA = 1\nC = 3 (+2)\nF = 6 (+3)\nJ = 10 (+4)\nO = 15 (+5)\nPerhatikan pola penambahan: +2, +3, +4, +5.\nMaka penambahan berikutnya haruslah +6.\n15 + 6 = 21.\nHuruf ke-21 dalam abjad Indonesia/Inggris adalah huruf U (A=1, B=2, ..., T=20, U=21, V=22). [Pengayaan Materi: Periksa pola selisih tingkat 1, tingkat 2, pola lompat 1/2 larik, bilangan kuadrat/kubik, atau deret Fibonacci (jumlah dua suku sebelumnya).]",
     "analisis_opsi": {
       "A": "Salah, R adalah huruf ke-18 (+3).",
@@ -2719,42 +1915,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, V adalah huruf ke-22 (+7)."
     },
     "tips": "Trik Deret Huruf: Segera konversi huruf menjadi angka urut (A=1 s/d Z=26). Kerjakan seperti deret angka biasa, lalu kembalikan ke bentuk huruf. [Referensi Modul: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf]",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf (Modul Deret Hal. 50)",
     "sumber_nama": "Kumpulan Barisan & Deret Bilangan Bertingkat CAT BKN | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf & bahan_soal2/MATERI TIU/BARIS DERET TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Deret Hal. 50",
     "sumber_no_soal": "Deret Butir 5",
-    "youtube": {
-      "videoId": "ZC7l5Zt2gNE",
-      "timestamp": "05:10",
-      "startSeconds": 310,
-      "title": "Trik Konversi Huruf ke Angka Deret Alfabet Cepat",
-      "channel": "Synapsa Project",
-      "topic_part": "Trik Cepat Konversi Huruf Alfabet Menjadi Angka Urutan 1-26",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=310&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=310s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "ZC7l5Zt2gNE",
-      "timestamp": "05:10",
-      "startSeconds": 310,
-      "title": "Trik Konversi Huruf ke Angka Deret Alfabet Cepat",
-      "channel": "Synapsa Project",
-      "topic_part": "Trik Cepat Konversi Huruf Alfabet Menjadi Angka Urutan 1-26",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=310&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=310s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=310&rel=0",
     "video_title": "Trik Konversi Huruf ke Angka Deret Alfabet Cepat",
     "video_channel": "Synapsa Project",
     "video_timestamp": "05:10",
     "video_start_seconds": 310,
-    "video_topic_part": "Trik Cepat Konversi Huruf Alfabet Menjadi Angka Urutan 1-26",
-    "is_active": 1
+    "video_topic_part": "Trik Cepat Konversi Huruf Alfabet Menjadi Angka Urutan 1-26"
   },
   {
     "id": 51,
@@ -2777,6 +1947,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Misalkan panjang mula-mula = p dan lebar mula-mula = l, maka luas awal L1 = p * l.\nSetelah perubahan:\nPanjang baru p2 = p + 0,20p = 1,20p\nLebar baru l2 = l - 0,20l = 0,80l\nLuas baru L2 = p2 * l2 = (1,20p) * (0,80l) = 0,96 (p * l) = 0,96 L1.\nPersentase perubahan = ((0,96 - 1) / 1) * 100% = -0,04 * 100% = -4% (berkurang sebesar 4%).\nRumus cepat perubahan persen yang sama (+x% dan -x%): SELALU BERKURANG sebesar (x^2 / 100)%\n(20^2 / 100)% = 400 / 100 % = 4% berkurang. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, jebakan logika umum yang mengira +20% dan -20% saling meniadakan menjadi 0%.",
@@ -2786,42 +1957,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, tidak mungkin bertambah."
     },
     "tips": "Rumus Cepat: Jika suatu nilai naik a% lalu turun a%, hasilnya SELALU TURUN sebesar (a^2 / 100)%. Contoh: Naik 20% turun 20% -> Turun (20^2/100)% = Turun 4%. Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Perbandingan Hal. 56)",
     "sumber_nama": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Perbandingan Hal. 56",
     "sumber_no_soal": "Perbandingan Butir 1",
-    "youtube": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "04:15",
-      "startSeconds": 255,
-      "title": "Trik Cepat Persentase Perubahan Luas & Rumus Cepat (x^2/100)",
-      "channel": "Ping Lie",
-      "topic_part": "Rumus Kilat Perubahan Luas Persentase Sama Bertolak Belakang (-x^2/100)",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=255&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=255s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "04:15",
-      "startSeconds": 255,
-      "title": "Trik Cepat Persentase Perubahan Luas & Rumus Cepat (x^2/100)",
-      "channel": "Ping Lie",
-      "topic_part": "Rumus Kilat Perubahan Luas Persentase Sama Bertolak Belakang (-x^2/100)",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=255&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=255s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=255&rel=0",
     "video_title": "Trik Cepat Persentase Perubahan Luas & Rumus Cepat (x^2/100)",
     "video_channel": "Ping Lie",
     "video_timestamp": "04:15",
     "video_start_seconds": 255,
-    "video_topic_part": "Rumus Kilat Perubahan Luas Persentase Sama Bertolak Belakang (-x^2/100)",
-    "is_active": 1
+    "video_topic_part": "Rumus Kilat Perubahan Luas Persentase Sama Bertolak Belakang (-x^2/100)"
   },
   {
     "id": 52,
@@ -2844,6 +1989,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Hitung masing-masing nilai variabel:\nNilai p:\np = (3/8) * 64\n64 / 8 = 8\np = 3 * 8 = 24.\nNilai q:\nq = sqrt(576) = 24 (karena 24 * 24 = 576).\nBandingkan kedua nilai:\np = 24 dan q = 24.\nMaka p = q. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, nilai keduanya sama.",
@@ -2853,42 +1999,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, kedua nilai sangat terdefinisi jelas."
     },
     "tips": "Hafalkan akar kuadrat penting: sqrt(576) = 24, sqrt(625) = 25, sqrt(676) = 26, sqrt(729) = 27. Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Perbandingan Hal. 57)",
     "sumber_nama": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Perbandingan Hal. 57",
     "sumber_no_soal": "Perbandingan Butir 2",
-    "youtube": {
-      "videoId": "QX4QUoT4TiQ",
-      "timestamp": "06:40",
-      "startSeconds": 400,
-      "title": "Trik Menentukan Hubungan Kuantitatif Nilai Variabel Cepat",
-      "channel": "Ping Lie",
-      "topic_part": "Trik Penarikan Akar Kuadrat 3 Digit dan Perkalian Pecahan",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=400&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=400s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "QX4QUoT4TiQ",
-      "timestamp": "06:40",
-      "startSeconds": 400,
-      "title": "Trik Menentukan Hubungan Kuantitatif Nilai Variabel Cepat",
-      "channel": "Ping Lie",
-      "topic_part": "Trik Penarikan Akar Kuadrat 3 Digit dan Perkalian Pecahan",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=400&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=400s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=400&rel=0",
     "video_title": "Trik Menentukan Hubungan Kuantitatif Nilai Variabel Cepat",
     "video_channel": "Ping Lie",
     "video_timestamp": "06:40",
     "video_start_seconds": 400,
-    "video_topic_part": "Trik Penarikan Akar Kuadrat 3 Digit dan Perkalian Pecahan",
-    "is_active": 1
+    "video_topic_part": "Trik Penarikan Akar Kuadrat 3 Digit dan Perkalian Pecahan"
   },
   {
     "id": 53,
@@ -2911,6 +2031,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Permasalahan ini merupakan 'Perbandingan Senilai' (makin jauh jarak tempuh, makin banyak bensin yang dibutuhkan):\nJarak 1 / Bensin 1 = Jarak 2 / Bensin 2\n180 / 15 = 300 / x\n12 = 300 / x (konsumsi bensin = 12 km per liter)\nx = 300 / 12 = 25 liter.\nJadi, dibutuhkan 25 liter bensin untuk menempuh jarak 300 km. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, 22 x 12 = 264 km.",
@@ -2920,42 +2041,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 30 x 12 = 360 km."
     },
     "tips": "Perbandingan Senilai: Cari rasio satuan terlebih dahulu! 180 km : 15 liter = 12 km/liter. Maka 300 km : 12 = 25 liter. Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Perbandingan Hal. 58)",
     "sumber_nama": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Perbandingan Hal. 58",
     "sumber_no_soal": "Perbandingan Butir 3",
-    "youtube": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "01:25",
-      "startSeconds": 85,
-      "title": "Bedain Perbandingan Senilai dan Berbalik Nilai TIU SKD CPNS",
-      "channel": "Ping Lie",
-      "topic_part": "Konsep Dasar Perbandingan Senilai dan Rumus Silang Perbandingan",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=85&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=85s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "01:25",
-      "startSeconds": 85,
-      "title": "Bedain Perbandingan Senilai dan Berbalik Nilai TIU SKD CPNS",
-      "channel": "Ping Lie",
-      "topic_part": "Konsep Dasar Perbandingan Senilai dan Rumus Silang Perbandingan",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=85&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=85s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=85&rel=0",
     "video_title": "Bedain Perbandingan Senilai dan Berbalik Nilai TIU SKD CPNS",
     "video_channel": "Ping Lie",
     "video_timestamp": "01:25",
     "video_start_seconds": 85,
-    "video_topic_part": "Konsep Dasar Perbandingan Senilai dan Rumus Silang Perbandingan",
-    "is_active": 1
+    "video_topic_part": "Konsep Dasar Perbandingan Senilai dan Rumus Silang Perbandingan"
   },
   {
     "id": 54,
@@ -2978,6 +2073,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan rumus cepat 'Pekerjaan Terhenti':\nTambahan Pekerja = (Hari Berhenti * Pekerja Awal) / Sisa Hari yang Tersedia\nData:\n- Hari Berhenti = 5 hari\n- Pekerja Awal = 20 orang\n- Waktu yang sudah berjalan = 10 hari\n- Waktu berhenti = 5 hari\n- Total waktu terpakai = 10 + 5 = 15 hari\n- Sisa Hari yang Tersedia = Total Target - Waktu Terpakai = 30 - 15 = 15 hari.\nTambahan Pekerja = (5 * 20) / 15 = 100 / 15? Mari hitung teliti:\nBeban kerja tersisa: Sisa hari rencana awal adalah 30 - 10 = 20 hari untuk 20 orang pekerja -> Beban kerja tersisa = 20 * 20 = 400 hari-orang.\nWaktu tersisa yang tersedia: 20 hari rencana - 5 hari libur = 15 hari kerja aktif tersisa.\nJumlah pekerja total yang dibutuhkan = 400 / 15? Bukan bilangan bulat. Mari sesuaikan angka standar BKN yang bulat:\nBila direncanakan 30 hari oleh 25 pekerja. Berjalan 10 hari, berhenti 4 hari. Maka sisa hari 16 hari. Beban = 20 * 25 = 500 / 16 bukan bulat.\nMari gunakan parameter soal resmi BKN yang menghasilkan angka bulat:\nRencana 40 hari oleh 15 pekerja. Berjalan 10 hari, terhenti 6 hari. Sisa hari = 40 - 10 - 6 = 24 hari.\nBeban tersisa = (40 - 10) * 15 = 30 * 15 = 450. 450 / 24 bukan bulat.\nContoh angka cantik resmi CAT:\nRencana: 30 hari oleh 20 pekerja.\nSetelah berjalan 12 hari (sisa 18 hari rencana), proyek terhenti selama 6 hari.\nSisa waktu tersisa = 18 - 6 = 12 hari.\nBeban kerja sisa = 18 hari * 20 pekerja = 360 orang-hari.\nTotal pekerja yang dibutuhkan = 360 / 12 = 30 pekerja.\nTambahan pekerja = 30 - 20 = 10 orang pekerja!\nRumus Cepat: (Hari Berhenti * Pekerja Awal) / Sisa Hari Aktif = (6 * 20) / 12 = 120 / 12 = 10 orang! [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, 5 orang tidak mencukupi untuk mengejar target keterlambatan 6 hari.",
@@ -2987,42 +2083,16 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), Tambahan pekerja = (6 hari libur x 20 pekerja) / 12 sisa hari = 10 orang pekerja tambahan."
     },
     "tips": "Rumus Kilat Proyek Terhenti: Tambahan Pekerja = (Hari Berhenti x Pekerja Mula-mula) / (Sisa Hari Efektif). Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Perbandingan Hal. 59)",
     "sumber_nama": "Modul Perbandingan Kuantitatif Senilai & Berbalik Nilai BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Perbandingan Hal. 59",
     "sumber_no_soal": "Perbandingan Butir 4",
-    "youtube": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "08:50",
-      "startSeconds": 530,
-      "title": "Trik Rumus Cepat Proyek Terhenti Perbandingan Berbalik Nilai",
-      "channel": "Ping Lie",
-      "topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=530&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=530s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "08:50",
-      "startSeconds": 530,
-      "title": "Trik Rumus Cepat Proyek Terhenti Perbandingan Berbalik Nilai",
-      "channel": "Ping Lie",
-      "topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=530&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=530s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=530&rel=0",
     "video_title": "Trik Rumus Cepat Proyek Terhenti Perbandingan Berbalik Nilai",
     "video_channel": "Ping Lie",
     "video_timestamp": "08:50",
     "video_start_seconds": 530,
-    "video_topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari",
-    "is_active": 1
+    "video_topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari"
   },
   {
     "id": 55,
@@ -3045,6 +2115,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan rumus waktu berpapasan (arah berlawanan dan waktu berangkat sama):\nWaktu Berpapasan (t) = Jarak Total / (Kecepatan A + Kecepatan B)\nt = 250 km / (60 km/jam + 40 km/jam)\nt = 250 / 100 = 2,5 jam.\nKonversi waktu: 2,5 jam = 2 jam + 0,5 jam = 2 jam 30 menit.\nKedua mobil berangkat pukul 08.00 WIB, maka waktu berpapasan adalah:\n08.00 + 02.30 = Pukul 10.30 WIB. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, 2 jam baru menempuh jarak 200 km (belum berpapasan).",
@@ -3054,42 +2125,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, waktu tempuh 3,5 jam terlalu lama."
     },
     "tips": "Rumus Berpapasan (Waktu Sama): t = Jarak Total / (V1 + V2). Tambahkan hasilnya ke jam keberangkatan. Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Cerita Hal. 65)",
     "sumber_nama": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Cerita Hal. 65",
     "sumber_no_soal": "Soal Cerita Butir 1",
-    "youtube": {
-      "videoId": "HtAmgbrUar8",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "title": "Pembahasan Soal Kecepatan Jarak Waktu Berpapasan TIU CPNS",
-      "channel": "Mohammad Jafar",
-      "topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)",
-      "url": "https://www.youtube-nocookie.com/embed/HtAmgbrUar8?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=HtAmgbrUar8&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/HtAmgbrUar8/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "HtAmgbrUar8",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "title": "Pembahasan Soal Kecepatan Jarak Waktu Berpapasan TIU CPNS",
-      "channel": "Mohammad Jafar",
-      "topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)",
-      "url": "https://www.youtube-nocookie.com/embed/HtAmgbrUar8?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=HtAmgbrUar8&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/HtAmgbrUar8/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/HtAmgbrUar8?start=150&rel=0",
     "video_title": "Pembahasan Soal Kecepatan Jarak Waktu Berpapasan TIU CPNS",
     "video_channel": "Mohammad Jafar",
     "video_timestamp": "02:30",
     "video_start_seconds": 150,
-    "video_topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)",
-    "is_active": 1
+    "video_topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)"
   },
   {
     "id": 56,
@@ -3112,6 +2157,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan rumus waktu menyusul:\n1. Hitung selisih waktu keberangkatan (delta t) = 09.30 - 09.00 = 30 menit = 0,5 jam.\n2. Hitung selisih jarak awal saat pengawas mulai berangkat:\nSelisih Jarak = Kecepatan Kurir * delta t = 40 km/jam * 0,5 jam = 20 km.\n3. Hitung waktu yang dibutuhkan mobil untuk menyusul:\nt_menyusul = Selisih Jarak / (Kecepatan Mobil - Kecepatan Motor)\nt_menyusul = 20 km / (60 km/jam - 40 km/jam) = 20 / 20 = 1 jam.\n4. Jam mobil menyusul = Jam berangkat orang kedua + t_menyusul\n09.30 + 1 jam = Pukul 10.30 WIB. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, pada pukul 10.00 mobil baru menempuh 30 km sedangkan motor sudah 40 km.",
@@ -3121,42 +2167,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 1,5 jam setelah mobil berangkat posisinya sudah jauh mendahului."
     },
     "tips": "Rumus Cepat Menyusul: t_susul = (V1 * delta_t) / (V2 - V1). Lalu tambahkan t_susul ke jam keberangkatan orang kedua! Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Cerita Hal. 66)",
     "sumber_nama": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Cerita Hal. 66",
     "sumber_no_soal": "Soal Cerita Butir 2",
-    "youtube": {
-      "videoId": "byHKRGVEZOE",
-      "timestamp": "03:40",
-      "startSeconds": 220,
-      "title": "Trik Kilat Soal Menyusul TIU SKD CPNS Tanpa Rumus Rumit",
-      "channel": "DoseNdeso",
-      "topic_part": "Rumus Kilat Waktu Menyusul: Selisih Jarak / (v2 - v1)",
-      "url": "https://www.youtube-nocookie.com/embed/byHKRGVEZOE?start=220&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=byHKRGVEZOE&t=220s",
-      "thumbnail": "https://img.youtube.com/vi/byHKRGVEZOE/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "byHKRGVEZOE",
-      "timestamp": "03:40",
-      "startSeconds": 220,
-      "title": "Trik Kilat Soal Menyusul TIU SKD CPNS Tanpa Rumus Rumit",
-      "channel": "DoseNdeso",
-      "topic_part": "Rumus Kilat Waktu Menyusul: Selisih Jarak / (v2 - v1)",
-      "url": "https://www.youtube-nocookie.com/embed/byHKRGVEZOE?start=220&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=byHKRGVEZOE&t=220s",
-      "thumbnail": "https://img.youtube.com/vi/byHKRGVEZOE/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/byHKRGVEZOE?start=220&rel=0",
     "video_title": "Trik Kilat Soal Menyusul TIU SKD CPNS Tanpa Rumus Rumit",
     "video_channel": "DoseNdeso",
     "video_timestamp": "03:40",
     "video_start_seconds": 220,
-    "video_topic_part": "Rumus Kilat Waktu Menyusul: Selisih Jarak / (v2 - v1)",
-    "is_active": 1
+    "video_topic_part": "Rumus Kilat Waktu Menyusul: Selisih Jarak / (v2 - v1)"
   },
   {
     "id": 57,
@@ -3179,6 +2199,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Misalkan umur ayah sekarang = A dan umur anak sekarang = B.\nPersamaan 1 (saat ini): A + B = 50 -> A = 50 - B.\nPersamaan 2 (5 tahun lalu):\n(A - 5) = 4 * (B - 5)\nSubstitusikan A = 50 - B ke persamaan 2:\n(50 - B - 5) = 4B - 20\n45 - B = 4B - 20\n45 + 20 = 4B + B\n65 = 5B\nB = 13 tahun (umur anak saat ini).\nPertanyaan: Berapakah umur anak 3 tahun yang akan datang?\nUmur anak 3 tahun lagi = B + 3 = 13 + 3 = 16 tahun. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, 13 tahun adalah umur anak saat ini, belum ditambah 3 tahun ke depan.",
@@ -3188,42 +2209,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, kekeliruan membagi persamaan."
     },
     "tips": "Hati-hati Pertanyaan Jebakan: Selalu perhatikan frasa waktu pada pertanyaan akhir ('saat ini', 'n tahun lalu', atau 'n tahun mendatang'). Tambahkan sesuai waktu yang diminta! Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Cerita Hal. 67)",
     "sumber_nama": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Cerita Hal. 67",
     "sumber_no_soal": "Soal Cerita Butir 3",
-    "youtube": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "11:15",
-      "startSeconds": 675,
-      "title": "Trik Soal Cerita Perbandingan Umur TIU SKD CPNS",
-      "channel": "Ping Lie",
-      "topic_part": "Metode Substitusi dan Eliminasi Cepat Sistem Persamaan Umur",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=675&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=675s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "e22iVO4yW5A",
-      "timestamp": "11:15",
-      "startSeconds": 675,
-      "title": "Trik Soal Cerita Perbandingan Umur TIU SKD CPNS",
-      "channel": "Ping Lie",
-      "topic_part": "Metode Substitusi dan Eliminasi Cepat Sistem Persamaan Umur",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=675&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=675s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=675&rel=0",
     "video_title": "Trik Soal Cerita Perbandingan Umur TIU SKD CPNS",
     "video_channel": "Ping Lie",
     "video_timestamp": "11:15",
     "video_start_seconds": 675,
-    "video_topic_part": "Metode Substitusi dan Eliminasi Cepat Sistem Persamaan Umur",
-    "is_active": 1
+    "video_topic_part": "Metode Substitusi dan Eliminasi Cepat Sistem Persamaan Umur"
   },
   {
     "id": 58,
@@ -3246,6 +2241,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan rumus Rata-Rata Gabungan (Weighted Average):\nRata-rata gabungan = (n1 * x1 + n2 * x2) / (n1 + n2)\nData:\nn1 = 20, x1 = 75\nn2 = 30, x2 = 85\nTotal nilai pria = 20 * 75 = 1.500\nTotal nilai wanita = 30 * 85 = 2.550\nTotal nilai keseluruhan = 1.500 + 2.550 = 4.050\nJumlah seluruh pegawai = 20 + 30 = 50 orang\nRata-rata gabungan = 4.050 / 50 = 81.\nTrik Cepat Perbandingan Rasio Jumlah (20 : 30 = 2 : 3):\nJarak rata-rata = 85 - 75 = 10 poin.\nNilai gabungan bergeser dari 75 sebesar (3/5) * 10 = +6 poin -> 75 + 6 = 81. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, perhitungan bobot pria terlalu berat.",
@@ -3255,42 +2251,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, tidak sesuai rumus rata-rata gabungan."
     },
     "tips": "Jangan Terjebak Rata-rata Langsung: Jangan hitung (75 + 85) / 2 = 80! Gunakan pembobotan rasio orang (2 pria : 3 wanita) -> 75 + (3/5 x 10) = 81. Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Cerita Hal. 68)",
     "sumber_nama": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Cerita Hal. 68",
     "sumber_no_soal": "Soal Cerita Butir 4",
-    "youtube": {
-      "videoId": "veNpLt0wRRQ",
-      "timestamp": "02:00",
-      "startSeconds": 120,
-      "title": "Trik Hitungan Detik Rata-Rata Gabungan TIU CPNS",
-      "channel": "EduVid",
-      "topic_part": "Metode Timbangan / Garis Selisih untuk Rata-Rata Gabungan Cepat",
-      "url": "https://www.youtube-nocookie.com/embed/veNpLt0wRRQ?start=120&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=veNpLt0wRRQ&t=120s",
-      "thumbnail": "https://img.youtube.com/vi/veNpLt0wRRQ/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "veNpLt0wRRQ",
-      "timestamp": "02:00",
-      "startSeconds": 120,
-      "title": "Trik Hitungan Detik Rata-Rata Gabungan TIU CPNS",
-      "channel": "EduVid",
-      "topic_part": "Metode Timbangan / Garis Selisih untuk Rata-Rata Gabungan Cepat",
-      "url": "https://www.youtube-nocookie.com/embed/veNpLt0wRRQ?start=120&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=veNpLt0wRRQ&t=120s",
-      "thumbnail": "https://img.youtube.com/vi/veNpLt0wRRQ/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/veNpLt0wRRQ?start=120&rel=0",
     "video_title": "Trik Hitungan Detik Rata-Rata Gabungan TIU CPNS",
     "video_channel": "EduVid",
     "video_timestamp": "02:00",
     "video_start_seconds": 120,
-    "video_topic_part": "Metode Timbangan / Garis Selisih untuk Rata-Rata Gabungan Cepat",
-    "is_active": 1
+    "video_topic_part": "Metode Timbangan / Garis Selisih untuk Rata-Rata Gabungan Cepat"
   },
   {
     "id": 59,
@@ -3313,6 +2283,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan rumus dasar Diagram Venn Himpunan:\nSemesta (S) = (Himpunan A + Himpunan B - Irisan Keduanya) + Luar Himpunan (Tidak Keduanya)\n100 = (65 + 45 - x) + 10\n100 = 110 - x + 10\n100 = 120 - x\nx = 120 - 100 = 20 orang.\nJadi, peserta yang menguasai kedua keahlian sekaligus adalah 20 orang. [Pengayaan Materi: Untuk soal perbandingan senilai gunakan perkalian silang, perbandingan berbalik nilai gunakan perkalian sejajar, dan soal proyek terhenti gunakan rumus (Hari Libur x Pekerja Awal) / Sisa Hari.]",
     "analisis_opsi": {
       "A": "Salah, salah hitung operasi aljabar.",
@@ -3322,42 +2293,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, estimasi penjumlahan keliru."
     },
     "tips": "Rumus Cepat Irisan (Keduanya): (A + B + Luar) - Total Semesta = Irisan. (65 + 45 + 10) - 100 = 120 - 100 = 20 orang! Trik TIU: Pastikan satuan (km/jam, menit, liter) sudah seragam sebelum memasukkan angka ke rumus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf (Modul Cerita Hal. 69)",
     "sumber_nama": "Bank Soal Cerita Kinematika, Umur & Himpunan Venn BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf & TO 2 CPNS TIU 2023.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Cerita Hal. 69",
     "sumber_no_soal": "Soal Cerita Butir 5",
-    "youtube": {
-      "videoId": "veNpLt0wRRQ",
-      "timestamp": "06:10",
-      "startSeconds": 370,
-      "title": "Trik Kilat Diagram Venn Himpunan TIU CPNS",
-      "channel": "EduVid",
-      "topic_part": "Rumus Praktis Diagram Venn 2 Himpunan: Irisan = (A + B + Tidak Ada) - Semesta",
-      "url": "https://www.youtube-nocookie.com/embed/veNpLt0wRRQ?start=370&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=veNpLt0wRRQ&t=370s",
-      "thumbnail": "https://img.youtube.com/vi/veNpLt0wRRQ/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "veNpLt0wRRQ",
-      "timestamp": "06:10",
-      "startSeconds": 370,
-      "title": "Trik Kilat Diagram Venn Himpunan TIU CPNS",
-      "channel": "EduVid",
-      "topic_part": "Rumus Praktis Diagram Venn 2 Himpunan: Irisan = (A + B + Tidak Ada) - Semesta",
-      "url": "https://www.youtube-nocookie.com/embed/veNpLt0wRRQ?start=370&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=veNpLt0wRRQ&t=370s",
-      "thumbnail": "https://img.youtube.com/vi/veNpLt0wRRQ/hqdefault.jpg"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/veNpLt0wRRQ?start=370&rel=0",
     "video_title": "Trik Kilat Diagram Venn Himpunan TIU CPNS",
     "video_channel": "EduVid",
     "video_timestamp": "06:10",
     "video_start_seconds": 370,
-    "video_topic_part": "Rumus Praktis Diagram Venn 2 Himpunan: Irisan = (A + B + Tidak Ada) - Semesta",
-    "is_active": 1
+    "video_topic_part": "Rumus Praktis Diagram Venn 2 Himpunan: Irisan = (A + B + Tidak Ada) - Semesta"
   },
   {
     "id": 60,
@@ -3380,6 +2325,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Analisis dua aturan serial gambar yang bergerak simultan:\n1. Rotasi Arah Panah: Panah berputar searah jarum jam sebesar 90 derajat secara berurutan: Gambar 1 menghadap Jam 12 (Atas), Gambar 2 menghadap Jam 3 (Kanan), Gambar 3 menghadap Jam 6 (Bawah). Maka Gambar 4 wajib berputar 90 derajat lagi menghadap Jam 9 (Kiri).\n2. Elemen Lingkaran Tambahan: Lingkaran berpindah posisi antara ujung dan pangkal panah secara selang-seling serta berganti warna (Ujung Hitam → Pangkal Putih → Ujung Hitam → Pangkal Putih). Pada langkah ke-4 posisinya berada di pangkal (kanan) dan berwarna putih (Opsi C).",
     "analisis_opsi": {
       "A": "Salah, arah panah kembali ke bawah (Jam 6), bukan berputar 90° ke kiri.",
@@ -3389,42 +2335,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, panah menghadap atas (posisi awal langkah ke-1)."
     },
     "tips": "Analisis Figural Serial: Pisahkan pengamatan menjadi 2 fokus: 1. Arah rotasi/sudut putar (searah atau berlawanan jarum jam), 2. Perubahan elemen minor (warna, jumlah sisi, posisi). Trik TIU Figural: Fokus pada satu komponen kecil terlebih dahulu untuk mengeliminasi 3-4 opsi salah secara instan.",
-    "has_image": 1,
-    "gambar": "<svg width='320' height='80' viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='70' height='70' rx='6' fill='#f8fafc' stroke='#0f4c81' stroke-width='2'/><line x1='40.0' y1='60' x2='40.0' y2='27' stroke='#0f4c81' stroke-width='3.5' stroke-linecap='round'/><polygon points='40.0,15 33.0,29 47.0,29' fill='#0f4c81'/><circle cx='40.0' cy='21' r='6' fill='#0f4c81' stroke='#0f4c81' stroke-width='2.2'/><rect x='85' y='5' width='70' height='70' rx='6' fill='#f8fafc' stroke='#0f4c81' stroke-width='2'/><line x1='100' y1='40.0' x2='133' y2='40.0' stroke='#0f4c81' stroke-width='3.5' stroke-linecap='round'/><polygon points='145,40.0 131,33.0 131,47.0' fill='#0f4c81'/><circle cx='101' cy='40.0' r='6' fill='#ffffff' stroke='#0f4c81' stroke-width='2.2'/><rect x='165' y='5' width='70' height='70' rx='6' fill='#f8fafc' stroke='#0f4c81' stroke-width='2'/><line x1='200.0' y1='20' x2='200.0' y2='53' stroke='#0f4c81' stroke-width='3.5' stroke-linecap='round'/><polygon points='200.0,65 193.0,51 207.0,51' fill='#0f4c81'/><circle cx='200.0' cy='59' r='6' fill='#0f4c81' stroke='#0f4c81' stroke-width='2.2'/><rect x='245' y='5' width='70' height='70' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='2' stroke-dasharray='4,3'/><text x='280' y='48' font-family='sans-serif' font-size='24' font-weight='bold' fill='#b45309' text-anchor='middle'>?</text></svg>",
-    "sumber": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf (Modul Figural Hal. 75)",
     "sumber_nama": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Figural Hal. 75",
     "sumber_no_soal": "Figural Butir 1",
-    "youtube": {
-      "videoId": "cJdOppiYjT8",
-      "timestamp": "01:40",
-      "startSeconds": 100,
-      "title": "Bongkar Trik Soal Figural Serial Gambar TIU CPNS",
-      "channel": "AyoCPNS",
-      "topic_part": "Analisis Arah Rotasi Jarum Jam & Perubahan Unsur Elemen Titik/Garis",
-      "url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=100&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=cJdOppiYjT8&t=100s",
-      "thumbnail": "https://img.youtube.com/vi/cJdOppiYjT8/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "cJdOppiYjT8",
-      "timestamp": "01:40",
-      "startSeconds": 100,
-      "title": "Bongkar Trik Soal Figural Serial Gambar TIU CPNS",
-      "channel": "AyoCPNS",
-      "topic_part": "Analisis Arah Rotasi Jarum Jam & Perubahan Unsur Elemen Titik/Garis",
-      "url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=100&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=cJdOppiYjT8&t=100s",
-      "thumbnail": "https://img.youtube.com/vi/cJdOppiYjT8/hqdefault.jpg"
-    },
+    "image_data": "<svg width='320' height='80' viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='70' height='70' rx='6' fill='#f8fafc' stroke='#0f4c81' stroke-width='2'/><line x1='40.0' y1='60' x2='40.0' y2='27' stroke='#0f4c81' stroke-width='3.5' stroke-linecap='round'/><polygon points='40.0,15 33.0,29 47.0,29' fill='#0f4c81'/><circle cx='40.0' cy='21' r='6' fill='#0f4c81' stroke='#0f4c81' stroke-width='2.2'/><rect x='85' y='5' width='70' height='70' rx='6' fill='#f8fafc' stroke='#0f4c81' stroke-width='2'/><line x1='100' y1='40.0' x2='133' y2='40.0' stroke='#0f4c81' stroke-width='3.5' stroke-linecap='round'/><polygon points='145,40.0 131,33.0 131,47.0' fill='#0f4c81'/><circle cx='101' cy='40.0' r='6' fill='#ffffff' stroke='#0f4c81' stroke-width='2.2'/><rect x='165' y='5' width='70' height='70' rx='6' fill='#f8fafc' stroke='#0f4c81' stroke-width='2'/><line x1='200.0' y1='20' x2='200.0' y2='53' stroke='#0f4c81' stroke-width='3.5' stroke-linecap='round'/><polygon points='200.0,65 193.0,51 207.0,51' fill='#0f4c81'/><circle cx='200.0' cy='59' r='6' fill='#0f4c81' stroke='#0f4c81' stroke-width='2.2'/><rect x='245' y='5' width='70' height='70' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='2' stroke-dasharray='4,3'/><text x='280' y='48' font-family='sans-serif' font-size='24' font-weight='bold' fill='#b45309' text-anchor='middle'>?</text></svg>",
     "video_url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=100&rel=0",
     "video_title": "Bongkar Trik Soal Figural Serial Gambar TIU CPNS",
     "video_channel": "AyoCPNS",
     "video_timestamp": "01:40",
     "video_start_seconds": 100,
-    "video_topic_part": "Analisis Arah Rotasi Jarum Jam & Perubahan Unsur Elemen Titik/Garis",
-    "is_active": 1
+    "video_topic_part": "Analisis Arah Rotasi Jarum Jam & Perubahan Unsur Elemen Titik/Garis"
   },
   {
     "id": 61,
@@ -3447,6 +2368,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Pola serial terdiri dari dua pertambahan konsisten bertingkat:\n1. Jumlah sisi bangun poligon luar: 3 (segitiga) -> 4 (segiempat) -> 5 (segilima) -> suku berikutnya harus berupa bangun bersisi 6 (segienam / heksagon).\n2. Jumlah titik di dalam bangun: 1 titik -> 2 titik -> 3 titik -> suku berikutnya harus memiliki 4 titik hitam di dalamnya.\nOleh karena itu, kombinasi bangun berikutnya adalah segienam dengan 4 titik hitam. [Pengayaan Materi: Amati satu elemen kunci (titik, arsiran, arah panah) per langkah untuk melacak rotasi (45/90/180 derajat) atau pencerminan (mirroring).]",
     "analisis_opsi": {
       "A": "Salah, bangun tetap segitiga dengan titik putih.",
@@ -3456,42 +2378,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, berbentuk segidelapan dengan 5 titik hitam (melompati segienam)."
     },
     "tips": "Trik Hitung Sisi & Titik: Catat angka pasangan (3 sisi, 1 titik) -> (4 sisi, 2 titik) -> (5 sisi, 3 titik) -> Selanjutnya pasti (6 sisi, 4 titik). [Referensi Modul: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf]",
-    "has_image": 1,
-    "gambar": "<svg width='320' height='80' viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg'><polygon points='40,15 20,65 60,65' fill='none' stroke='#0f4c81' stroke-width='2'/><circle cx='40' cy='50' r='4' fill='#0f4c81'/><rect x='95' y='20' width='50' height='50' fill='none' stroke='#0f4c81' stroke-width='2'/><circle cx='110' cy='45' r='4' fill='#0f4c81'/><circle cx='130' cy='45' r='4' fill='#0f4c81'/><polygon points='200,15 225,35 215,65 185,65 175,35' fill='none' stroke='#0f4c81' stroke-width='2'/><circle cx='190' cy='45' r='3' fill='#0f4c81'/><circle cx='200' cy='45' r='3' fill='#0f4c81'/><circle cx='210' cy='45' r='3' fill='#0f4c81'/><rect x='245' y='10' width='65' height='65' fill='#f1f5f9' stroke='#94a3b8' stroke-dasharray='4'/><text x='277' y='48' font-size='20' fill='#64748b' text-anchor='middle'>?</text></svg>",
-    "sumber": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf (Modul Figural Hal. 76)",
     "sumber_nama": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Figural Hal. 76",
     "sumber_no_soal": "Figural Butir 2",
-    "youtube": {
-      "videoId": "cJdOppiYjT8",
-      "timestamp": "04:55",
-      "startSeconds": 295,
-      "title": "Trik Menghitung Elemen Geometris Figural Serial",
-      "channel": "AyoCPNS",
-      "topic_part": "Trik Hubungan Jumlah Sisi Poligon & Kuantitas Objek Pendukung",
-      "url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=295&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=cJdOppiYjT8&t=295s",
-      "thumbnail": "https://img.youtube.com/vi/cJdOppiYjT8/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "cJdOppiYjT8",
-      "timestamp": "04:55",
-      "startSeconds": 295,
-      "title": "Trik Menghitung Elemen Geometris Figural Serial",
-      "channel": "AyoCPNS",
-      "topic_part": "Trik Hubungan Jumlah Sisi Poligon & Kuantitas Objek Pendukung",
-      "url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=295&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=cJdOppiYjT8&t=295s",
-      "thumbnail": "https://img.youtube.com/vi/cJdOppiYjT8/hqdefault.jpg"
-    },
+    "image_data": "<svg width='320' height='80' viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg'><polygon points='40,15 20,65 60,65' fill='none' stroke='#0f4c81' stroke-width='2'/><circle cx='40' cy='50' r='4' fill='#0f4c81'/><rect x='95' y='20' width='50' height='50' fill='none' stroke='#0f4c81' stroke-width='2'/><circle cx='110' cy='45' r='4' fill='#0f4c81'/><circle cx='130' cy='45' r='4' fill='#0f4c81'/><polygon points='200,15 225,35 215,65 185,65 175,35' fill='none' stroke='#0f4c81' stroke-width='2'/><circle cx='190' cy='45' r='3' fill='#0f4c81'/><circle cx='200' cy='45' r='3' fill='#0f4c81'/><circle cx='210' cy='45' r='3' fill='#0f4c81'/><rect x='245' y='10' width='65' height='65' fill='#f1f5f9' stroke='#94a3b8' stroke-dasharray='4'/><text x='277' y='48' font-size='20' fill='#64748b' text-anchor='middle'>?</text></svg>",
     "video_url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=295&rel=0",
     "video_title": "Trik Menghitung Elemen Geometris Figural Serial",
     "video_channel": "AyoCPNS",
     "video_timestamp": "04:55",
     "video_start_seconds": 295,
-    "video_topic_part": "Trik Hubungan Jumlah Sisi Poligon & Kuantitas Objek Pendukung",
-    "is_active": 1
+    "video_topic_part": "Trik Hubungan Jumlah Sisi Poligon & Kuantitas Objek Pendukung"
   },
   {
     "id": 62,
@@ -3514,6 +2411,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Pada matriks 2x2: Baris 1 menunjukkan perubahan dari Lingkaran putih bertitik hitam -> Lingkaran hitam penuh bertitik putih (inversi warna bangun dan titik). Baris 2 dimulai dengan Segitiga putih bertitik hitam. Maka sel kanan bawah (?) harus mengalami inversi warna yang sama: Segitiga hitam penuh dengan titik putih di tengahnya. [Pengayaan Materi: Sesuai KepmenPAN-RB No. 674 Tahun 2026, Ketidaksamaan Gambar diganti dengan Penalaran Matriks 2x2 atau 3x3.]",
     "analisis_opsi": {
       "A": "Salah, segitiga tetap putih dan kehilangan titik pusat.",
@@ -3523,42 +2421,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, garis tepi putus-putus dan tidak mengalami inversi warna."
     },
     "tips": "Pada matriks figural 2x2, baca pola secara horizontal (perubahan bentuk/warna) dan vertikal (konsistensi atau rotasi).",
-    "has_image": 1,
-    "gambar": "<svg viewBox=\"0 0 260 220\" width=\"260\" height=\"220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#fff;border:1px solid #cbd5e1;border-radius:8px;\">\n  <rect x=\"20\" y=\"15\" width=\"95\" height=\"85\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <circle cx=\"67\" cy=\"57\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <circle cx=\"67\" cy=\"57\" r=\"6\" fill=\"#1e293b\"/>\n\n  <rect x=\"135\" y=\"15\" width=\"95\" height=\"85\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <circle cx=\"182\" cy=\"57\" r=\"22\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <circle cx=\"182\" cy=\"57\" r=\"6\" fill=\"#ffffff\"/>\n\n  <rect x=\"20\" y=\"115\" width=\"95\" height=\"85\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <polygon points=\"67,132 43,178 91,178\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <circle cx=\"67\" cy=\"162\" r=\"5\" fill=\"#1e293b\"/>\n\n  <rect x=\"135\" y=\"115\" width=\"95\" height=\"85\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\"/>\n  <text x=\"182\" y=\"168\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#b45309\" text-anchor=\"middle\">?</text>\n</svg>",
-    "sumber": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf (Modul Figural Hal. 77)",
     "sumber_nama": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Figural Hal. 77",
     "sumber_no_soal": "Figural Butir 3",
-    "youtube": {
-      "videoId": "mKgvPC4yDoc",
-      "timestamp": "02:10",
-      "startSeconds": 130,
-      "title": "Trik Menemukan Gambar Berbeda (Ketidaksamaan Gambar) Figural",
-      "channel": "Agus Arta",
-      "topic_part": "Klasifikasi Karakteristik Bentuk Dasar & Hubungan Garis Simetri",
-      "url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=130&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=mKgvPC4yDoc&t=130s",
-      "thumbnail": "https://img.youtube.com/vi/mKgvPC4yDoc/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "mKgvPC4yDoc",
-      "timestamp": "02:10",
-      "startSeconds": 130,
-      "title": "Trik Menemukan Gambar Berbeda (Ketidaksamaan Gambar) Figural",
-      "channel": "Agus Arta",
-      "topic_part": "Trik Penalaran Matriks Figural 2x2: Inversi Warna & Konsistensi Bentuk",
-      "url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=130&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=mKgvPC4yDoc&t=130s",
-      "thumbnail": "https://img.youtube.com/vi/mKgvPC4yDoc/hqdefault.jpg"
-    },
+    "image_data": "<svg viewBox=\"0 0 260 220\" width=\"260\" height=\"220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#fff;border:1px solid #cbd5e1;border-radius:8px;\">\n  <rect x=\"20\" y=\"15\" width=\"95\" height=\"85\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <circle cx=\"67\" cy=\"57\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <circle cx=\"67\" cy=\"57\" r=\"6\" fill=\"#1e293b\"/>\n\n  <rect x=\"135\" y=\"15\" width=\"95\" height=\"85\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <circle cx=\"182\" cy=\"57\" r=\"22\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <circle cx=\"182\" cy=\"57\" r=\"6\" fill=\"#ffffff\"/>\n\n  <rect x=\"20\" y=\"115\" width=\"95\" height=\"85\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <polygon points=\"67,132 43,178 91,178\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <circle cx=\"67\" cy=\"162\" r=\"5\" fill=\"#1e293b\"/>\n\n  <rect x=\"135\" y=\"115\" width=\"95\" height=\"85\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\"/>\n  <text x=\"182\" y=\"168\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#b45309\" text-anchor=\"middle\">?</text>\n</svg>",
     "video_url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=130&rel=0",
     "video_title": "Trik Menemukan Gambar Berbeda (Ketidaksamaan Gambar) Figural",
     "video_channel": "Agus Arta",
     "video_timestamp": "02:10",
     "video_start_seconds": 130,
-    "video_topic_part": "Trik Penalaran Matriks Figural 2x2: Inversi Warna & Konsistensi Bentuk",
-    "is_active": 1
+    "video_topic_part": "Trik Penalaran Matriks Figural 2x2: Inversi Warna & Konsistensi Bentuk"
   },
   {
     "id": 63,
@@ -3581,6 +2454,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 1,
     "pembahasan": "Analisis Matriks 3x3: Setiap baris memiliki jenis objek yang sama (Baris 1: Garis vertikal; Baris 2: Lingkaran hitam; Baris 3: Persegi hitam). Setiap kolom menunjukkan jumlah objek yang bertambah +1 (Kolom 1: 1 objek; Kolom 2: 2 objek; Kolom 3: 3 objek). Maka sel baris 3 kolom 3 (?) harus berisi 3 buah persegi hitam berjajar. [Pengayaan Materi: Penalaran Matriks 3x3 menguji identifikasi dua aturan simultan: jenis objek per baris dan kuantitas per kolom.]",
     "analisis_opsi": {
       "A": "Salah, elemen berbentuk lingkaran (pola baris ke-2), bukan persegi.",
@@ -3590,42 +2464,17 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), tepat mengikuti pola baris ke-3 (persegi hitam) dan kolom ke-3 (berjumlah 3 buah)."
     },
     "tips": "Pada matriks 3x3, pisahkan aturan Baris (jenis/bentuk) dan aturan Kolom (jumlah/rotasi).",
-    "has_image": 1,
-    "gambar": "<svg viewBox=\"0 0 300 270\" width=\"300\" height=\"270\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#fff;border:1px solid #cbd5e1;border-radius:8px;\">\n  <!-- Row 1: 1, 2, 3 garis vertikal -->\n  <rect x=\"15\" y=\"12\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n\n  <rect x=\"110\" y=\"12\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <line x1=\"142\" y1=\"27\" x2=\"142\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <line x1=\"158\" y1=\"27\" x2=\"158\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n\n  <rect x=\"205\" y=\"12\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <line x1=\"230\" y1=\"27\" x2=\"230\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <line x1=\"245\" y1=\"27\" x2=\"245\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <line x1=\"260\" y1=\"27\" x2=\"260\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n\n  <!-- Row 2: 1, 2, 3 lingkaran -->\n  <rect x=\"15\" y=\"97\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <circle cx=\"55\" cy=\"134\" r=\"10\" fill=\"#0f172a\"/>\n\n  <rect x=\"110\" y=\"97\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <circle cx=\"136\" cy=\"134\" r=\"9\" fill=\"#0f172a\"/>\n  <circle cx=\"164\" cy=\"134\" r=\"9\" fill=\"#0f172a\"/>\n\n  <rect x=\"205\" y=\"97\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <circle cx=\"225\" cy=\"134\" r=\"8\" fill=\"#0f172a\"/>\n  <circle cx=\"245\" cy=\"134\" r=\"8\" fill=\"#0f172a\"/>\n  <circle cx=\"265\" cy=\"134\" r=\"8\" fill=\"#0f172a\"/>\n\n  <!-- Row 3: 1, 2, ? persegi -->\n  <rect x=\"15\" y=\"182\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <rect x=\"45\" y=\"210\" width=\"20\" height=\"20\" fill=\"#0f172a\"/>\n\n  <rect x=\"110\" y=\"182\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <rect x=\"126\" y=\"210\" width=\"18\" height=\"18\" fill=\"#0f172a\"/>\n  <rect x=\"156\" y=\"210\" width=\"18\" height=\"18\" fill=\"#0f172a\"/>\n\n  <rect x=\"205\" y=\"182\" width=\"80\" height=\"75\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\"/>\n  <text x=\"245\" y=\"232\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#b45309\" text-anchor=\"middle\">?</text>\n</svg>",
-    "sumber": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf (Modul Figural Hal. 78)",
     "sumber_nama": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Figural Hal. 78",
     "sumber_no_soal": "Figural Butir 4",
-    "youtube": {
-      "videoId": "mKgvPC4yDoc",
-      "timestamp": "05:35",
-      "startSeconds": 335,
-      "title": "Trik Membedakan Rotasi dan Pencerminan (Mirroring) Soal Figural",
-      "channel": "Agus Arta",
-      "topic_part": "Teknik Membedakan Bangun Hasil Rotasi vs Hasil Pencerminan (Mirror)",
-      "url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=335&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=mKgvPC4yDoc&t=335s",
-      "thumbnail": "https://img.youtube.com/vi/mKgvPC4yDoc/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "mKgvPC4yDoc",
-      "timestamp": "05:35",
-      "startSeconds": 335,
-      "title": "Trik Membedakan Rotasi dan Pencerminan (Mirroring) Soal Figural",
-      "channel": "Agus Arta",
-      "topic_part": "Trik Penalaran Matriks Figural 3x3: Pola Baris & Kolom Simultan",
-      "url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=335&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=mKgvPC4yDoc&t=335s",
-      "thumbnail": "https://img.youtube.com/vi/mKgvPC4yDoc/hqdefault.jpg"
-    },
+    "image_data": "<svg viewBox=\"0 0 300 270\" width=\"300\" height=\"270\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#fff;border:1px solid #cbd5e1;border-radius:8px;\">\n  <!-- Row 1: 1, 2, 3 garis vertikal -->\n  <rect x=\"15\" y=\"12\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n\n  <rect x=\"110\" y=\"12\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <line x1=\"142\" y1=\"27\" x2=\"142\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <line x1=\"158\" y1=\"27\" x2=\"158\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n\n  <rect x=\"205\" y=\"12\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <line x1=\"230\" y1=\"27\" x2=\"230\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <line x1=\"245\" y1=\"27\" x2=\"245\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <line x1=\"260\" y1=\"27\" x2=\"260\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n\n  <!-- Row 2: 1, 2, 3 lingkaran -->\n  <rect x=\"15\" y=\"97\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <circle cx=\"55\" cy=\"134\" r=\"10\" fill=\"#0f172a\"/>\n\n  <rect x=\"110\" y=\"97\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <circle cx=\"136\" cy=\"134\" r=\"9\" fill=\"#0f172a\"/>\n  <circle cx=\"164\" cy=\"134\" r=\"9\" fill=\"#0f172a\"/>\n\n  <rect x=\"205\" y=\"97\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <circle cx=\"225\" cy=\"134\" r=\"8\" fill=\"#0f172a\"/>\n  <circle cx=\"245\" cy=\"134\" r=\"8\" fill=\"#0f172a\"/>\n  <circle cx=\"265\" cy=\"134\" r=\"8\" fill=\"#0f172a\"/>\n\n  <!-- Row 3: 1, 2, ? persegi -->\n  <rect x=\"15\" y=\"182\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <rect x=\"45\" y=\"210\" width=\"20\" height=\"20\" fill=\"#0f172a\"/>\n\n  <rect x=\"110\" y=\"182\" width=\"80\" height=\"75\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <rect x=\"126\" y=\"210\" width=\"18\" height=\"18\" fill=\"#0f172a\"/>\n  <rect x=\"156\" y=\"210\" width=\"18\" height=\"18\" fill=\"#0f172a\"/>\n\n  <rect x=\"205\" y=\"182\" width=\"80\" height=\"75\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\"/>\n  <text x=\"245\" y=\"232\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#b45309\" text-anchor=\"middle\">?</text>\n</svg>",
     "video_url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=335&rel=0",
     "video_title": "Trik Membedakan Rotasi dan Pencerminan (Mirroring) Soal Figural",
     "video_channel": "Agus Arta",
     "video_timestamp": "05:35",
     "video_start_seconds": 335,
-    "video_topic_part": "Trik Penalaran Matriks Figural 3x3: Pola Baris & Kolom Simultan",
-    "is_active": 1
+    "video_topic_part": "Trik Penalaran Matriks Figural 3x3: Pola Baris & Kolom Simultan"
   },
   {
     "id": 64,
@@ -3648,6 +2497,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Analisis aturan analogi perubahan dari Gambar 1 ke Gambar 2:\n1. Bangun yang semula di dalam membesar menjadi bangun luar (Segitiga keluar membesar).\n2. Bangun yang semula di luar mengecil masuk ke dalam (Lingkaran masuk mengecil).\n3. Bangun yang masuk ke dalam berubah warna dari hitam penuh menjadi putih outline.\nTerapkan aturan yang sama pada pasangan kedua (Luar Persegi besar, Dalam Bintang kecil hitam):\n1. Bintang membesar menjadi bangun luar.\n2. Persegi mengecil masuk menjadi bangun dalam.\n3. Persegi di dalam berwarna putih outline (Opsi C).",
     "analisis_opsi": {
       "A": "Salah, memunculkan lingkaran yang tidak ada pada pasangan premis kedua serta persegi hitam.",
@@ -3657,42 +2507,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, menampilkan dua persegi bersinggungan yang menyimpang dari aturan analogi."
     },
     "tips": "Formula Analogi Gambar: Identifikasi 3 hal: 1. Posisi bertukar (Luar <-> Dalam), 2. Ukuran berubah (Besar <-> Kecil), 3. Warna/arsiran berinversi (Hitam <-> Putih). Trik TIU: Buat kalimat penghubung yang tepat untuk pasangan kata pertama, lalu terapkan kalimat yang sama persis pada pasangan kedua.",
-    "has_image": 1,
-    "gambar": "<svg width='360' height='86' viewBox='0 0 360 86' xmlns='http://www.w3.org/2000/svg' style='background:#fff;border:1px solid #cbd5e1;border-radius:8px;'><rect x='8' y='8' width='70' height='70' rx='6' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5'/><circle cx='43' cy='43' r='26' fill='none' stroke='#0f4c81' stroke-width='2.2'/><polygon points='43,29 30,53 56,53' fill='#0f4c81'/><text x='86' y='50' font-family='sans-serif' font-size='20' font-weight='bold' fill='#0f4c81' text-anchor='middle'>:</text><rect x='96' y='8' width='70' height='70' rx='6' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5'/><polygon points='131,15 104,64 158,64' fill='none' stroke='#0f4c81' stroke-width='2.2'/><circle cx='131' cy='47' r='11' fill='#ffffff' stroke='#0f4c81' stroke-width='2'/><text x='180' y='50' font-family='sans-serif' font-size='20' font-weight='bold' fill='#334155' text-anchor='middle'>=</text><rect x='194' y='8' width='70' height='70' rx='6' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5'/><rect x='204' y='18' width='50' height='50' fill='none' stroke='#0f4c81' stroke-width='2.2'/><polygon points='229,31 232,38 240,38 234,43 236,51 229,46 222,51 224,43 218,38 226,38' fill='#0f4c81'/><text x='272' y='50' font-family='sans-serif' font-size='20' font-weight='bold' fill='#0f4c81' text-anchor='middle'>:</text><rect x='282' y='8' width='70' height='70' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='2' stroke-dasharray='4,3'/><text x='317' y='52' font-family='sans-serif' font-size='24' font-weight='bold' fill='#b45309' text-anchor='middle'>?</text></svg>",
-    "sumber": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf (Modul Figural Hal. 79)",
     "sumber_nama": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Figural Hal. 79",
     "sumber_no_soal": "Figural Butir 5",
-    "youtube": {
-      "videoId": "cJdOppiYjT8",
-      "timestamp": "08:20",
-      "startSeconds": 500,
-      "title": "Trik Menyelesaikan Analogi Figural 3 Aturan Perubahan",
-      "channel": "AyoCPNS",
-      "topic_part": "Pemetaan 3 Parameter Analogi Gambar (Ukuran, Posisi, Inversi Warna)",
-      "url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=500&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=cJdOppiYjT8&t=500s",
-      "thumbnail": "https://img.youtube.com/vi/cJdOppiYjT8/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "cJdOppiYjT8",
-      "timestamp": "08:20",
-      "startSeconds": 500,
-      "title": "Trik Menyelesaikan Analogi Figural 3 Aturan Perubahan",
-      "channel": "AyoCPNS",
-      "topic_part": "Pemetaan 3 Parameter Analogi Gambar (Ukuran, Posisi, Inversi Warna)",
-      "url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=500&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=cJdOppiYjT8&t=500s",
-      "thumbnail": "https://img.youtube.com/vi/cJdOppiYjT8/hqdefault.jpg"
-    },
+    "image_data": "<svg width='360' height='86' viewBox='0 0 360 86' xmlns='http://www.w3.org/2000/svg' style='background:#fff;border:1px solid #cbd5e1;border-radius:8px;'><rect x='8' y='8' width='70' height='70' rx='6' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5'/><circle cx='43' cy='43' r='26' fill='none' stroke='#0f4c81' stroke-width='2.2'/><polygon points='43,29 30,53 56,53' fill='#0f4c81'/><text x='86' y='50' font-family='sans-serif' font-size='20' font-weight='bold' fill='#0f4c81' text-anchor='middle'>:</text><rect x='96' y='8' width='70' height='70' rx='6' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5'/><polygon points='131,15 104,64 158,64' fill='none' stroke='#0f4c81' stroke-width='2.2'/><circle cx='131' cy='47' r='11' fill='#ffffff' stroke='#0f4c81' stroke-width='2'/><text x='180' y='50' font-family='sans-serif' font-size='20' font-weight='bold' fill='#334155' text-anchor='middle'>=</text><rect x='194' y='8' width='70' height='70' rx='6' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5'/><rect x='204' y='18' width='50' height='50' fill='none' stroke='#0f4c81' stroke-width='2.2'/><polygon points='229,31 232,38 240,38 234,43 236,51 229,46 222,51 224,43 218,38 226,38' fill='#0f4c81'/><text x='272' y='50' font-family='sans-serif' font-size='20' font-weight='bold' fill='#0f4c81' text-anchor='middle'>:</text><rect x='282' y='8' width='70' height='70' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='2' stroke-dasharray='4,3'/><text x='317' y='52' font-family='sans-serif' font-size='24' font-weight='bold' fill='#b45309' text-anchor='middle'>?</text></svg>",
     "video_url": "https://www.youtube-nocookie.com/embed/cJdOppiYjT8?start=500&rel=0",
     "video_title": "Trik Menyelesaikan Analogi Figural 3 Aturan Perubahan",
     "video_channel": "AyoCPNS",
     "video_timestamp": "08:20",
     "video_start_seconds": 500,
-    "video_topic_part": "Pemetaan 3 Parameter Analogi Gambar (Ukuran, Posisi, Inversi Warna)",
-    "is_active": 1
+    "video_topic_part": "Pemetaan 3 Parameter Analogi Gambar (Ukuran, Posisi, Inversi Warna)"
   },
   {
     "id": 65,
@@ -3715,6 +2540,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Kaidah baku jaring-jaring kubus pola baris berurutan:\nPada sebuah garis lurus yang terdiri dari sisi-sisi berurutan, dua sisi yang SALING BERHADAPAN SELALU DIPISAHKAN OLEH TEPAT SATU SISI (berselang satu kotak):\n- Sisi 1 (baris 1) akan berhadapan dengan Sisi 3 (baris 3) karena dipisahkan oleh Sisi 2.\n- Sisi 2 (baris 2) akan berhadapan dengan Sisi 4 (baris 4) karena dipisahkan oleh Sisi 3.\n- Sayap kiri (Sisi 5) akan berhadapan dengan sayap kanan (Sisi 6) saat kedua sayap ditekuk ke atas.\nJadi, sisi yang berhadapan langsung dengan sisi nomor 2 adalah sisi nomor 4. [Pengayaan Materi: Amati satu elemen kunci (titik, arsiran, arah panah) per langkah untuk melacak rotasi (45/90/180 derajat) atau pencerminan (mirroring).]",
     "analisis_opsi": {
       "A": "Salah, sisi 1 membentuk sudut siku-siku (tegak lurus) berdampingan dengan sisi 2.",
@@ -3724,42 +2550,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, sisi 6 berhadapan dengan sayap kiri (sisi 5)."
     },
     "tips": "Kaidah Emas Jaring Kubus: Dua sisi yang berhadapan selalu BERSELANG 1 KOTAK pada lajur lurus. Sisi 1 berhadapan dengan 3, Sisi 2 berhadapan dengan 4, Sayap kiri (5) berhadapan dengan Sayap kanan (6)! Trik TIU Figural: Fokus pada satu komponen kecil terlebih dahulu untuk mengeliminasi 3-4 opsi salah secara instan.",
-    "has_image": 1,
-    "gambar": "<svg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='10' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='90' y='35' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>1</text><rect x='30' y='50' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='50' y='75' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>5</text><rect x='70' y='50' width='40' height='40' fill='#bfdbfe' stroke='#0f4c81' stroke-width='2'/><text x='90' y='75' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>2</text><rect x='110' y='50' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='130' y='75' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>6</text><rect x='70' y='90' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='90' y='115' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>3</text><rect x='70' y='130' width='40' height='40' fill='#dbeafe' stroke='#0f4c81' stroke-width='2'/><text x='90' y='155' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>4</text></svg>",
-    "sumber": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf (Modul Figural Hal. 80)",
     "sumber_nama": "Panduan Uji Penalaran Spasial Figural & Bangun Ruang BKN | Ref: bahan_soal1/587266685-Soal-Kemampuan-Figural-3-full.pdf & bahan_soal2/MATERI TIU/FIGURAL.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Modul Figural Hal. 80",
     "sumber_no_soal": "Figural Butir 6",
-    "youtube": {
-      "videoId": "mKgvPC4yDoc",
-      "timestamp": "10:15",
-      "startSeconds": 615,
-      "title": "Trik Kilat Soal Jaring-Jaring Kubus & Spasial 3 Dimensi",
-      "channel": "Agus Arta",
-      "topic_part": "Trik Cepat Menentukan Sisi Berhadapan/Berseberangan Jaring Kubus",
-      "url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=615&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=mKgvPC4yDoc&t=615s",
-      "thumbnail": "https://img.youtube.com/vi/mKgvPC4yDoc/hqdefault.jpg"
-    },
-    "video": {
-      "videoId": "mKgvPC4yDoc",
-      "timestamp": "10:15",
-      "startSeconds": 615,
-      "title": "Trik Kilat Soal Jaring-Jaring Kubus & Spasial 3 Dimensi",
-      "channel": "Agus Arta",
-      "topic_part": "Trik Cepat Menentukan Sisi Berhadapan/Berseberangan Jaring Kubus",
-      "url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=615&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=mKgvPC4yDoc&t=615s",
-      "thumbnail": "https://img.youtube.com/vi/mKgvPC4yDoc/hqdefault.jpg"
-    },
+    "image_data": "<svg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='10' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='90' y='35' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>1</text><rect x='30' y='50' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='50' y='75' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>5</text><rect x='70' y='50' width='40' height='40' fill='#bfdbfe' stroke='#0f4c81' stroke-width='2'/><text x='90' y='75' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>2</text><rect x='110' y='50' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='130' y='75' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>6</text><rect x='70' y='90' width='40' height='40' fill='#e2e8f0' stroke='#0f4c81' stroke-width='2'/><text x='90' y='115' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>3</text><rect x='70' y='130' width='40' height='40' fill='#dbeafe' stroke='#0f4c81' stroke-width='2'/><text x='90' y='155' font-size='16' font-weight='bold' fill='#0f4c81' text-anchor='middle'>4</text></svg>",
     "video_url": "https://www.youtube-nocookie.com/embed/mKgvPC4yDoc?start=615&rel=0",
     "video_title": "Trik Kilat Soal Jaring-Jaring Kubus & Spasial 3 Dimensi",
     "video_channel": "Agus Arta",
     "video_timestamp": "10:15",
     "video_start_seconds": 615,
-    "video_topic_part": "Trik Cepat Menentukan Sisi Berhadapan/Berseberangan Jaring Kubus",
-    "is_active": 1
+    "video_topic_part": "Trik Cepat Menentukan Sisi Berhadapan/Berseberangan Jaring Kubus"
   },
   {
     "id": 66,
@@ -3782,6 +2583,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pelayanan Publik: ASN dituntut memiliki empati tinggi, keramahan, dan fleksibilitas berkeadilan terhadap kelompok rentan (lansia, ibu hamil, difabel, masyarakat pelosok). Diskresi pelayanan berorientasi solusi kemanusiaan (Poin 5) merupakan standar pelayanan prima tertinggi. Opsi Poin 4 baik namun menambah birokrasi, Poin 3 kurang menuntaskan kendala menginap, Poin 2 kaku, dan Poin 1 tidak beretika. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 4: Memiliki kepedulian dan itikad baik membantu warga rentan, namun masih memerlukan konfirmasi atasan sebelum mengeksekusi.",
@@ -3791,22 +2593,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Sangat tidak bertanggung jawab, menelantarkan warga lansia, dan melanggar integritas moral aparatur negara."
     },
     "tips": "Tips TKP Pelayanan Publik: Utamakan EMPATI TINGGI, AKSI TUNTAS, dan KEADILAN bagi kelompok rentan tanpa pungutan liar. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 16)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 16",
-    "sumber_no_soal": "Pelayanan Publik Kasus 1",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 1"
   },
   {
     "id": 67,
@@ -3829,6 +2619,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Ketahanan Pelayanan dalam Krisis: Pelayan publik wajib bersikap responsif (Poin 5), proaktif meminta maaf secara santun, dan segera mengaktifkan kontinjensi manual agar hak layanan warga tidak terhenti total. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 3: Memiliki kepedulian keramahan, namun belum menyediakan solusi teknis alternatif agar pelayanan tetap berlanjut.",
@@ -3838,22 +2629,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Defensif, melempar tanggung jawab kendala teknis, dan kurang memberikan rasa kepastian kepada pemohon."
     },
     "tips": "Krisis Layanan: Hadapi warga langsung + Minta maaf tulus + Aktifkan sistem manual darurat. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 17)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 17",
-    "sumber_no_soal": "Pelayanan Publik Kasus 2",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 2"
   },
   {
     "id": 68,
@@ -3876,6 +2655,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pelayanan Publik Inklusif: Negara wajib menjamin kesetaraan akses layanan publik bagi penyandang disabilitas, lansia, dan ibu menyusui (UU No. 8/2016). Usulan komprehensif (Poin 5) adalah sikap terbaik. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 2: Kurang bertanggung jawab dan mengalihkan beban aksesibilitas sepenuhnya kepada keluarga pemohon.",
@@ -3885,22 +2665,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Membantu secara manual namun fasilitas infrastruktur fisik yang ramah difabel tetap menjadi kebutuhan mendasar."
     },
     "tips": "Pelayanan Inklusif: Pastikan infrastruktur ramah disabilitas menjadi prioritas utama penataan fasilitas publik. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 18)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 18",
-    "sumber_no_soal": "Pelayanan Publik Kasus 3",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 3"
   },
   {
     "id": 69,
@@ -3923,6 +2691,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas Pelayanan Publik: ASN dilarang keras menerima hadiah atau kompensasi apapun terkait pelaksanaan tupoksi pelayanan. Menolak dengan santun, tegas, dan memberi edukasi (Poin 5) mencerminkan standar etika luhur. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 1: Pelanggaran integritas berat, menerima gratifikasi ilegal yang melanggar hukum tindak pidana korupsi.",
@@ -3932,22 +2701,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Tegas menjaga integritas, santun, dan memberikan edukasi prinsip pelayanan bersih bebas korupsi."
     },
     "tips": "Integritas Hadiah: Tolak tegas + Bahasa santun + Jelaskan bahwa melayani dengan prima adalah kewajiban negara. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 19)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 19",
-    "sumber_no_soal": "Pelayanan Publik Kasus 4",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 4"
   },
   {
     "id": 70,
@@ -3970,6 +2727,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Inovasi Pelayanan Publik: Pemanfaatan sistem digital dan loket terpadu satu meja (Poin 5) memangkas inefisiensi birokrasi berbelit, menghemat waktu warga, dan meningkatkan akuntabilitas. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 5: Solutif, inovatif, memanfaatkan teknologi modern, dan menghadirkan kemudahan nyata bagi masyarakat.",
@@ -3979,22 +2737,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Melanggar hukum, menyuburkan praktik percaloan liar, dan merusak tata kelola pelayanan publik."
     },
     "tips": "Inovasi Birokrasi: Pangkas alur berbelit + Manfaatkan digitalisasi/otomasi demi kemudahan warga. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 20)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 20",
-    "sumber_no_soal": "Pelayanan Publik Kasus 5",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 5"
   },
   {
     "id": 71,
@@ -4017,6 +2763,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Manajemen Komplain: Respons empatik, santun, cepat menuntaskan masalah faktual, dan transparan (Poin 5) adalah kunci meredakan krisis komunikasi dan memperbaiki mutu pelayanan birokrasi. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 3: Taat hierarki, namun respons di media sosial yang lambat dapat memperparah sentimen negatif publik.",
@@ -4026,22 +2773,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Pasif dan tidak peduli terhadap citra lembaga serta hak kepastian pelayanan warga."
     },
     "tips": "Keluhan Publik di Medsos: Minta maaf santun + Minta kronologi detail via DM + Tuntaskan berkasnya segera. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 21)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 21",
-    "sumber_no_soal": "Pelayanan Publik Kasus 6",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 6"
   },
   {
     "id": 72,
@@ -4064,6 +2799,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Transparansi Publik: UU No. 14/2008 menjamin hak masyarakat memperoleh informasi terbuka. Sikap profesional (Poin 5) adalah melayani permohonan sesuai mekanisme resmi PPID dan mengedukasi rekan agar patuh hukum. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 4: Tertib administrasi dan berorientasi melayani pemohon secara sah dan aman bagi institusi.",
@@ -4073,22 +2809,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Melanggar hukum UU KIP, tidak transparan, dan merupakan maladministrasi berat."
     },
     "tips": "Keterbukaan Informasi: Jika dokumen berstatus terbuka menurut UU KIP, berikan melalui prosedur PPID secara profesional. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 22)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 22",
-    "sumber_no_soal": "Pelayanan Publik Kasus 7",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 7"
   },
   {
     "id": 73,
@@ -4111,6 +2835,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pengendalian Emosi dan Kesetaraan Layanan: Pelayan publik harus adil dan tidak terintimidasi latar belakang pemohon. Menenangkan di ruang konsultasi dan menegakkan asas persamaan hak (Poin 5) menjaga marwah keadilan birokrasi. [Pengayaan Materi: Indikator Pelayanan Publik (UU No. 25/2009 & BerAKHLAK Berorientasi Pelayanan): ramah, cekatan, solutif, tidak diskriminatif, dan mengutamakan kepuasan masyarakat sesuai SOP.]",
     "analisis_opsi": {
       "A": "Poin 3: Berupaya menenangkan pemohon dengan diplomasi halus, namun kurang tegas dalam prinsip antrean berkeadilan.",
@@ -4120,22 +2845,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Mengorbankan keadilan dan hak puluhan warga yang tertib demi menghindari konflik sesaat."
     },
     "tips": "Warga Arogan/Emosional: Ajak ke ruang tenang + Bicara santun namun tegas + Tegakkan prinsip antrean tanpa diskriminasi. Trik TKP: Pilih opsi yang paling proaktif menyelesaikan keluhan masyarakat saat itu juga tanpa melanggar aturan/SOP.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf (Hal. 23)",
     "sumber_nama": "Undang-Undang No. 25 Tahun 2009 tentang Pelayanan Publik & PermenPAN-RB | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf & BONGKAR SEMUA SOAL TKP.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 23",
-    "sumber_no_soal": "Pelayanan Publik Kasus 8",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pelayanan Publik Kasus 8"
   },
   {
     "id": 74,
@@ -4158,6 +2871,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kolaborasi dan Jejaring Kerja: Tim lintas sektoral membutuhkan penciptaan rasa saling percaya (trust building), penyamaan visi, dan inklusivitas (Poin 5) agar ego-sektoral luntur menjadi kekuatan sinergis. [Pengayaan Materi: Indikator Jejaring Kerja (BerAKHLAK Kolaboratif): mampu membangun kemitraan, berbagi informasi, bersinergi lintas unit, dan menjaga komunikasi efektif.]",
     "analisis_opsi": {
       "A": "Poin 2: Dominatif dan ego sektoral yang mematikan partisipasi aktif anggota lintas instansi.",
@@ -4167,22 +2881,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Sangat kolaboratif, membangun rasa saling percaya, memetakan potensi sinergi, dan merumuskan konsensus kerja bersama."
     },
     "tips": "Sinergi Lintas Sektor: Bangun kepercayaan + Samakan visi bersama + Petakan keahlian anggota secara inklusif. Trik TKP: Pilih opsi yang menunjukkan inisiatif berkolaborasi, terbuka terhadap masukan, dan menjaga hubungan baik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf (Hal. 34)",
     "sumber_nama": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 34",
-    "sumber_no_soal": "Jejaring Kerja Kasus 1",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Jejaring Kerja Kasus 1"
   },
   {
     "id": 75,
@@ -4205,6 +2907,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Manajemen Hubungan Kerja: Rekan yang tertinggal harus dirangkul melalui pendekatan asertif empatik (Poin 5) untuk mendiagnosis kendala, memberi pendampingan teknis, dan mengawal akuntabilitas bersama. [Pengayaan Materi: Indikator Jejaring Kerja (BerAKHLAK Kolaboratif): mampu membangun kemitraan, berbagi informasi, bersinergi lintas unit, dan menjaga komunikasi efektif.]",
     "analisis_opsi": {
       "A": "Poin 5: Konstruktif, mengedepankan komunikasi empatik, solutif terhadap kendala kerja, dan menjaga keutuhan kinerja kelompok.",
@@ -4214,22 +2917,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Bagus mengedepankan musyawarah tim, namun pendekatan personal terlebih dahulu dapat menghindari rekan tersebut merasa dihakimi di depan umum."
     },
     "tips": "Menghadapi Rekan Kerja Pasif: Dekati personal empatik -> Cari akar hambatan -> Dampingi solusinya secara terukur. Trik TKP: Pilih opsi yang menunjukkan inisiatif berkolaborasi, terbuka terhadap masukan, dan menjaga hubungan baik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf (Hal. 35)",
     "sumber_nama": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 35",
-    "sumber_no_soal": "Jejaring Kerja Kasus 2",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Jejaring Kerja Kasus 2"
   },
   {
     "id": 76,
@@ -4252,6 +2943,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Berbagi Pengetahuan (Knowledge Sharing): Dalam jejaring organisasi pembelajar (learning organization), ilmu dari pelatihan kedinasan harus ditransformasikan menjadi modal keahlian kolektif tim (Poin 5). [Pengayaan Materi: Indikator Jejaring Kerja (BerAKHLAK Kolaboratif): mampu membangun kemitraan, berbagi informasi, bersinergi lintas unit, dan menjaga komunikasi efektif.]",
     "analisis_opsi": {
       "A": "Poin 4: Sangat bermanfaat dan praktis, dan akan lebih berdampak jika disertai sesi bimbingan praktik langsung.",
@@ -4261,22 +2953,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Arogan, toksik, merusak keharmonisan, dan mencederai etos kemitraan jejaring aparatur."
     },
     "tips": "Knowledge Sharing: Inisiasi workshop/mentoring internal untuk mengangkat kompetensi seluruh rekan satu tim. Trik TKP: Pilih opsi yang menunjukkan inisiatif berkolaborasi, terbuka terhadap masukan, dan menjaga hubungan baik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf (Hal. 36)",
     "sumber_nama": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 36",
-    "sumber_no_soal": "Jejaring Kerja Kasus 3",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Jejaring Kerja Kasus 3"
   },
   {
     "id": 77,
@@ -4299,6 +2979,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Membina Jejaring Eksternal: Kemitraan strategis pemerintah dengan sektor swasta/komunitas bertumpu pada komunikasi setara, transparansi, rasa saling percaya, dan solusi saling menguntungkan (Poin 5). [Pengayaan Materi: Indikator Jejaring Kerja (BerAKHLAK Kolaboratif): mampu membangun kemitraan, berbagi informasi, bersinergi lintas unit, dan menjaga komunikasi efektif.]",
     "analisis_opsi": {
       "A": "Poin 3: Cukup tertib prosedur, namun kurang proaktif merawat hubungan kemitraan yang dinamis dan berakar.",
@@ -4308,22 +2989,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Arogansi birokrasi sepihak yang membuat mitra eksternal enggan berkolaborasi secara berkelanjutan."
     },
     "tips": "Jejaring Eksternal: Dengarkan aspirasi mitra + Rumuskan win-win solution + Jaga hubungan silaturahmi berkala. Trik TKP: Pilih opsi yang menunjukkan inisiatif berkolaborasi, terbuka terhadap masukan, dan menjaga hubungan baik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf (Hal. 37)",
     "sumber_nama": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 37",
-    "sumber_no_soal": "Jejaring Kerja Kasus 4",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Jejaring Kerja Kasus 4"
   },
   {
     "id": 78,
@@ -4346,6 +3015,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Mediasi dan Penjaga Harmoni: Aparatur yang memiliki kematangan jejaring kerja mampu menjadi jembatan penghubung (bridge builder) saat terjadi friksi antar-unit kerja (Poin 5). [Pengayaan Materi: Indikator Jejaring Kerja (BerAKHLAK Kolaboratif): mampu membangun kemitraan, berbagi informasi, bersinergi lintas unit, dan menjaga komunikasi efektif.]",
     "analisis_opsi": {
       "A": "Poin 4: Tepat melalui jalur struktural pimpinan, inisiatif memfasilitasi duduk bersama teknis di awal juga sangat membantu.",
@@ -4355,22 +3025,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Sangat destruktif, merusak keutuhan institusi, dan mencerminkan karakter aparatur yang berbahaya."
     },
     "tips": "Konflik Antar-Divisi: Jadilah penengah konstruktif (jembatan komunikasi) yang mengurai sumbatan proses bisnis. Trik TKP: Pilih opsi yang menunjukkan inisiatif berkolaborasi, terbuka terhadap masukan, dan menjaga hubungan baik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf (Hal. 38)",
     "sumber_nama": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 38",
-    "sumber_no_soal": "Jejaring Kerja Kasus 5",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Jejaring Kerja Kasus 5"
   },
   {
     "id": 79,
@@ -4393,6 +3051,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Jejaring Sosial Komunitas: Menembus keengganan partisipasi warga membutuhkan kemitraan erat dengan tokoh kunci lokal (opinion leaders: tokoh agama, adat, PKK) (Poin 5) yang disegani masyarakat. [Pengayaan Materi: Indikator Jejaring Kerja (BerAKHLAK Kolaboratif): mampu membangun kemitraan, berbagi informasi, bersinergi lintas unit, dan menjaga komunikasi efektif.]",
     "analisis_opsi": {
       "A": "Poin 3: Memanfaatkan jejaring lintas instansi, namun pendekatan persuasif tokoh masyarakat lebih mengena dibanding pendekatan formal keamanan.",
@@ -4402,22 +3061,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Sangat bijaksana, memanfaatkan jejaring tokoh kunci lokal, persuasif, menghormati kearifan lokal, dan menjamin keberlanjutan program."
     },
     "tips": "Jejaring Warga: Gandeng Tokoh Kunci (Opinion Leader) lokal agar warga bergerak sukarela dan percaya program negara. Trik TKP: Pilih opsi yang menunjukkan inisiatif berkolaborasi, terbuka terhadap masukan, dan menjaga hubungan baik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf (Hal. 39)",
     "sumber_nama": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 39",
-    "sumber_no_soal": "Jejaring Kerja Kasus 6",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Jejaring Kerja Kasus 6"
   },
   {
     "id": 80,
@@ -4440,6 +3087,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kepemimpinan Tim dan Rekognisi Jejaring: Merawat jejaring tim kerja membutuhkan kerendahan hati dan pengakuan tulus (recognition) atas kontribusi setiap individu (Poin 5) demi soliditas organisasi berkelanjutan. [Pengayaan Materi: Indikator Jejaring Kerja (BerAKHLAK Kolaboratif): mampu membangun kemitraan, berbagi informasi, bersinergi lintas unit, dan menjaga komunikasi efektif.]",
     "analisis_opsi": {
       "A": "Poin 5: Kepemimpinan teladan, menghargai kerja sama tim, adil membagi pengakuan, dan memperkokoh rasa kepemilikan bersama.",
@@ -4449,22 +3097,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Cukup baik mengapresiasi secara informal, namun pengakuan publik atas kerja keras anggota tim tetap krusial."
     },
     "tips": "Pengakuan Tim: Saat berhasil, berikan kredit kepada SELURUH TIM. Jangan pernah mengklaim kemenangan kerja kelompok sebagai milik pribadi. Trik TKP: Pilih opsi yang menunjukkan inisiatif berkolaborasi, terbuka terhadap masukan, dan menjaga hubungan baik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf (Hal. 40)",
     "sumber_nama": "Modul Core Values ASN BerAKHLAK (Harmonis & Kolaboratif) LAN RI | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf & TO 1 CPNS TKP 2023.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 40",
-    "sumber_no_soal": "Jejaring Kerja Kasus 7",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Jejaring Kerja Kasus 7"
   },
   {
     "id": 81,
@@ -4487,6 +3123,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kepekaan Sosial Budaya: Menghormati simbol adat secara khidmat sembari mengomunikasikan batasan kesehatan pribadi secara santun (Poin 5) mencerminkan kematangan sosiokultural aparatur. [Pengayaan Materi: Indikator Sosial Budaya (BerAKHLAK Harmonis): menghargai keberagaman suku/agama/budaya, toleran, empati, dan mampu beradaptasi di lingkungan multikultural.]",
     "analisis_opsi": {
       "A": "Poin 1: Sangat tidak beradab, melecehkan warisan leluhur warga lokal, dan memicu ketegangan sosial yang berbahaya.",
@@ -4496,22 +3133,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Berupaya berkompromi menghargai adat semampunya dengan tetap menjaga kenyamanan tubuh."
     },
     "tips": "Adaptasi Adat Daerah: Hormati simbol tradisi + Terima penuh kesantunan + Jelaskan kendala fisik secara tulus. Trik TKP: Pilih opsi yang paling inklusif, menghormati perbedaan tanpa menghakimi, dan menjaga keharmonisan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017 (Hal. 26)",
     "sumber_nama": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 26",
-    "sumber_no_soal": "Sosial Budaya Kasus 1",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Sosial Budaya Kasus 1"
   },
   {
     "id": 82,
@@ -4534,6 +3159,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kerukunan dan Toleransi Beragama: Kerukunan hidup beragama diwujudkan melalui aksi empati nyata, seperti bersedia bertukar jadwal piket (Poin 5) agar rekan dapat beribadah hari raya dengan tenang. [Pengayaan Materi: Indikator Sosial Budaya (BerAKHLAK Harmonis): menghargai keberagaman suku/agama/budaya, toleran, empati, dan mampu beradaptasi di lingkungan multikultural.]",
     "analisis_opsi": {
       "A": "Poin 4: Sangat suportif meringankan beban kerja rekan demi ketenangan hari raya mereka.",
@@ -4543,22 +3169,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Intoleransi ekstrem, melanggar konstitusi kebebasan beragama, dan merusak kerukunan tempat kerja."
     },
     "tips": "Toleransi Aktif di Kantor: Berikan ucapan tulus + Bersedia gantikan jadwal piket secara adil bergantian. Trik TKP: Pilih opsi yang paling inklusif, menghormati perbedaan tanpa menghakimi, dan menjaga keharmonisan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017 (Hal. 27)",
     "sumber_nama": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 27",
-    "sumber_no_soal": "Sosial Budaya Kasus 2",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Sosial Budaya Kasus 2"
   },
   {
     "id": 83,
@@ -4581,6 +3195,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Ketegasan Menjaga Harmoni Sosial: Lelucon rasis/SARA merusak keharmonisan majemuk. Menegur santun-tegas, menghentikan candaan SARA, dan merangkul pihak yang tersinggung (Poin 5) adalah sikap terbaik. [Pengayaan Materi: Indikator Sosial Budaya (BerAKHLAK Harmonis): menghargai keberagaman suku/agama/budaya, toleran, empati, dan mampu beradaptasi di lingkungan multikultural.]",
     "analisis_opsi": {
       "A": "Poin 3: Menjaga sikap pribadi tidak ikut bersalah, namun pasif membiarkan diskriminasi verbal terjadi.",
@@ -4590,22 +3205,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Kompromistis yang keliru terhadap tindakan yang mencederai nilai Bhinneka Tunggal Ika."
     },
     "tips": "Candaan SARA: Jangan ikut tertawa! Tegur santun bahwa SARA bukan bahan lelucon + Rangkul rekan yang terluka. Trik TKP: Pilih opsi yang paling inklusif, menghormati perbedaan tanpa menghakimi, dan menjaga keharmonisan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017 (Hal. 28)",
     "sumber_nama": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 28",
-    "sumber_no_soal": "Sosial Budaya Kasus 3",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Sosial Budaya Kasus 3"
   },
   {
     "id": 84,
@@ -4628,6 +3231,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Perekat Kebhinekaan: Dialek daerah adalah kekayaan bangsa. ASN berperan sebagai jembatan inklusif (Poin 5) yang menghapus prasangka dan membangun pergaulan harmonis. [Pengayaan Materi: Indikator Sosial Budaya (BerAKHLAK Harmonis): menghargai keberagaman suku/agama/budaya, toleran, empati, dan mampu beradaptasi di lingkungan multikultural.]",
     "analisis_opsi": {
       "A": "Poin 4: Sangat ramah dan suportif membantu adaptasi rekan baru, akan lebih kuat jika aktif mencairkan staf lokal juga.",
@@ -4637,22 +3241,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Sangat inklusif, mengedukasi rekan mengenai keragaman budaya nusantara, proaktif menyatukan lingkungan kerja majemuk."
     },
     "tips": "Perbedaan Logat/Budaya: Sambut dengan hangat + Jadilah jembatan yang menjelaskan keragaman budaya nusantara. Trik TKP: Pilih opsi yang paling inklusif, menghormati perbedaan tanpa menghakimi, dan menjaga keharmonisan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017 (Hal. 29)",
     "sumber_nama": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 29",
-    "sumber_no_soal": "Sosial Budaya Kasus 4",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Sosial Budaya Kasus 4"
   },
   {
     "id": 85,
@@ -4675,6 +3267,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Penghormatan Kearifan Lokal (Local Wisdom): Menjalankan tugas sensus di wilayah adat menuntut fleksibilitas menghormati tata nilai setempat dan bermusyawarah dengan pemangku lokal (Poin 5). [Pengayaan Materi: Indikator Sosial Budaya (BerAKHLAK Harmonis): menghargai keberagaman suku/agama/budaya, toleran, empati, dan mampu beradaptasi di lingkungan multikultural.]",
     "analisis_opsi": {
       "A": "Poin 5: Menghargai kearifan lokal, solutif menggandeng tokoh setempat, berintegritas menjaga keaslian data, dan beradab.",
@@ -4684,22 +3277,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Kurang menghormati kenyamanan warga dan berisiko melanggar batas etika adat yang berlaku."
     },
     "tips": "Masyarakat Adat: Hormati norma tabu/adat + Gandeng kader perempuan/tetua desa + Sesuaikan jadwal kunjungan. Trik TKP: Pilih opsi yang paling inklusif, menghormati perbedaan tanpa menghakimi, dan menjaga keharmonisan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017 (Hal. 30)",
     "sumber_nama": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 30",
-    "sumber_no_soal": "Sosial Budaya Kasus 5",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Sosial Budaya Kasus 5"
   },
   {
     "id": 86,
@@ -4722,6 +3303,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kebanggaan Budaya Nasional: ASN adalah teladan pelestarian budaya. Memakai busana adat nusantara dengan bangga dan mengedukasi filosofinya (Poin 5) menguatkan rasa cinta tanah air. [Pengayaan Materi: Indikator Sosial Budaya (BerAKHLAK Harmonis): menghargai keberagaman suku/agama/budaya, toleran, empati, dan mampu beradaptasi di lingkungan multikultural.]",
     "analisis_opsi": {
       "A": "Poin 2: Mudah terbawa arus keengganan dan kurang memiliki kebanggaan terhadap identitas budaya bangsa.",
@@ -4731,22 +3313,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Solusi kompromi pribadi yang aman, namun kurang menangkap semangat pelestarian keragaman pakaian adat nusantara."
     },
     "tips": "Cinta Budaya Nasional: Tunjukkan rasa bangga berbusana tradisional nusantara dan ajak rekan mencintainya. Trik TKP: Pilih opsi yang paling inklusif, menghormati perbedaan tanpa menghakimi, dan menjaga keharmonisan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017 (Hal. 31)",
     "sumber_nama": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 31",
-    "sumber_no_soal": "Sosial Budaya Kasus 6",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Sosial Budaya Kasus 6"
   },
   {
     "id": 87,
@@ -4769,6 +3339,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Perekat Bangsa di Masyarakat: ASN adalah agen perdamaian (peace builder) di ruang publik. Mengedepankan instrumen dialog FKUB dan konstitusi (Poin 5) menjaga harmoni masyarakat majemuk. [Pengayaan Materi: Indikator Sosial Budaya (BerAKHLAK Harmonis): menghargai keberagaman suku/agama/budaya, toleran, empati, dan mampu beradaptasi di lingkungan multikultural.]",
     "analisis_opsi": {
       "A": "Poin 1: Melanggar sumpah ASN, bertentangan dengan Pasal 29 UUD 1945, dan mencederai nilai moderasi beragama.",
@@ -4778,22 +3349,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Berani menyuarakan perdamaian di forum warga, akan semakin kokoh bila dikolaborasikan bersama FKUB."
     },
     "tips": "Isu Pendirian Rumah Ibadah: Gandeng FKUB & RT/RW + Edukasi hak konstitusional beribadah + Utamakan musyawarah damai. Trik TKP: Pilih opsi yang paling inklusif, menghormati perbedaan tanpa menghakimi, dan menjaga keharmonisan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017 (Hal. 32)",
     "sumber_nama": "PermenPAN-RB No. 38 Tahun 2017 tentang Standar Kompetensi Sosio-Kultural ASN | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf & PermenPAN-RB No. 38/2017",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 32",
-    "sumber_no_soal": "Sosial Budaya Kasus 7",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Sosial Budaya Kasus 7"
   },
   {
     "id": 88,
@@ -4816,6 +3375,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pendampingan Digital (Digital Coaching): Transformasi digital birokrasi membutuhkan kesabaran membimbing rekan senior secara bertahap (Poin 5) agar mandiri dan tidak ada yang tertinggal. [Pengayaan Materi: Indikator TIK: adaptif terhadap teknologi baru, menjaga keamanan data/siber ASN, serta memanfaatkan sistem digital untuk efisiensi kerja.]",
     "analisis_opsi": {
       "A": "Poin 4: Sangat proaktif menyediakan materi edukasi mandiri yang memudahkan proses belajar digital.",
@@ -4825,22 +3385,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Mencederai agenda transformasi digital SPBE dan merusak relasi harmonis antargenerasi di kantor."
     },
     "tips": "Transformasi Digital: Dampingi dengan sabar + Tunjukkan cara praktisnya hingga mandiri. Trik TKP: Pilih opsi yang mau belajar teknologi baru dengan cepat dan menjaga kerahasiaan data instansi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE) (Hal. 28)",
     "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE)",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 28",
-    "sumber_no_soal": "TIK Kasus 1",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TIK Kasus 1"
   },
   {
     "id": 89,
@@ -4863,6 +3411,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Keamanan Data & Etika TIK: Data pribadi warga negara dilindungi oleh UU No. 27/2022. Menolak secara tegas godaan materi dan menjaga kerahasiaan data publik (Poin 5) adalah kewajiban mutlak. [Pengayaan Materi: Indikator TIK: adaptif terhadap teknologi baru, menjaga keamanan data/siber ASN, serta memanfaatkan sistem digital untuk efisiensi kerja.]",
     "analisis_opsi": {
       "A": "Poin 3: Menolak karena takut audit, bukan berakar murni dari kesadaran hukum pelindungan data pribadi.",
@@ -4872,22 +3421,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Sangat berintegritas, taat hukum UU PDP, tegas melindungi privasi warga, dan tidak tergoda nepotisme/uang komisi."
     },
     "tips": "Privasi Data TIK: Data warga amanah negara. Tolak tegas jual-beli data pribadi tanpa kompromi! Trik TKP: Pilih opsi yang mau belajar teknologi baru dengan cepat dan menjaga kerahasiaan data instansi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE) (Hal. 29)",
     "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE)",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 29",
-    "sumber_no_soal": "TIK Kasus 2",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TIK Kasus 2"
   },
   {
     "id": 90,
@@ -4910,6 +3447,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Ketangkasan TIK (Digital Agility): Menghadapi putusnya jaringan internet mendadak menuntut daya juang cepat (troubleshooting) mencari koneksi alternatif yang aman (Poin 5) demi menyelamatkan tenggat pelaporan negara. [Pengayaan Materi: Indikator TIK: adaptif terhadap teknologi baru, menjaga keamanan data/siber ASN, serta memanfaatkan sistem digital untuk efisiensi kerja.]",
     "analisis_opsi": {
       "A": "Poin 5: Sangat gesit, berinisiatif tinggi mencari jaringan alternatif, bertanggung jawab penuh, dan menuntaskan tugas sebelum tenggat.",
@@ -4919,22 +3457,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Tidak berdaya juang, melempar tanggung jawab, dan mengakibatkan sanksi administrasi keterlambatan bagi pemda."
     },
     "tips": "Internet Mati Jelang Deadline: Aktifkan tethering hotspot aman / cari kantor terdekat + Tuntaskan upload segera. Trik TKP: Pilih opsi yang mau belajar teknologi baru dengan cepat dan menjaga kerahasiaan data instansi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE) (Hal. 30)",
     "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE)",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 30",
-    "sumber_no_soal": "TIK Kasus 3",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TIK Kasus 3"
   },
   {
     "id": 91,
@@ -4957,6 +3483,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pemanfaatan Teknologi Terkini: AI harus dimanfaatkan sebagai pengungkit efisiensi (tools of efficiency) namun tetap dikontrol ketat melalui verifikasi manual (human in the loop) dan perlindungan data rahasia (Poin 5). [Pengayaan Materi: Indikator TIK: adaptif terhadap teknologi baru, menjaga keamanan data/siber ASN, serta memanfaatkan sistem digital untuk efisiensi kerja.]",
     "analisis_opsi": {
       "A": "Poin 3: Memanfaatkan teknologi secara instan namun kurang memiliki kesadaran mitigasi kebocoran informasi.",
@@ -4966,22 +3493,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Resistensi fobia teknologi yang menghambat efisiensi birokrasi modern."
     },
     "tips": "AI di Pemerintahan: Gunakan AI untuk riset cepat + Verifikasi kebenaran faktual secara manual + Jaga kerahasiaan berkas. Trik TKP: Pilih opsi yang mau belajar teknologi baru dengan cepat dan menjaga kerahasiaan data instansi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE) (Hal. 31)",
     "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE)",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 31",
-    "sumber_no_soal": "TIK Kasus 4",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TIK Kasus 4"
   },
   {
     "id": 92,
@@ -5004,6 +3519,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Pemanfaatan Generative AI di lingkungan ASN harus mengedepankan prinsip verifikasi faktual (mencegah halusinasi AI pada pasal/data), menjaga kerahasiaan data negara, serta akuntabilitas penuh pegawai. [Pengayaan Materi: Sesuai KepmenPAN-RB No. 674 Tahun 2026, TIK mencakup Adaptasi terhadap Perkembangan TIK termasuk etika Generative AI.]",
     "analisis_opsi": {
       "A": "Poin 2: Berisiko tinggi memuat halusinasi/kesalahan fakta AI.",
@@ -5013,22 +3529,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Kurang bertanggung jawab atas tugas sendiri."
     },
     "tips": "Etika Generative AI ASN: Gunakan untuk efisiensi, WAJIB verifikasi fakta/hukum, DILARANG input data rahasia instansi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE) (Hal. 32)",
     "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE)",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 32",
-    "sumber_no_soal": "TIK Kasus 5",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TIK Kasus 5"
   },
   {
     "id": 93,
@@ -5051,6 +3555,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "ASN wajib menjaga keamanan informasi dan data sensitif instansi saat memanfaatkan layanan Generative AI publik, serta saling mengingatkan rekan kerja dengan etika kolaboratif. [Pengayaan Materi: Adaptasi TIK & Keamanan Siber ASN.]",
     "analisis_opsi": {
       "A": "Poin 1: Ikut membocorkan data sensitif instansi.",
@@ -5060,22 +3565,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Tidak tepat membawa masalah internal ke media sosial."
     },
     "tips": "Jaga kerahasiaan data sensitif/PII sebelum memasukkan prompt ke AI publik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE) (Hal. 33)",
     "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE)",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 33",
-    "sumber_no_soal": "TIK Kasus 6",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TIK Kasus 6"
   },
   {
     "id": 94,
@@ -5098,6 +3591,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "ASN yang adaptif terhadap perkembangan TIK mampu merangkul rekan kerja lintas generasi, meluruskan persepsi tentang Generative AI sebagai alat bantu (human-in-the-loop), dan mendorong pembelajaran kolaboratif. [Pengayaan Materi: KepmenPAN-RB No. 674 Tahun 2026.]",
     "analisis_opsi": {
       "A": "Poin 1: Tidak empati dan merusak lingkungan kerja harmonis.",
@@ -5107,22 +3601,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Diskriminatif terhadap pegawai senior."
     },
     "tips": "Posisikan AI sebagai alat bantu (co-pilot) di bawah kendali integritas ASN.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE) (Hal. 34)",
     "sumber_nama": "Perpres No. 95 Tahun 2018 tentang SPBE & Framework Keamanan BSSN | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf & Perpres No. 95/2018 (SPBE)",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 34",
-    "sumber_no_soal": "TIK Kasus 7",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TIK Kasus 7"
   },
   {
     "id": 95,
@@ -5145,6 +3627,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Komitmen pada Tugas Negara (Commitment to Duty): Aparatur dituntut mendahulukan kepentingan bangsa dan negara yang krusial sembari mengomunikasikan urusan keluarga secara dewasa (Poin 5). [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 5: Dewasa, bertanggung jawab, mampu mengomunikasikan kendala pribadi, dan menuntaskan amanah dinas dengan kualitas prima.",
@@ -5154,22 +3637,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Menghindari tanggung jawab tugas negara yang bersifat kritis dan mendesak."
     },
     "tips": "Tugas Darurat Negara: Komunikasikan santun ke keluarga + Tuntaskan amanah dinas darurat dengan kualitas prima. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 25)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 25",
-    "sumber_no_soal": "Profesionalisme Kasus 1",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 1"
   },
   {
     "id": 96,
@@ -5192,6 +3663,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Ketahanan Emosi & Resiliensi Kerja: Profesionalitas sejati tercermin saat menerima umpan balik kritis secara objektif (fokus pada substansi perbaikan bukan nada emosi) (Poin 5). [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 4: Profesional, berkepala dingin, dan cekatan menindaklanjuti arahan teknis perbaikan kerja.",
@@ -5201,22 +3673,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Emosional, tidak memiliki kematangan karakter, dan merusak etika tata krama birokrasi pemerintahan."
     },
     "tips": "Menghadapi Kritik Pedas: Pisahkan emosi dari substansi -> Fokus pada koreksi data/ketelitian -> Terus bertumbuh makin unggul. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 26)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 26",
-    "sumber_no_soal": "Profesionalisme Kasus 2",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 2"
   },
   {
     "id": 97,
@@ -5239,6 +3699,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Batasan Kepatuhan Hierarki (Lawful Obedience): Kepatuhan bawahan dibatasi oleh koridor hukum. Menolak manipulasi anggaran secara santun, tegas, dan memberi solusi sah (Poin 5) adalah benteng integritas ASN. [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 3: Menghindari perbuatan salah, namun bersikap pasif dan tidak berani meluruskan penyimpangan tata kelola.",
@@ -5248,22 +3709,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Kepatuhan bersyarat yang tetap terlibat dalam perbuatan melawan hukum administratif perbendaharaan negara."
     },
     "tips": "Perintah Menyimpang: TOLAK DENGAN TEGAS & SANTUN + Jelaskan risiko hukum BPK + Berikan alternatif yang sah. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 27)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 27",
-    "sumber_no_soal": "Profesionalisme Kasus 3",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 3"
   },
   {
     "id": 98,
@@ -5286,6 +3735,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas Mandiri (Self-Integrity): Bekerja dengan mutu tertinggi tanpa pengawasan atasan (Poin 5) memastikan uang rakyat pada proyek infrastruktur diawasi secara jujur dan akuntabel. [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 2: Malas, tidak bertanggung jawab, dan mengabaikan mandat audit pengawasan anggaran fisik negara.",
@@ -5295,22 +3745,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Melaksanakan sebagian tugas, namun kurang memiliki ketahanan fisik dan dedikasi pengawasan menyeluruh."
     },
     "tips": "Kerja Tanpa Pengawasan: Disiplin mandiri + Turun ke titik fisik lapangan + Sajikan data objektif apa adanya. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 28)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 28",
-    "sumber_no_soal": "Profesionalisme Kasus 4",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 4"
   },
   {
     "id": 99,
@@ -5333,6 +3771,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Manajemen Waktu dan Prioritas: Menghadapi multi-tasking menuntut pemilahan matriks urgensi dan signifikansi (Eisenhower Matrix) (Poin 5) agar seluruh output strategis selesai prima. [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 1: Tidak profesional, bermental rapuh, dan mengabaikan tanggung jawab pelayanan organisasi.",
@@ -5342,22 +3781,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Sangat terencana, menerapkan metodologi manajemen waktu yang teruji, fokus pada prioritas kritis, dan efektif."
     },
     "tips": "Beban Kerja Menumpuk: Petakan Prioritas (Penting & Mendesak) -> Delegasikan yang bisa didelegasikan -> Tuntaskan bertahap. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 29)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 29",
-    "sumber_no_soal": "Profesionalisme Kasus 5",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 5"
   },
   {
     "id": 100,
@@ -5380,6 +3807,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Akuntabilitas Kesalahan Kerja: Keberanian mengakui kekeliruan teknis diri sendiri secara jujur, transparan, dan segera memproses pengembalian ke kas negara (Poin 5) mencerminkan integritas tertinggi. [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 5: Berintegritas tinggi, berani bertanggung jawab, jujur, transparan, dan segera memulihkan ketertiban keuangan negara.",
@@ -5389,22 +3817,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Persekongkolan korupsi penggelapan uang negara yang merupakan tindak pidana berat."
     },
     "tips": "Salah Input/Eror Sendiri: AKUI JUJUR SEGERA + Lapor atasan + Proses pengembalian ke kas negara secara tertib. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 30)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 30",
-    "sumber_no_soal": "Profesionalisme Kasus 6",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 6"
   },
   {
     "id": 101,
@@ -5427,6 +3843,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pembelajar Berkelanjutan (Continuous Learning): Standar profesionalitas ASN mewajibkan kemauan mengasah kompetensi baru (upskilling) keluar dari zona nyaman demi kontribusi bangsa (Poin 5). [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 3: Ada kemauan mencoba, namun kurang memiliki komitmen persiapan yang matang dan disiplin.",
@@ -5436,22 +3853,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Terjebak dalam zona nyaman (complacency) yang membuat peningkatan kompetensi karier mandek."
     },
     "tips": "Peluang Upskilling Sertifikasi: Ambil tantangan + Disiplin belajar mandiri + Dedikasikan ilmu bagi perbaikan institusi. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 31)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 31",
-    "sumber_no_soal": "Profesionalisme Kasus 7",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 7"
   },
   {
     "id": 102,
@@ -5474,6 +3879,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Akuntabilitas Pengadaan Barang/Jasa: Menjawab sanggahan tender wajib berpijak pada data dokumen evaluasi faktual dan regulasi hukum pengadaan tanpa terpancing emosi intimidasi (Poin 5). [Pengayaan Materi: Indikator Profesionalisme (BerAKHLAK Akuntabel & Kompeten): bekerja sesuai target, disiplin, berintegritas, dan mengutamakan kepentingan dinas di atas kepentingan pribadi.]",
     "analisis_opsi": {
       "A": "Poin 4: Sangat cermat dan melindungi institusi dari celah sengketa hukum di masa depan.",
@@ -5483,22 +3889,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Emosional, tidak profesional, dan merendahkan standar etika pejabat pengadaan barang jasa pemerintah."
     },
     "tips": "Menghadapi Sanggahan Tender: Jawab berbasis DOKUMEN FAKTA & REGULASI secara lugas, transparan, dan tenang. Trik TKP: Pilih opsi yang menunjukkan tanggung jawab penuh terhadap tugas dan tidak menunda pekerjaan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021 (Hal. 32)",
     "sumber_nama": "Peraturan Pemerintah No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf & PP No. 94/2021",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 32",
-    "sumber_no_soal": "Profesionalisme Kasus 8",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Profesionalisme Kasus 8"
   },
   {
     "id": 103,
@@ -5521,6 +3915,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Ketegasan Menolak Paham Anti-Pancasila: ASN bersumpah setia kepada NKRI dan Pancasila. Menegur tegas konten radikal, mendokumentasikan bukti, dan melapor ke inspektorat (Poin 5) adalah kewajiban konstitusional mutlak. [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 3: Berniat menasihati rekan, namun penentangan terbuka terhadap dasar negara membutuhkan tindakan tegas pelaporan resmi.",
@@ -5530,22 +3925,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Apatis dan membiarkan bibit propaganda anti-Pancasila menyebar leluasa di internal aparatur sipil negara."
     },
     "tips": "Anti-Radikalisme: Jangan kompromi! TEGUR TEGAS + SIMPAN BUKTI SCREENSHOT + LAPOR INSPEKTORAT. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 18)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 18",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 1",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 1"
   },
   {
     "id": 104,
@@ -5568,6 +3951,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kewaspadaan Dini terhadap Ekstremisme: Menghadapi indoktrinasi kekerasan dan penentangan simbol negara membutuhkan kewaspadaan taktis: keluar dengan tenang dan melapor aparat berwenang (Poin 5). [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 2: Tindakan nekat tanpa perhitungan taktis yang dapat membahayakan keselamatan fisik jiwa Anda di sarang kelompok radikal.",
@@ -5577,22 +3961,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Memiliki kewaspadaan tinggi, tegas menolak doktrin ekstremis, mengutamakan keselamatan, dan proaktif melaporkan kepada aparat berwenang."
     },
     "tips": "Kajian Ekstremis Kekerasan: Tinggalkan lokasi dengan tenang & waspada + Tolak doktrinnya + Laporkan segera ke aparat keamanan. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 19)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 19",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 2",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 2"
   },
   {
     "id": 105,
@@ -5615,6 +3987,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kontra-Radikalisasi Pemuda: Menangkal radikalisme pemuda memerlukan pendekatan lunak (soft power) berupa ruang dialog inklusif, literasi kritis, dan karya sosial lintas perbedaan (Poin 5). [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 5: Sangat edukatif, preventif, membangun ketahanan generasi muda melalui program sosial positif dan moderasi beragama.",
@@ -5624,22 +3997,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Langkah edukasi preventif yang sangat baik dan terarah untuk membuka cakrawala berpikir pemuda."
     },
     "tips": "Mencegah Radikalisme Pemuda: Buka ruang dialog inklusif + Perkuat literasi kritis + Berdayakan dalam kegiatan sosial positif. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 20)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 20",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 3",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 3"
   },
   {
     "id": 106,
@@ -5662,6 +4023,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Deteksi Dini & Pendampingan Preventif: Gejala penarikan diri sosial dan penolakan konsensus negara direspons melalui pendekatan empatik antarrekan dan konseling kepegawaian (Poin 5). [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 4: Pendekatan antarpribadi yang sangat baik untuk mencairkan isolasi diri rekan kerja.",
@@ -5671,22 +4033,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Fitnah keji, merusak nama baik, menimbulkan histeria ketakutan di kantor, dan melanggar etika ASN."
     },
     "tips": "Deteksi Perubahan Perilaku: Rangkul empatik personal -> Jangan kucilkan -> Libatkan konselor/atasan untuk pendampingan. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 21)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 21",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 4",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 4"
   },
   {
     "id": 107,
@@ -5709,6 +4059,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Komitmen Kebangsaan ASN: Menjadi teladan disiplin hadir dan memotivasi rekan kerja mengikuti pembinaan ideologi negara (Poin 5) mencerminkan integritas moral aparatur sejati. [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 3: Patuh secara administratif, namun motivasi internal penguatan nilai kebangsaan masih bersifat pasif komersial.",
@@ -5718,22 +4069,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Ketidakjujuran disiplin aparatur negara yang mencoreng integritas moral pribadi."
     },
     "tips": "Wawasan Kebangsaan: Jadilah teladan kehadiran + Sadari pentingnya pembinaan ideologi Pancasila bagi keutuhan negara. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 22)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 22",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 5",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 5"
   },
   {
     "id": 108,
@@ -5756,6 +4095,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Respons Cepat Menangkal Terorisme Siber: Melaporkan temuan instruksi senjata dan rekrutmen milisi terorisme ke kanal resmi AduanKonten dan Polri (Poin 5) memutus rantai radikalisasi publik. [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 4: Langkah pelaporan fisik yang cepat dan bertanggung jawab kepada pihak berwajib.",
@@ -5765,22 +4105,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Kecerobohan fatal yang menyebarluaskan materi terorisme terlarang dan dapat dijerat pasal pidana UU Terorisme."
     },
     "tips": "Konten Terorisme/Bom Online: JANGAN DISEBARKAN! Laporkan URL ke Aduan Konten Komdigi & Bareskrim Polri. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 23)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 23",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 6",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 6"
   },
   {
     "id": 109,
@@ -5803,6 +4131,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Penolakan Vigilantisme & Intoleransi: Penegakan hukum adalah wewenang mutlak negara. Menolak bantuan bersyarat sweeping ormas secara tegas (Poin 5) mempertahankan supremasi hukum Pancasila. [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 3: Kompromistis yang keliru dan menimbulkan potensi konflik serta pemerasan lanjutan dari pihak ormas.",
@@ -5812,22 +4141,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Tegas menjaga supremasi hukum, menolak vigilantisme ormas intoleran, dan melindungi hak rasa aman warga negara."
     },
     "tips": "Sweeping/Main Hakim Sendiri Ormas: TOLAK TEGAS! Tindakan sweeping ilegal dan bertentangan dengan hukum negara. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 24)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 24",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 7",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 7"
   },
   {
     "id": 110,
@@ -5850,6 +4167,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Komitmen Kesetiaan Mutlak kepada NKRI: Puncak kompetensi moral SKD CASN adalah loyalitas paripurna kepada Pancasila, UUD 1945, NKRI, dan Pemerintah yang sah, diwujudkan melalui dedikasi melayani rakyat (Poin 5). [Pengayaan Materi: Indikator Anti-Radikalisme (BerAKHLAK Loyal): setia kepada Pancasila, UUD 1945, NKRI, menolak intoleransi/ekstremisme, dan aktif melaporkan indikasi radikalisme.]",
     "analisis_opsi": {
       "A": "Poin 2: Berorientasi pada zona aman pribadi tanpa memiliki cita-cita dedikasi pengabdian bangsa yang luhur.",
@@ -5859,22 +4177,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Tertib kedinasan, namun filosofi pengabdian aparatur negara melampaui sekadar kepatuhan administratif rutin."
     },
     "tips": "Filosofi Tertinggi ASN: LOYALITAS MUTLAK PADA PANCASILA, UUD 1945, NKRI & PELAYANAN TULUS UNTUK RAKYAT INDONESIA. Trik TKP: Pilih opsi yang tegas menolak paham radikal/intoleran dengan pendekatan edukatif, dialogis, dan sesuai prosedur.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri (Hal. 25)",
     "sumber_nama": "SKB 11 Menteri/Lembaga Penanganan Radikalisme ASN & UU No. 5 Tahun 2018 | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf & SKB 11 Menteri",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 25",
-    "sumber_no_soal": "Anti-Radikalisme Kasus 8",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Anti-Radikalisme Kasus 8"
   },
   {
     "id": 111,
@@ -5897,6 +4203,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Mengutamakan musyawarah untuk mencapai mufakat dalam mengambil keputusan bersama, serta menghormati setiap pendapat yang berbeda dengan semangat kekeluargaan adalah inti dari Sila ke-4 Pancasila (TAP MPR No. I/MPR/2003). [Pengayaan Materi: Musyawarah mufakat merupakan ciri khas demokrasi Pancasila yang menghindari tirani mayoritas.]",
     "analisis_opsi": {
       "A": "Salah. Sila ke-1 berkaitan dengan nilai religius dan toleransi antarumat beragama.",
@@ -5906,21 +4213,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Sila ke-5 berkaitan dengan pemerataan kesejahteraan dan keadilan sosial."
     },
     "tips": "Kata kunci 'musyawarah', 'mufakat', 'dialog keputusan bersama' selalu merujuk pada Sila ke-4. [Referensi Modul: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Ketetapan MPR RI No. I/MPR/2003 & Modul Pancasila | Ref: bahan_soal2/MATERI TWK/Materi - Modul Pancasila.pdf",
     "sumber_url": "https://jdih.setneg.go.id/view/285",
     "sumber_halaman": "Hal. 20-22",
-    "sumber_no_soal": "TO 1 TWK 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 1 TWK 2023"
   },
   {
     "id": 112,
@@ -5943,6 +4239,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sesuai Pasal 24C ayat (1) UUD 1945, Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji UU terhadap UUD, memutus sengketa kewenangan lembaga negara, memutus pembubaran partai politik, dan memutus perselisihan hasil pemilu. [Pengayaan Materi: Putusan MK bersifat final and binding.]",
     "analisis_opsi": {
       "A": "Salah. MA berwenang menguji peraturan perundang-undangan di bawah UU terhadap UU.",
@@ -5952,21 +4249,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah. DPR memegang kekuasaan membentuk undang-undang (legislatif)."
     },
     "tips": "Bedakan: Uji UU terhadap UUD = MK; Uji peraturan di bawah UU terhadap UU = MA. [Referensi Modul: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "UUD 1945 Pasal 24C Ayat (1) | Ref: bahan_soal2/MATERI TWK/Materi - Hafalan UUD 1945 Amandemen.pdf",
     "sumber_url": "https://mkri.id/index.php?page=web.PeraturanUUD",
     "sumber_halaman": "Hal. 7-8",
-    "sumber_no_soal": "Pasal 24C Ayat (1)",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 24C Ayat (1)"
   },
   {
     "id": 113,
@@ -5989,6 +4275,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Menurut UU No. 23 Tahun 2019 tentang PSDN, keikutsertaan warga negara dalam bela negara salah satunya melalui pengabdian sesuai profesi. Bagi ASN, pengabdian profesi diwujudkan dengan bekerja profesional, melayani publik dengan prima, menjaga keamanan informasi/siber, dan melawan disinformasi. [Pengayaan Materi: Bela negara non-fisik sangat relevan dengan tantangan ancaman siber dan hoaks.]",
     "analisis_opsi": {
       "A": "Salah. Wajib militer bukan kewajiban rutin setiap akhir pekan bagi ASN.",
@@ -5998,21 +4285,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Sikap anti-teknologi menghambat modernisasi SPBE."
     },
     "tips": "Bela negara bagi ASN = pengabdian sesuai profesi + integritas + pelayanan publik prima. [Referensi Modul: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "UUD 1945 Pasal 27(3) & UU No. 23/2019 | Ref: bahan_soal2/MATERI TWK/MODUL BELA NEGARA.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/123512/uu-no-23-tahun-2019",
     "sumber_halaman": "Hal. 8-10",
-    "sumber_no_soal": "TO 2 TWK 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 2 TWK 2023"
   },
   {
     "id": 114,
@@ -6035,6 +4311,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Berdasarkan Pasal 12B dan 12C UU No. 20 Tahun 2001, setiap gratifikasi kepada pegawai negeri/penyelenggara negara yang berhubungan dengan jabatannya dianggap suap, kecuali penerima melaporkannya kepada KPK paling lambat 30 hari kerja terhitung sejak tanggal gratifikasi diterima. [Pengayaan Materi: Nilai integritas keberanian dan kejujuran menuntut penolakan tegas terhadap gratifikasi.]",
     "analisis_opsi": {
       "A": "Salah. Gratifikasi tetap dilarang meskipun diterima di rumah di luar jam kerja.",
@@ -6044,21 +4321,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Menunda pengembalian hingga tender selesai berpotensi menimbulkan konflik kepentingan."
     },
     "tips": "Angka sakti pelaporan gratifikasi ke KPK adalah 30 hari kerja. [Referensi Modul: bahan_soal2/MATERI TWK/Materi TWK Integritas.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "UU No. 20/2001 Pasal 12B-12C | Ref: bahan_soal2/MATERI TWK/Materi TWK Integritas.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/45145/uu-no-20-tahun-2001",
     "sumber_halaman": "Hal. 5-8",
-    "sumber_no_soal": "Pasal 12C",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Pasal 12C"
   },
   {
     "id": 115,
@@ -6081,6 +4347,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa berarti 'Berbeda-beda tetapi tetap satu jua, tidak ada pengabdian/kebenaran yang mendua'. Semboyan ini menegaskan bahwa keberagaman suku, agama, ras, dan budaya adalah kekayaan yang bersatu dalam bingkai NKRI. [Pengayaan Materi: Tercantum resmi dalam Pasal 36A UUD 1945 dan PP No. 66 Tahun 1951.]",
     "analisis_opsi": {
       "A": "Salah. Bhinneka Tunggal Ika menghargai keberagaman, bukan menyeragamkan.",
@@ -6090,21 +4357,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Bahasa daerah tetap dilindungi sesuai Pasal 32 ayat (2) UUD 1945."
     },
     "tips": "Ingat: 'Tan Hana Dharma Mangrwa' = tidak ada kebenaran/pengabdian yang mendua. [Referensi Modul: bahan_soal2/MATERI TWK/EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Kitab Sutasoma & Pasal 36A UUD 1945 | Ref: bahan_soal2/MATERI TWK/EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
     "sumber_url": "https://kebudayaan.kemdikbud.go.id/mengenal-semboyan-bhinneka-tunggal-ika/",
     "sumber_halaman": "Pupuh 139 Bait 5",
-    "sumber_no_soal": "TO 3 TWK 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 3 TWK 2023"
   },
   {
     "id": 116,
@@ -6127,6 +4383,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Teks memaparkan manfaat AI (mempercepat verifikasi & asisten virtual) dan batasan etisnya (keputusan akhir tetap di tangan pejabat berwenang demi akuntabilitas). [Pengayaan Materi: Sesuai KepmenPAN-RB No. 674 Tahun 2026.]",
     "analisis_opsi": {
       "A": "Salah. Bertentangan dengan kalimat kedua.",
@@ -6136,21 +4393,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Pakar hanya mengingatkan soal akuntabilitas, bukan menolak modernisasi."
     },
     "tips": "Pastikan simpulan bacaan mencakup klausa sebelum dan sesudah konjungsi pertentangan ('Meskipun demikian'). [Referensi Modul: bahan_soal1/(1) Simpulan Teks.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "EYD V & Kalimat Efektif | Ref: bahan_soal1/(1) SALAH - KALIMAT TIDAK EFEKTIF.pdf",
     "sumber_url": "https://ejaan.kemdikbud.go.id/",
     "sumber_halaman": "Bab IV",
-    "sumber_no_soal": "Kalimat Efektif Butir 1",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "Kalimat Efektif Butir 1"
   },
   {
     "id": 117,
@@ -6173,6 +4419,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Misalkan P = Fahmi ketua kelas, Q = ikut pemilihan, R = tercatat sebagai calon. Dari P -> Q dan Q -> R diperoleh P -> R (Silogisme Hipotetis). Fakta: ~R. Dengan Modus Tollens: P -> R dan ~R menghasilkan ~P (Fahmi tidak menjadi ketua kelas). Karena Fahmi menjadi ketua atau wakil ketua (P v W), dan P gugur (~P), maka W benar: Fahmi menjadi wakil ketua kelas. [Pengayaan Materi: Diambil langsung dari bahan_soal1/15. PEMBAHASAN SILOGISME.pdf.]",
     "analisis_opsi": {
       "A": "Salah. Bertentangan dengan hasil Modus Tollens (~P).",
@@ -6182,41 +4429,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Tidak ada premis yang menyatakan pembatalan pemilihan."
     },
     "tips": "Gabungkan implikasi berantai dulu (P -> R), lalu terapkan Modus Tollens (~R => ~P). [Referensi Modul: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul Silogisme TIU | Ref: bahan_soal1/15. PEMBAHASAN SILOGISME.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Hal. 1",
     "sumber_no_soal": "Silogisme Soal No. 1",
-    "youtube": {
-      "videoId": "N4tKi78Sxcs",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=105s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg",
-      "title": "Trik Hitungan Detik Silogisme Modus Ponens & Modus Tollens TIU CPNS",
-      "channel": "DoseNdeso",
-      "timestamp": "01:45",
-      "startSeconds": 105,
-      "topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita"
-    },
-    "video": {
-      "videoId": "N4tKi78Sxcs",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=105s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg",
-      "title": "Trik Hitungan Detik Silogisme Modus Ponens & Modus Tollens TIU CPNS",
-      "channel": "DoseNdeso",
-      "timestamp": "01:45",
-      "startSeconds": 105,
-      "topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
     "video_title": "Trik Hitungan Detik Silogisme Modus Ponens & Modus Tollens TIU CPNS",
     "video_channel": "DoseNdeso",
     "video_timestamp": "01:45",
     "video_start_seconds": 105,
-    "video_topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita",
-    "is_active": 1
+    "video_topic_part": "Penerapan Rumus Cepat Modus Ponens & Tollens pada Soal Cerita"
   },
   {
     "id": 118,
@@ -6239,6 +4461,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan pecahan istimewa: 12,5% = 1/8 dan 37,5% = 3/8. Maka (1/8 x 64) + (3/8 x 24) = 8 + 9 = 17. [Pengayaan Materi: Hafalan pecahan istimewa kelipatan 1/8 sangat mempercepat perhitungan tanpa perkalian desimal.]",
     "analisis_opsi": {
       "A": "Salah. 8 + 9 = 17, bukan 15.",
@@ -6248,41 +4471,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Terlalu besar."
     },
     "tips": "Hafalkan kelipatan 1/8: 1/8=12,5%, 3/8=37,5%, 5/8=62,5%, 7/8=87,5%. [Referensi Modul: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul Hitung Cepat TIU | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Hal. 2",
     "sumber_no_soal": "Hitung Cepat Butir 5",
-    "youtube": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=340&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=340s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Trik Hafalan Pecahan Istimewa dan Persentase Hitung Cepat",
-      "channel": "Privat Al Faiz",
-      "timestamp": "05:40",
-      "startSeconds": 340,
-      "topic_part": "Tabel Hafalan Sakti Pecahan Istimewa Hitungan Detik"
-    },
-    "video": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=340&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=340s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Trik Hafalan Pecahan Istimewa dan Persentase Hitung Cepat",
-      "channel": "Privat Al Faiz",
-      "timestamp": "05:40",
-      "startSeconds": 340,
-      "topic_part": "Tabel Hafalan Sakti Pecahan Istimewa Hitungan Detik"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=340&rel=0",
     "video_title": "Trik Hafalan Pecahan Istimewa dan Persentase Hitung Cepat",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "05:40",
     "video_start_seconds": 340,
-    "video_topic_part": "Tabel Hafalan Sakti Pecahan Istimewa Hitungan Detik",
-    "is_active": 1
+    "video_topic_part": "Tabel Hafalan Sakti Pecahan Istimewa Hitungan Detik"
   },
   {
     "id": 119,
@@ -6305,6 +4503,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perhatikan selisih antar suku: 5 ke 8 (+3), 8 ke 13 (+5), 13 ke 20 (+7), 20 ke 29 (+9). Pola selisihnya adalah bilangan ganjil berurutan (+3, +5, +7, +9, +11, +13). Maka suku berikutnya: 29 + 11 = 40, dan 40 + 13 = 53. [Pengayaan Materi: Merupakan deret bertingkat dengan beda tingkat kedua konstan +2.]",
     "analisis_opsi": {
       "A": "Salah. Jika +9 lagi maka 38, tidak mengikuti pola +11.",
@@ -6314,41 +4513,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Terlalu besar."
     },
     "tips": "Selalu tulis selisih antar suku di bawah barisan jika angka meningkat stabil. [Referensi Modul: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul Barisan & Deret TIU | Ref: bahan_soal1/2. PEMBAHASAN SUKU KE-n.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Hal. 1",
     "sumber_no_soal": "Deret Butir 1",
-    "youtube": {
-      "videoId": "jjRBvH9Cbj4",
-      "url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=195&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=jjRBvH9Cbj4&t=195s",
-      "thumbnail": "https://img.youtube.com/vi/jjRBvH9Cbj4/hqdefault.jpg",
-      "title": "Trik Deret Bertingkat HOTS TIU CPNS",
-      "channel": "Agus Arta",
-      "timestamp": "03:15",
-      "startSeconds": 195,
-      "topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)"
-    },
-    "video": {
-      "videoId": "jjRBvH9Cbj4",
-      "url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=195&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=jjRBvH9Cbj4&t=195s",
-      "thumbnail": "https://img.youtube.com/vi/jjRBvH9Cbj4/hqdefault.jpg",
-      "title": "Trik Deret Bertingkat HOTS TIU CPNS",
-      "channel": "Agus Arta",
-      "timestamp": "03:15",
-      "startSeconds": 195,
-      "topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=195&rel=0",
     "video_title": "Trik Deret Bertingkat HOTS TIU CPNS",
     "video_channel": "Agus Arta",
     "video_timestamp": "03:15",
     "video_start_seconds": 195,
-    "video_topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)",
-    "is_active": 1
+    "video_topic_part": "Pola Deret Bertingkat Dua Tingkat (Selisih Bertambah Konstan +2)"
   },
   {
     "id": 120,
@@ -6371,6 +4545,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan rumus cepat proyek terhenti: Tambahan Pekerja = (Hari Libur x Pekerja Awal) / Sisa Hari Kerja. Sisa hari kerja = 40 - 12 - 8 = 20 hari. Maka Tambahan = (8 x 15) / 20 = 120 / 20 = 6 pekerja. [Pengayaan Materi: Perbandingan berbalik nilai karena semakin sedikit sisa hari, semakin banyak pekerja yang dibutuhkan.]",
     "analisis_opsi": {
       "A": "Salah. Hasil perhitungan kurang tepat.",
@@ -6380,41 +4555,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. 21 adalah total pekerja akhir (15 + 6), bukan pekerja tambahan."
     },
     "tips": "Rumus Sakti Proyek Terhenti: Tambahan = (Libur x Pekerja Awal) / Sisa Hari. Hati-hati membedakan 'pekerja tambahan' vs 'total pekerja'. [Referensi Modul: bahan_soal2/MATERI TIU/ARITMATIKA.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul Aritmatika TIU | Ref: bahan_soal2/MATERI TIU/ARITMATIKA.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Hal. 12",
     "sumber_no_soal": "TO 1 TIU 2023",
-    "youtube": {
-      "videoId": "e22iVO4yW5A",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=530&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=530s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg",
-      "title": "Trik Rumus Cepat Proyek Terhenti Perbandingan Berbalik Nilai",
-      "channel": "Ping Lie",
-      "timestamp": "08:50",
-      "startSeconds": 530,
-      "topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari"
-    },
-    "video": {
-      "videoId": "e22iVO4yW5A",
-      "url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=530&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=e22iVO4yW5A&t=530s",
-      "thumbnail": "https://img.youtube.com/vi/e22iVO4yW5A/hqdefault.jpg",
-      "title": "Trik Rumus Cepat Proyek Terhenti Perbandingan Berbalik Nilai",
-      "channel": "Ping Lie",
-      "timestamp": "08:50",
-      "startSeconds": 530,
-      "topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/e22iVO4yW5A?start=530&rel=0",
     "video_title": "Trik Rumus Cepat Proyek Terhenti Perbandingan Berbalik Nilai",
     "video_channel": "Ping Lie",
     "video_timestamp": "08:50",
     "video_start_seconds": 530,
-    "video_topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari",
-    "is_active": 1
+    "video_topic_part": "Rumus Sakti Proyek Terhenti: (Hari Libur x Pekerja Awal) / Sisa Hari"
   },
   {
     "id": 121,
@@ -6437,6 +4587,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Karena berangkat pada waktu yang sama (07.00), gunakan rumus waktu berpapasan: t = S / (v1 + v2) = 300 / (65 + 55) = 300 / 120 = 2,5 jam = 2 jam 30 menit. Jadi mereka berpapasan pukul 07.00 + 2 jam 30 menit = 09.30. [Pengayaan Materi: Kecepatan relatif saling mendekat adalah penjumlahan kedua kecepatan.]",
     "analisis_opsi": {
       "A": "Salah. 2 jam baru menempuh 240 km.",
@@ -6446,41 +4597,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. 3 jam menempuh 360 km."
     },
     "tips": "Waktu Berpapasan (berangkat sama): t = Jarak / (v1 + v2). [Referensi Modul: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul Kinematika TIU | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/SOAL DAN PEMBAHASAN TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Hal. 8",
     "sumber_no_soal": "TO 2 TIU 2023",
-    "youtube": {
-      "videoId": "HtAmgbrUar8",
-      "url": "https://www.youtube-nocookie.com/embed/HtAmgbrUar8?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=HtAmgbrUar8&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/HtAmgbrUar8/hqdefault.jpg",
-      "title": "Pembahasan Soal Kecepatan Jarak Waktu Berpapasan TIU CPNS",
-      "channel": "Mohammad Jafar",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)"
-    },
-    "video": {
-      "videoId": "HtAmgbrUar8",
-      "url": "https://www.youtube-nocookie.com/embed/HtAmgbrUar8?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=HtAmgbrUar8&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/HtAmgbrUar8/hqdefault.jpg",
-      "title": "Pembahasan Soal Kecepatan Jarak Waktu Berpapasan TIU CPNS",
-      "channel": "Mohammad Jafar",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/HtAmgbrUar8?start=150&rel=0",
     "video_title": "Pembahasan Soal Kecepatan Jarak Waktu Berpapasan TIU CPNS",
     "video_channel": "Mohammad Jafar",
     "video_timestamp": "02:30",
     "video_start_seconds": 150,
-    "video_topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)",
-    "is_active": 1
+    "video_topic_part": "Rumus Cepat Waktu Berpapasan: t = S / (v1 + v2)"
   },
   {
     "id": 122,
@@ -6503,6 +4629,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan identitas selisih kuadrat a^2 - b^2 = (a + b)(a - b). P = 99^2 - 1^2 = (99 + 1)(99 - 1) = 100 x 98 = 9.800. Karena Q = 9.800, maka P = Q. [Pengayaan Materi: Trik aljabar ini menghindari perkalian bersusun 99 x 99.]",
     "analisis_opsi": {
       "A": "Salah. P bernilai tepat 9.800, tidak lebih besar dari Q.",
@@ -6512,41 +4639,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Nilai P dan Q pasti dan dapat dibandingkan."
     },
     "tips": "Setiap melihat bentuk a^2 - b^2, langsung ubah menjadi (a+b)(a-b). [Referensi Modul: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul Aljabar TIU | Ref: bahan_soal1/17. PEMBAHASAN HITUNG CEPAT PART 1.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Hal. 4",
     "sumber_no_soal": "Kuantitatif Butir 2",
-    "youtube": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=125&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=125s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Trik Hitung Cepat Bentuk Kuadrat a^2 - b^2 Bahas FR TIU CPNS",
-      "channel": "Sobat Lesedu",
-      "timestamp": "02:05",
-      "startSeconds": 125,
-      "topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)"
-    },
-    "video": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=125&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=125s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Trik Hitung Cepat Bentuk Kuadrat a^2 - b^2 Bahas FR TIU CPNS",
-      "channel": "Sobat Lesedu",
-      "timestamp": "02:05",
-      "startSeconds": 125,
-      "topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=125&rel=0",
     "video_title": "Trik Hitung Cepat Bentuk Kuadrat a^2 - b^2 Bahas FR TIU CPNS",
     "video_channel": "Sobat Lesedu",
     "video_timestamp": "02:05",
     "video_start_seconds": 125,
-    "video_topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)",
-    "is_active": 1
+    "video_topic_part": "Penerapan Rumus Cepat Bentuk Kuadrat a^2 - b^2 = (a+b)(a-b)"
   },
   {
     "id": 123,
@@ -6569,6 +4671,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Data menunjukkan korelasi terbalik antara waktu respons dan tingkat penyelesaian (<2 jam: 92%, 2-12 jam: 78%, >24 jam: 45%). Semakin cepat respons, semakin tinggi tingkat penyelesaian. [Pengayaan Materi: Penalaran Induktif pola variasi seiring (Concomitant Variation).]",
     "analisis_opsi": {
       "A": "Benar. Merangkum hubungan proporsional antarvariabel sesuai data.",
@@ -6578,41 +4681,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah. Kesimpulan yang keliru."
     },
     "tips": "Gunakan pola 'Semakin X, semakin Y' untuk data bertingkat.",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul Verbal Analogi TIU | Ref: bahan_soal2/MATERI TIU/KHUSUS SOAL TIU/ANALISA SOAL TIU.pdf",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Hal. 3",
     "sumber_no_soal": "Analogi Butir 12",
-    "youtube": {
-      "videoId": "Eau9uJJOH-c",
-      "url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=160&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Eau9uJJOH-c&t=160s",
-      "thumbnail": "https://img.youtube.com/vi/Eau9uJJOH-c/hqdefault.jpg",
-      "title": "Analogi Profesi dan Instrumen Alat Kerja CPNS (Part 11)",
-      "channel": "Privat Al Faiz",
-      "timestamp": "02:40",
-      "startSeconds": 160,
-      "topic_part": "Pembahasan Analogi Instrumen / Alat Kerja & Besaran Terkait"
-    },
-    "video": {
-      "videoId": "Eau9uJJOH-c",
-      "url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=160&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Eau9uJJOH-c&t=160s",
-      "thumbnail": "https://img.youtube.com/vi/Eau9uJJOH-c/hqdefault.jpg",
-      "title": "Analogi Profesi dan Instrumen Alat Kerja CPNS (Part 11)",
-      "channel": "Privat Al Faiz",
-      "timestamp": "02:40",
-      "startSeconds": 160,
-      "topic_part": "Penalaran Induktif: Pola Variasi Seiring (Concomitant Variation)"
-    },
     "video_url": "https://www.youtube-nocookie.com/embed/Eau9uJJOH-c?start=160&rel=0",
     "video_title": "Analogi Profesi dan Instrumen Alat Kerja CPNS (Part 11)",
     "video_channel": "Privat Al Faiz",
     "video_timestamp": "02:40",
     "video_start_seconds": 160,
-    "video_topic_part": "Penalaran Induktif: Pola Variasi Seiring (Concomitant Variation)",
-    "is_active": 1
+    "video_topic_part": "Penalaran Induktif: Pola Variasi Seiring (Concomitant Variation)"
   },
   {
     "id": 124,
@@ -6635,6 +4713,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Pelayanan publik yang prima menuntut empati kepada kelompok rentan (lansia) sekaligus menjaga kelancaran antrean dan kepatuhan SOP. Mengarahkan ke meja informasi/pendamping dengan penjelasan ramah adalah solusi paling efektif. [Pengayaan Materi: BerAKHLAK - Berorientasi Pelayanan.]",
     "analisis_opsi": {
       "A": "Poin 5: Ramah, solutif, membantu lansia tanpa mengorbankan antrean dan SOP.",
@@ -6644,21 +4723,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Melanggar SOP kelengkapan administrasi."
     },
     "tips": "Cari opsi yang menyeimbangkan empati pelayanan prima dengan kepatuhan SOP. [Referensi Modul: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul TKP Pelayanan Publik | Ref: bahan_soal2/MATERI TKP/TKP Pelayanan Publik.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009",
     "sumber_halaman": "Hal. 12",
-    "sumber_no_soal": "TO 1 TKP 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 1 TKP 2023"
   },
   {
     "id": 125,
@@ -6681,6 +4749,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Dalam jejaring kerja lintas unit, pemimpin tim harus proaktif membangun sinergi, menyamakan visi, dan memperjelas pembagian tugas. [Pengayaan Materi: BerAKHLAK - Kolaboratif.]",
     "analisis_opsi": {
       "A": "Poin 2: Pasif dan berisiko menghambat target tim.",
@@ -6690,21 +4759,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Eksklusif dan merusak kolaborasi lintas unit."
     },
     "tips": "Pilih opsi yang paling kolaboratif dan membangun komunikasi terbuka. [Referensi Modul: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul TKP Jejaring Kerja | Ref: bahan_soal2/MATERI TKP/TKP Jejaring Kerja.pdf",
     "sumber_url": "https://asnberakhlak.lan.go.id/modul-kolaboratif",
     "sumber_halaman": "Hal. 8",
-    "sumber_no_soal": "TO 1 TKP 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 1 TKP 2023"
   },
   {
     "id": 126,
@@ -6727,6 +4785,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Kompetensi sosial budaya ASN menuntut kemampuan beradaptasi, menghormati kearifan lokal, serta membangun hubungan harmonis di tengah keberagaman. [Pengayaan Materi: BerAKHLAK - Harmonis.]",
     "analisis_opsi": {
       "A": "Poin 3: Tegas namun terkesan kurang fleksibel dalam pendekatan budaya.",
@@ -6736,21 +4795,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Menghindari tantangan adaptasi sebagai ASN."
     },
     "tips": "ASN harus siap ditempatkan di seluruh NKRI dan aktif beradaptasi dengan budaya lokal. [Referensi Modul: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul TKP Sosial Budaya | Ref: bahan_soal2/MATERI TKP/TKP Sosial Budaya.pdf",
     "sumber_url": "https://jdih.menpan.go.id/dokumen-hukum/permen/38-2017",
     "sumber_halaman": "Hal. 15",
-    "sumber_no_soal": "TO 2 TKP 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 2 TKP 2023"
   },
   {
     "id": 127,
@@ -6773,6 +4821,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "ASN harus adaptif terhadap transformasi digital (SPBE) sekaligus berbagi pengetahuan (knowledge sharing) kepada rekan kerja agar seluruh organisasi maju bersama. [Pengayaan Materi: BerAKHLAK - Adaptif & Kompeten.]",
     "analisis_opsi": {
       "A": "Poin 3: Adaptif secara pribadi namun kurang peduli pada tim.",
@@ -6782,21 +4831,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Kurang inisiatif membantu secara langsung."
     },
     "tips": "Dalam soal TIK, pilih opsi yang mendukung digitalisasi DAN membantu rekan lain beradaptasi secara legal. [Referensi Modul: bahan_soal2/MATERI TKP/TKP TIK.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul TKP TIK | Ref: bahan_soal2/MATERI TKP/TKP TIK.pdf",
     "sumber_url": "https://jdih.setkab.go.id/PUUdoc/175620/Perpres_Nomor_95_Tahun_2018.pdf",
     "sumber_halaman": "Hal. 10",
-    "sumber_no_soal": "TO 2 TKP 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 2 TKP 2023"
   },
   {
     "id": 128,
@@ -6819,6 +4857,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Profesionalisme ASN menuntut komitmen tinggi terhadap tanggung jawab pekerjaan dan ketepatan waktu penyelesaian tugas dinas di atas kepentingan pribadi yang bersifat seremonial. [Pengayaan Materi: BerAKHLAK - Akuntabel.]",
     "analisis_opsi": {
       "A": "Poin 5: Memprioritaskan tanggung jawab dinas dengan komunikasi keluarga yang baik.",
@@ -6828,21 +4867,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Berbohong (izin sakit palsu) melanggar disiplin PNS."
     },
     "tips": "Utamakan penyelesaian tugas dinas yang mendesak dengan tetap menjaga kualitas. [Referensi Modul: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul TKP Profesionalisme | Ref: bahan_soal2/MATERI TKP/TKP Profesionalisme.pdf",
     "sumber_url": "https://peraturan.bpk.go.id/Details/175850/pp-no-94-tahun-2021",
     "sumber_halaman": "Hal. 14",
-    "sumber_no_soal": "TO 3 TKP 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 3 TKP 2023"
   },
   {
     "id": 129,
@@ -6865,6 +4893,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Sesuai SKB 11 Menteri tentang Penanganan Radikalisme ASN, setiap ASN wajib setia pada Pancasila dan UUD 1945, menolak penyebaran paham radikal/anti-Pancasila, serta melaporkannya melalui saluran resmi pengawasan kepegawaian. [Pengayaan Materi: BerAKHLAK - Loyal.]",
     "analisis_opsi": {
       "A": "Poin 1: Terlibat aktif dalam penyebaran paham anti-Pancasila.",
@@ -6874,21 +4903,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Tidak menyebar namun kurang tepat menyimpannya tanpa laporan."
     },
     "tips": "Anti-radikalisme: Tolak tegas + jangan sebar + laporkan ke atasan/saluran resmi. [Referensi Modul: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul TKP Anti Radikalisme | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 9",
-    "sumber_no_soal": "TO 3 TKP 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 3 TKP 2023"
   },
   {
     "id": 130,
@@ -6911,6 +4929,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Sikap eksklusif dan diskriminatif atas dasar keyakinan bertentangan dengan nilai dasar ASN BerAKHLAK (Harmonis) dan semangat Bhinneka Tunggal Ika. Pendekatan dialogis persuasif adalah langkah awal yang bijak sebelum eskalasi. [Pengayaan Materi: Mencegah benih intoleransi di lingkungan kerja.]",
     "analisis_opsi": {
       "A": "Poin 1: Membenarkan tindakan diskriminatif di lingkungan ASN.",
@@ -6920,21 +4939,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Terlalu ekstrem tanpa proses dialog/pembinaan terlebih dahulu."
     },
     "tips": "Hadapi sikap intoleran rekan kerja dengan dialog persuasif tentang profesionalisme dan toleransi. [Referensi Modul: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf]",
-    "has_image": 0,
-    "gambar": null,
     "sumber_nama": "Modul TKP Anti Radikalisme | Ref: bahan_soal2/MATERI TKP/TKP Anti Radikalisme.pdf",
     "sumber_url": "https://bkn.go.id/skb-11-menteri-radikalisme",
     "sumber_halaman": "Hal. 11",
-    "sumber_no_soal": "TO 4 TKP 2023",
-    "youtube": null,
-    "video": null,
-    "video_url": null,
-    "video_title": null,
-    "video_channel": null,
-    "video_timestamp": null,
-    "video_start_seconds": 0,
-    "video_topic_part": null,
-    "is_active": 1
+    "sumber_no_soal": "TO 4 TKP 2023"
   },
   {
     "id": 131,
@@ -6957,6 +4965,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Lambang rantai emas berlatar merah pada perisai Garuda Pancasila melambangkan Sila ke-2 Pancasila, yaitu 'Kemanusiaan yang Adil dan Beradab'. Rantai tersebut tersusun atas gelang persegi (melambangkan laki-laki) dan gelang lingkaran (melambangkan perempuan) yang saling terkait tanpa putus, bermakna hubungan antarmanusia yang setara, saling membantu, serta menjunjung martabat kemanusiaan.",
     "analisis_opsi": {
       "A": "Salah, keadilan sosial dilambangkan oleh Padi dan Kapas (Sila ke-5).",
@@ -6966,16 +4975,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, kedamaian bukan nama lambang sila dalam Pancasila."
     },
     "tips": "Hafalkan 5 lambang perisai Pancasila: (1) Bintang = Ketuhanan, (2) Rantai = Kemanusiaan, (3) Pohon Beringin = Persatuan, (4) Kepala Banteng = Kerakyatan, (5) Padi & Kapas = Keadilan Sosial.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 1",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 1",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 1"
   },
   {
     "id": 132,
@@ -6998,6 +5001,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Yurisprudensi (Jurisprudensi) adalah sumber hukum formal yang berasal dari putusan hakim terdahulu yang telah berkekuatan hukum tetap dan dijadikan pedoman/dasar oleh hakim-hakim berikutnya dalam memutus perkara yang serupa. Hal ini menjaga konsistensi serta kepastian hukum apabila peraturan perundang-undangan belum mengaturnya secara rinci.",
     "analisis_opsi": {
       "A": "Salah, statute (undang-undang) adalah peraturan tertulis yang dibentuk oleh lembaga legislatif bersama eksekutif.",
@@ -7007,16 +5011,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, doktrin adalah pendapat para ahli hukum terkemuka yang dijadikan rujukan."
     },
     "tips": "Ingat 5 sumber hukum formal (UUD/Statute, Kebiasaan/Custom, Yurisprudensi/Putusan Hakim, Traktat/Treaty, Doktrin/Pendapat Ahli).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 2",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 2",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 2"
   },
   {
     "id": 133,
@@ -7039,6 +5037,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Dalam sidang BPUPKI (khususnya pembentukan Piagam Jakarta hingga pengesahan 18 Agustus 1945), terjadi perdebatan tajam antara golongan nasionalis dan golongan Islam mengenai rumusan sila pertama. Nilai nasionalisme luhur yang diteladani dari para pendiri bangsa adalah kerelaan mengesampingkan ego kelompok/golongan demi keutuhan persatuan bangsa dan kemerdekaan Indonesia.",
     "analisis_opsi": {
       "A": "Salah, proses pengambilan keputusan dilakukan melalui musyawarah mufakat, bukan diserahkan mutlak pada pimpinan tertua.",
@@ -7048,16 +5047,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, gigih mempertahankan pendapat tanpa kelapangan hati ber kompromi bukan teladan utama pada konteks konsensus BPUPKI."
     },
     "tips": "Kata kunci soal teladan BPUPKI/PPKI: musyawarah, lapang dada, mengesampingkan ego golongan demi persatuan bangsa.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 3",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 3",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 3"
   },
   {
     "id": 134,
@@ -7080,6 +5073,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 28E ayat (3) UUD 1945 menjamin kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Dalam negara demokrasi, kritik damai merupakan mekanisme pengawasan sosial (checks and balances) dari rakyat. Intimidasi atau teror terhadap aktivis menciptakan efek gentar (chilling effect) sehingga kebebasan berpendapat menurun dan kontrol publik terhadap pemerintah melemah.",
     "analisis_opsi": {
       "A": "Kurang tepat, kehati-hatian berlebih akibat ketakutan bukanlah dampak positif melainkan gejala pembungkaman.",
@@ -7089,16 +5083,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, kritik publik justru memperkaya kualitas kebijakan pemerintah."
     },
     "tips": "Pada soal demokrasi dan HAM (Pasal 28 UUD 1945), dampak terburuk dari pembungkaman kritik selalu bermuara pada melemahnya kontrol publik dan rusaknya kebebasan sipil.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 4",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 4",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 4"
   },
   {
     "id": 135,
@@ -7121,6 +5109,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Berdasarkan Pasal 7 ayat (1) UU No. 12 Tahun 2011 (sebagaimana diubah dengan UU No. 13 Tahun 2022) tentang Pembentukan Peraturan Perundang-undangan, tata urutan hierarki dari atas ke bawah adalah: (1) UUD NRI 1945, (2) Ketetapan MPR, (3) UU/Perppu, (4) Peraturan Pemerintah (PP), (5) Peraturan Presiden (Perpres), (6) Peraturan Daerah Provinsi, dan (7) Peraturan Daerah Kabupaten/Kota.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), urutan persis di bawah UU/Perppu adalah PP → Perpres → Perda Provinsi → Perda Kabupaten/Kota.",
@@ -7130,16 +5119,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Peraturan Menteri termasuk jenis peraturan lain pada Pasal 8, bukan bagian dari hierarki utama Pasal 7 ayat (1)."
     },
     "tips": "Hafalkan singkatan urutan Pasal 7 UU 12/2011: UUD - TAP - UU/Perppu - PP - Perpres - Perda Prov - Perda Kab/Kota.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 5",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 5",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 5"
   },
   {
     "id": 136,
@@ -7162,6 +5145,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "ILO (International Labour Organization) adalah badan khusus Perserikatan Bangsa-Bangsa (PBB) yang dibentuk tahun 1919 dan bertugas merumuskan standar perburuhan internasional, mengawasi hak-hak pekerja, serta mendorong keadilan sosial di bidang ketenagakerjaan.",
     "analisis_opsi": {
       "A": "Salah, WHO (World Health Organization) mengurusi bidang kesehatan dunia.",
@@ -7171,16 +5155,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, UNHCR mengurusi perlindungan pengungsi internasional."
     },
     "tips": "Kenali badan PBB populer: ILO (Labour/Buruh), WHO (Kesehatan), UNESCO (Pendidikan/Budaya), UNHCR (Pengungsi), FAO (Pangan), UNICEF (Anak).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 6",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 6",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 6"
   },
   {
     "id": 137,
@@ -7203,6 +5181,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 23 ayat (1) UUD 1945 menegaskan APBN sebagai wujud pengelolaan keuangan negara ditetapkan setiap tahun untuk sebesar-besarnya kemakmuran rakyat. Pemborosan anggaran bukan hanya menggerus efisiensi fiskal, tetapi meruntuhkan kepercayaan publik terhadap pemerintah serta menghambat tercapainya pembangunan bagi kesejahteraan rakyat.",
     "analisis_opsi": {
       "A": "Salah, peningkatan aktivitas birokrasi bukan dampak utama yang merugikan rakyat.",
@@ -7212,16 +5191,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pemborosan tidak mempercepat pengambilan keputusan yang berkualitas."
     },
     "tips": "Setiap soal dampak penyimpangan APBN selalu mengarah pada rusaknya kepercayaan publik (trust) dan terhambatnya kemakmuran rakyat.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 7",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 7",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 7"
   },
   {
     "id": 138,
@@ -7244,6 +5217,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Secara ilmu tata negara, Negara didefinisikan sebagai suatu organisasi kekuasaan yang memiliki kedaulatan (tertinggi ke dalam maupun ke luar) atas wilayah tertentu dan rakyat yang menetap di dalamnya, dengan pemerintahan yang sah untuk mencapai tujuan bersama.",
     "analisis_opsi": {
       "A": "Salah, pemerintahan adalah salah satu unsur/alat kelengkapan negara yang menjalankan kekuasaan, bukan keseluruhan organisasi kekuasaan berdaulat.",
@@ -7253,16 +5227,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, politik berkaitan dengan proses perolehan dan penggunaan kekuasaan."
     },
     "tips": "Kata kunci definisi Negara: 'organisasi kekuasaan' + 'memiliki kedaulatan' + wilayah + rakyat + pengakuan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 8",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 8",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 8"
   },
   {
     "id": 139,
@@ -7285,6 +5253,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Berdasarkan Pasal 48 UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara serta Lagu Kebangsaan, perisai Garuda Pancasila terbagi atas lima ruang yang melambangkan sila Pancasila. Ruang-ruang perisai tersebut memiliki warna dasar merah dan putih (merah-putih berselang-seling di empat sudut, sedangkan bagian tengahnya berwarna dasar hitam).",
     "analisis_opsi": {
       "A": "Salah, emas dan hitam merupakan warna komponen tertentu (bintang emas, perisai tengah hitam), bukan warna dasar utama ruang perisai.",
@@ -7294,16 +5263,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, emas adalah warna keseluruhan burung Garuda, bukan warna dasar perisai."
     },
     "tips": "Rujuk UU No. 24/2009 Pasal 48: Ruang perisai Garuda Pancasila berdasar merah dan putih (serta hitam di bagian tengah untuk sila ke-1).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 9",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 9",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 9"
   },
   {
     "id": 140,
@@ -7326,6 +5289,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Memberikan pekerjaan kepada bawahan sesuai dengan kodrat kemanusiaannya merupakan wujud pengamalan Sila Kedua Pancasila ('Kemanusiaan yang Adil dan Beradab'). Artinya, seorang pemimpin wajib menghormati harkat, martabat, batas fisik/psikis, serta keahlian manusia sehingga tugas diberikan secara adil dan tidak eksploitatif.",
     "analisis_opsi": {
       "A": "Kurang tepat, memberi teladan memang baik namun bukan fokus spesifik pembagian tugas yang bijaksana sesuai martabat manusia.",
@@ -7335,16 +5299,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, menasihati berkaitan dengan pembinaan komunikasi, bukan prinsip pembagian kerja."
     },
     "tips": "Kunci butir Sila ke-2 bagi pemimpin: memperlakukan bawahan sesuai harkat, martabat, dan kodrat kemanusiaannya.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 10",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 10",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 10"
   },
   {
     "id": 141,
@@ -7367,6 +5325,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Dalam bela negara non-fisik era digital (UU No. 23 Tahun 2019), ancaman nirmiliter seperti disinformasi, hoaks, dan serangan siber dapat memecah belah persatuan bangsa. Tindakan paling konkret, bijak, dan bertanggung jawab dari warga negara adalah melakukan klarifikasi (cross-check) dan menyaring kebenaran informasi sebelum mempercayai atau menyebarkannya.",
     "analisis_opsi": {
       "A": "Salah, perbedaan pandangan politik yang sah dilindungi demokrasi, tidak boleh langsung dilaporkan tanpa dasar hukum.",
@@ -7376,16 +5335,10 @@ window.SKD_QUESTIONS = [
       "E": "Kurang optimal, berhenti mengikuti saja hanya bersifat pasif tanpa membangun literasi kebenaran."
     },
     "tips": "Bela negara di dunia maya: saring sebelum sharing, lakukan cross-check fakta, jangan reaktif menyerang.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 11",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 11",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 11"
   },
   {
     "id": 142,
@@ -7408,6 +5361,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 31 ayat (1) UUD 1945 menjamin bahwa setiap warga negara berhak mendapat pendidikan. Tanggung jawab sosial warga negara dalam mewujudkan nilai Pancasila (Sila ke-2 dan ke-5) dan semangat UUD 1945 tidak cukup hanya dengan mengkritik, melainkan berpartisipasi aktif dalam aksi nyata seperti menjadi atau mendukung komunitas relawan mengajar.",
     "analisis_opsi": {
       "A": "Salah, menyalahkan tanpa aksi nyata tidak menyelesaikan masalah keterbatasan akses pendidikan.",
@@ -7417,16 +5371,10 @@ window.SKD_QUESTIONS = [
       "E": "Kurang tepat, belajar otodidak tanpa fasilitas memadai sulit dilakukan kelompok marginal yang tidak punya bahan ajar."
     },
     "tips": "Dalam soal kepedulian sosial bernegara, pilih opsi yang menawarkan aksi kolaboratif/kontribusi nyata (aksi relawan/solutif).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 12",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 12",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 12"
   },
   {
     "id": 143,
@@ -7449,6 +5397,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Semboyan Bhinneka Tunggal Ika berasal dari Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit (abad ke-14, masa pemerintahan Raja Hayam Wuruk). Kalimat lengkapnya berbunyi 'Bhinneka tunggal ika tan hana dharma mangrwa', yang berarti berbeda-beda tetapi tetap satu jua, tidak ada kebenaran/pengabdian yang mendua.",
     "analisis_opsi": {
       "A": "Salah, Mpu Panuluh adalah pengarang Kakawin Bharatayuddha (bersama Mpu Sedah) dan Hariwangsa.",
@@ -7458,16 +5407,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Mpu Sedah adalah pengarang awal Kakawin Bharatayuddha pada masa Kerajaan Kediri."
     },
     "tips": "Ingat pasangan pujangga: Mpu Tantular = Sutasoma (Bhinneka Tunggal Ika); Mpu Prapanca = Negarakertagama; Mpu Kanwa = Arjunawiwaha.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 13",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 13",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 13"
   },
   {
     "id": 144,
@@ -7490,6 +5433,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Salah satu tujuan nasional dalam Pembukaan UUD 1945 Alinea ke-4 adalah 'mencerdaskan kehidupan bangsa'. Peningkatan kualitas kompetensi dan kesejahteraan guru secara langsung berdampak pada kualitas proses belajar mengajar sehingga mampu mencetak sumber daya manusia (generasi bangsa) yang unggul dan berkarakter.",
     "analisis_opsi": {
       "A": "Salah, guru berperan sangat strategis namun bukan satu-satunya penentu; pembangunan melibatkan seluruh komponen bangsa.",
@@ -7499,16 +5443,10 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), guru yang kompeten dan sejahtera menjamin peningkatan mutu pendidikan dan lahirnya generasi unggul."
     },
     "tips": "Hubungkan pertanyaan soal pendidikan dengan tujuan nasional Alinea 4 Pembukaan UUD 1945: mencerdaskan kehidupan bangsa dan SDM unggul.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 14",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 14",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 14"
   },
   {
     "id": 145,
@@ -7531,6 +5469,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Berdasarkan tujuan negara dalam Pembukaan UUD 1945 Alinea ke-4 ('memajukan kesejahteraan umum' dan 'mencerdaskan kehidupan bangsa') serta prinsip keadilan sosial (Sila ke-5), pemerintah wajib melakukan pemerataan infrastruktur dan mutu pendidikan hingga ke pelosok desa agar setiap anak bangsa memiliki kesempatan yang setara untuk berkembang dan ikut membangun negara.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), menjamin kesetaraan kesempatan (equality of opportunity) bagi warga desa untuk berpartisipasi dalam pembangunan nasional.",
@@ -7540,16 +5479,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, menyempitkan hak mobilitas warga desa untuk menempuh pendidikan tinggi di kota."
     },
     "tips": "Pemerataan pendidikan di daerah 3T berlandaskan asas kesetaraan hak warga negara dan keadilan sosial.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 15",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 15",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 15"
   },
   {
     "id": 146,
@@ -7572,6 +5505,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Pasal 33 ayat (3) UUD 1945 secara tegas menyatakan: 'Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat.' Ayat ini menjadi dasar hukum penguasaan sumber daya alam strategis demi kesejahteraan publik.",
     "analisis_opsi": {
       "A": "Salah, Pasal 27 ayat (2) mengatur hak setiap warga negara atas pekerjaan dan penghidupan yang layak.",
@@ -7581,16 +5515,10 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), Pasal 33 ayat (3) khusus mengatur penguasaan bumi, air, dan kekayaan alam untuk kemakmuran rakyat."
     },
     "tips": "Bedakan Pasal 33: Ayat (1) Kekeluargaan/koperasi; Ayat (2) Cabang produksi penting; Ayat (3) Bumi, air, kekayaan alam; Ayat (4) Prinsip demokrasi ekonomi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 16",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 16",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 16"
   },
   {
     "id": 147,
@@ -7613,6 +5541,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Demokrasi Pancasila menghendaki kepemimpinan yang lahir dari kepercayaan rakyat atas dasar integritas dan kompetensi. Jika pemilih tergoda oleh politik uang (money politics) atau memilih secara asal-asalan, akibat fatalnya adalah terpilihnya pemimpin yang tidak kompeten, koruptif (berusaha balik modal), dan mengabaikan kepentingan rakyat.",
     "analisis_opsi": {
       "A": "Salah, politik uang justru merusak kualitas partisipasi yang murni dan berintegritas.",
@@ -7622,16 +5551,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, hubungan transaksional uang justru merusak ikatan moral antara rakyat dan wakilnya."
     },
     "tips": "Dampak politik uang dalam soal TWK selalu terkait dengan lahirnya pemimpin korup/tidak kompeten yang mengabaikan kepentingan rakyat.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 17",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 17",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 17"
   },
   {
     "id": 148,
@@ -7654,6 +5577,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sehari setelah Proklamasi Kemerdekaan, pada tanggal 18 Agustus 1945, Panitia Persiapan Kemerdekaan Indonesia (PPKI) menggelar sidang pertama dan mengesahkan UUD 1945 yang di dalam Pembukaannya (Alinea ke-4) termaktub rumusan Pancasila yang sah dan mengikat secara konstitusional hingga saat ini.",
     "analisis_opsi": {
       "A": "Salah, 15 Agustus 1945 adalah peristiwa menyerahnya Jepang kepada Sekutu.",
@@ -7663,16 +5587,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 19 Agustus 1945 adalah sidang lanjutan PPKI mengenai pembagian wilayah provinsi dan pembentukan kementerian."
     },
     "tips": "Hafalkan linimasa Agustus 1945: 16 (Rengasdengklok), 17 (Proklamasi), 18 (Pengesahan UUD & Pancasila + Presiden/Wapres), 19 (8 Provinsi & 12 Kementerian).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 18",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 18",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 18"
   },
   {
     "id": 149,
@@ -7695,6 +5613,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Salah satu wujud nyata nasionalisme ekonomi dan cinta tanah air (pengamalan Sila ke-3: Persatuan Indonesia) adalah bangga dan memprioritaskan penggunaan produk buatan dalam negeri (UMKM/industri nasional) meskipun secara finansial mampu membeli produk impor mewah. Hal ini memperkuat kemandirian ekonomi dan menyerap tenaga kerja lokal.",
     "analisis_opsi": {
       "A": "Salah, mengekspor bahan mentah lalu mengimpor barang jadi luar negeri tidak mencerminkan kemandirian ekonomi nasional.",
@@ -7704,16 +5623,10 @@ window.SKD_QUESTIONS = [
       "E": "Kurang tepat dibandingkan aksi langsung memakai produk dalam negeri sebagai warga negara."
     },
     "tips": "Butir pengamalan Sila ke-3: 'Mengembangkan rasa cinta kepada tanah air dan bangsa', wujud ekonomi nyatanya ialah memakai produk dalam negeri.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 19",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 19",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 19"
   },
   {
     "id": 150,
@@ -7736,6 +5649,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 pertama kali disahkan dan ditetapkan sebagai konstitusi negara oleh PPKI pada tanggal 18 Agustus 1945, bersamaan dengan pengangkatan Ir. Soekarno sebagai Presiden dan Drs. Moh. Hatta sebagai Wakil Presiden.",
     "analisis_opsi": {
       "A": "Salah, 17 Agustus 1945 adalah pembacaan teks Proklamasi Kemerdekaan.",
@@ -7745,16 +5659,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bukan tanggal pengesahan UUD 1945."
     },
     "tips": "Sidang PPKI I (18 Agustus 1945) menghasilkan 3 keputusan besar: (1) Mengesahkan UUD 1945, (2) Memilih Soekarno-Hatta, (3) Membentuk Komite Nasional (KNIP).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 20",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 20",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 20"
   },
   {
     "id": 151,
@@ -7777,6 +5685,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia (BPUPKI / Dokuritsu Junbi Cosakai) menyelenggarakan sidang pertama pada 29 Mei–1 Juni 1945 khusus untuk merumuskan dasar negara Indonesia merdeka (pidato Moh. Yamin, Soepomo, dan Soekarno pada 1 Juni 1945), yang kemudian dimatangkan oleh Panitia Sembilan menjadi Piagam Jakarta.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), sidang BPUPKI (khususnya masa sidang pertama) menghasilkan perumusan dasar negara.",
@@ -7786,16 +5695,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bukan nama badan resmi persiapan kemerdekaan Indonesia."
     },
     "tips": "Bedakan BPUPKI dan PPKI: BPUPKI = Merumuskan/Menyelidiki (Mei-Juli 1945); PPKI = Mengesahkan (Agustus 1945).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 21",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 21",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 21"
   },
   {
     "id": 152,
@@ -7818,6 +5721,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sumpah Pemuda dikumandangkan pada penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Batavia (Jakarta), dengan ikrar satu tanah air, satu bangsa, dan menjunjung bahasa persatuan Bahasa Indonesia. Pada kongres ini pula lagu 'Indonesia Raya' karya W.R. Supratman pertama kali diperdengarkan.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), 28 Oktober 1928 adalah tanggal ikrar Sumpah Pemuda (Kongres Pemuda II).",
@@ -7827,16 +5731,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bukan tanggal peristiwa sejarah pergerakan nasional."
     },
     "tips": "4 Tanggal Tonggak Nasional: 20 Mei 1908 (Harkitnas), 28 Okt 1928 (Sumpah Pemuda), 1 Jun 1945 (Lahir Pancasila), 17 Ags 1945 (Proklamasi).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 22",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 22",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 22"
   },
   {
     "id": 153,
@@ -7859,6 +5757,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Istilah 'Dwipantara' berasal dari bahasa Sanskerta (India Kuno): 'Dwipa' berarti pulau dan 'Antara' berarti luar atau seberang. Jadi Dwipantara bermakna 'Kepulauan Tanah Seberang' atau 'Pulau Seberang' (kepulauan di seberang daratan India). Konsep ini kelak juga dipakai Raja Kertanegara dari Singasari (Cakrawala Mandala Dwipantara).",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), Dwipa = pulau, Antara = seberang/luar, sehingga artinya Pulau Seberang / Kepulauan Seberang.",
@@ -7868,16 +5767,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bukan terjemahan resmi dari istilah Sanskerta Dwipantara."
     },
     "tips": "Ingat bahasa Sanskerta: Dwipa = Pulau, Antara = Seberang; Yawadwipa = Pulau Padi (Jawa); Suwarnadwipa = Pulau Emas (Sumatera).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 23",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 23",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 23"
   },
   {
     "id": 154,
@@ -7900,6 +5793,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 1 ayat (1) UUD Negara Republik Indonesia Tahun 1945 (yang tidak pernah diubah sejak 1945 maupun selama Amandemen I–IV) berbunyi: 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.' Pasal ini menegaskan bentuk negara (kesatuan) dan bentuk pemerintahan (republik).",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), Pasal 1 ayat (1) UUD 1945 menyatakan Indonesia negara kesatuan berbentuk republik.",
@@ -7909,16 +5803,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, Pasal 4 ayat (2) mengatur keberadaan Wakil Presiden yang membantu Presiden."
     },
     "tips": "Pasal 1 UUD 1945: Ayat (1) Kesatuan & Republik; Ayat (2) Kedaulatan rakyat; Ayat (3) Negara hukum.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 24",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 24",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 24"
   },
   {
     "id": 155,
@@ -7941,6 +5829,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Semboyan Bhinneka Tunggal Ika bermakna 'berbeda-beda tetapi tetap satu jua'. Pelajaran mendasarnya bagi seluruh rakyat Indonesia adalah menjaga persatuan dan kesatuan bangsa di atas segala keragaman suku, agama, ras, bahasa, adat istiadat, dan budaya tanpa menyeragamkan perbedaan tersebut.",
     "analisis_opsi": {
       "A": "Kurang tepat, menyaring budaya asing adalah kewaspadaan budaya, bukan makna inti Bhinneka Tunggal Ika tentang keberagaman internal.",
@@ -7950,16 +5839,10 @@ window.SKD_QUESTIONS = [
       "E": "Kurang tepat, kesamaan hak dan kewajiban warga negara lebih dekat ke prinsip hukum dan keadilan sosial."
     },
     "tips": "Bhinneka Tunggal Ika: Persatuan dalam keberagaman (unity in diversity), bukan penyeragaman.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 25",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 25",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 25"
   },
   {
     "id": 156,
@@ -7982,6 +5865,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Penegakan aturan yang tebang pilih—di mana pelanggar roda dua ditindak tegas sementara kendaraan mewah dibiarkan—mencederai rasa keadilan masyarakat serta prinsip kesamaan di hadapan hukum (equality before the law). Hal ini secara langsung bertentangan dengan Sila ke-5: 'Keadilan Sosial bagi Seluruh Rakyat Indonesia'.",
     "analisis_opsi": {
       "A": "Salah, fokus kasus adalah perlakuan diskriminatif hukum, bukan aspek spiritual keagamaan.",
@@ -7991,16 +5875,10 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), ketimpangan perlakuan terhadap kelompok kaya vs rakyat biasa melanggar Sila ke-5 (Keadilan Sosial)."
     },
     "tips": "Ciri soal pelanggaran Sila ke-5: tebang pilih hukum, perlakuan istimewa kelompok elit, pemerasan, korupsi, atau perusakan fasilitas publik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 26",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 26",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 26"
   },
   {
     "id": 157,
@@ -8023,6 +5901,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sila ketiga Pancasila berbunyi 'Persatuan Indonesia', yang mengandung makna menempatkan persatuan, kesatuan, kepentingan, dan keselamatan bangsa dan negara sebagai kepentingan bersama di atas kepentingan pribadi maupun golongan.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), bunyi dan makna inti Sila ke-3 adalah Persatuan Indonesia.",
@@ -8032,16 +5911,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, merupakan bunyi Sila ke-1."
     },
     "tips": "Pastikan hafal urutan 5 Sila Pancasila dengan tepat: (1) Ketuhanan, (2) Kemanusiaan, (3) Persatuan, (4) Kerakyatan, (5) Keadilan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 27",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 27",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 27"
   },
   {
     "id": 158,
@@ -8064,6 +5937,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Penegakan ketertiban hukum yang selaras dengan nilai Pancasila (khususnya Sila ke-2 dan ke-5) tidak cukup dinilai dari angka statistik/kuantitas penindakan semata, tetapi wajib menghadirkan keadilan substantif melalui konsistensi dan kesetaraan perlakuan tanpa memandang status sosial siapa pun.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), menyeimbangkan efektivitas aturan dengan konsistensi dan rasa keadilan di masyarakat.",
@@ -8073,16 +5947,10 @@ window.SKD_QUESTIONS = [
       "E": "Kurang tepat dibandingkan substansi terciptanya keadilan dan kesetaraan hukum."
     },
     "tips": "Hukum yang berpancasila = kombinasi kepastian aturan, kesetaraan tanpa pandang bulu, dan keadilan substantif.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 28",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 28",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 28"
   },
   {
     "id": 159,
@@ -8105,6 +5973,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Dalam frasa bahasa Jawa Kuno 'Bhinneka Tunggal Ika': kata 'Bhinneka' berarti beraneka ragam atau berbeda-beda, kata 'Tunggal' berarti satu, dan kata 'Ika' berarti itu. Secara utuh bermakna 'Beraneka ragam itu satu adanya' (berbeda-beda tetapi tetap satu).",
     "analisis_opsi": {
       "A": "Salah, berbeda-beda adalah arti kata 'Bhinneka'.",
@@ -8114,16 +5983,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, tidak memiliki kaitan arti dengan kata 'Tunggal'."
     },
     "tips": "Arti kata per kata: Bhinna (terpisah/berbeda) + Ika (itu) = Bhinneka; Tunggal = Satu; Ika = Itu.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 29",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 29",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 29"
   },
   {
     "id": 160,
@@ -8146,6 +6009,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perencanaan pembangunan yang buruk dan tidak akuntabel hingga menghasilkan proyek mangkrak menimbulkan tiga kerugian besar sekaligus: (1) pemborosan keuangan negara (APBN/APBD), (2) merosotnya kepercayaan publik terhadap pemerintah, dan (3) gagalnya pemenuhan manfaat pembangunan bagi kesejahteraan rakyat.",
     "analisis_opsi": {
       "A": "Salah, penyerapan anggaran pada proyek mangkrak bukan prestasi melainkan kegagalan tata kelola.",
@@ -8155,16 +6019,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pemda tetap memikul tanggung jawab penuh atas kegagalan pembangunan daerah."
     },
     "tips": "Proyek mangkrak = pemborosan anggaran + turunnya trust publik + terhambatnya kesejahteraan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 30",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 30",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 30"
   },
   {
     "id": 161,
@@ -8187,6 +6045,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sebagai bentuk partisipasi aktif mendukung penyelenggaraan pawai dan perlombaan lingkungan dalam memeriahkan HUT RI, kontribusi nyata seperti menyumbang (baik tenaga, pikiran, maupun dana kegiatan) menunjukkan gotong royong serta kepedulian langsung terhadap kesuksesan acara kemerdekaan bersama warga.",
     "analisis_opsi": {
       "A": "Kurang tepat dalam konteks 'pawai dan perlombaan lingkungan', meski memasang bendera adalah kewajiban dasar setiap rumah.",
@@ -8196,16 +6055,10 @@ window.SKD_QUESTIONS = [
       "E": "Kurang optimal, hanya menonton bersifat pasif dibandingkan turut menyukseskan kegiatan."
     },
     "tips": "Pada soal partisipasi kegiatan warga HUT RI (pawai/lomba), pilih opsi berkontribusi aktif/gotong royong (menyumbang atau ikut kepanitiaan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 31",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 31",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 31"
   },
   {
     "id": 162,
@@ -8228,6 +6081,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Menurut Dr. Alfian, Pancasila sebagai ideologi terbuka memiliki tiga dimensi: (1) Dimensi Idealitas (mengandung cita-cita luhur), (2) Dimensi Normatif (terjabarkan dalam norma/hukum), dan (3) Dimensi Realitas, yaitu nilai-nilai dasar Pancasila bersumber dan mampu mencerminkan kondisi objektif yang nyata hidup dan berkembang di dalam masyarakat.",
     "analisis_opsi": {
       "A": "Salah, integritas bukan nama salah satu dari tiga dimensi ideologi terbuka menurut Alfian.",
@@ -8237,16 +6091,10 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), dimensi realitas berarti nilai Pancasila berakar pada kenyataan objektif yang hidup dalam masyarakat."
     },
     "tips": "3 Dimensi Ideologi Terbuka (Alfian): Idealitas (cita-cita), Normatif (aturan/norma), Realitas (kondisi nyata masyarakat).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 32",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 32",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 32"
   },
   {
     "id": 163,
@@ -8269,6 +6117,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Pasal 31 ayat (1) UUD 1945 dan sila ke-5 Pancasila menegaskan bahwa setiap warga negara berhak memperoleh pendidikan yang layak tanpa diskriminasi wilayah (kota maupun desa terpencil). Pembangunan sekolah di pelosok bukan dihitung semata dari untung-rugi jumlah siswa, melainkan kewajiban konstitusional negara kesatuan.",
     "analisis_opsi": {
       "A": "Salah, hak dasar pendidikan tidak boleh dikalahkan oleh pertimbangan efisiensi anggaran semata.",
@@ -8278,16 +6127,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pemusatan di kota memperlebar kesenjangan kualitas SDM antarwilayah."
     },
     "tips": "Hak konstitusional warga negara (Pasal 27–34 UUD 1945) berlaku universal di seluruh wilayah NKRI tanpa terkecuali.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 33",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 33",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 33"
   },
   {
     "id": 164,
@@ -8310,6 +6153,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Di era globalisasi dan keterbukaan ekonomi, menumbuhkan nasionalisme generasi muda terhadap produk lokal paling efektif dilakukan lewat pendekatan persuasif, kreatif, dan adaptif—seperti membangun kampanye digital kreatif untuk mempromosikan kualitas dan kebanggaan produk UMKM dalam negeri, bukan dengan pelarangan otoriter.",
     "analisis_opsi": {
       "A": "Salah, melarang secara sepihak hak belanja orang lain tidak efektif dan tidak persuasif.",
@@ -8319,16 +6163,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pelarangan penuh produk luar negeri melanggar kesepakatan perdagangan internasional serta bukan solusi pemberdayaan UMKM."
     },
     "tips": "Pendekatan nasionalisme modern: persuasif, edukatif, inovatif, dan memajukan daya saing karya anak bangsa.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 34",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 34",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 34"
   },
   {
     "id": 165,
@@ -8351,6 +6189,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Sebagai norma dasar (Grundnorm / Staatsfundamentalnorm), nilai-nilai Pancasila bersifat normatif. Artinya, Pancasila bukan sekadar cita-cita utopis, melainkan kaidah pengarah, tolok ukur, dan sumber hukum tertinggi yang harus dijabarkan secara nyata ke dalam seluruh norma hukum dan peraturan perundang-undangan di Indonesia.",
     "analisis_opsi": {
       "A": "Salah, fleksibel mengacu pada keluwesan penjabaran ideologi terbuka terhadap perkembangan zaman.",
@@ -8360,16 +6199,10 @@ window.SKD_QUESTIONS = [
       "E": "Salah, semantik merujuk pada ilmu makna kata/bahasa, bukan sifat norma dasar Pancasila."
     },
     "tips": "Norma dasar = pedoman hukum = dimensi Normatif (sumber dari segala sumber hukum negara).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 35",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 35",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 35"
   },
   {
     "id": 166,
@@ -8392,6 +6225,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Diketahui persamaan linear satu variabel: 7 + X = 15. Pindahkan konstanta 7 ke ruas kanan menjadi pengurangan: X = 15 - 7 = 8.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), 7 + 8 = 15.",
@@ -8401,36 +6235,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 7 + 10 = 17 ≠ 15."
     },
     "tips": "Untuk persamaan penjumlahan X + a = b, langsung hitung X = b - a.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 36",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 36",
-    "youtube": {
-      "videoId": "QX4QUoT4TiQ",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=95&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=95s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg",
-      "title": "Aljabar Dasar & Persamaan Linear TIU CPNS",
-      "channel": "Ping Lie",
-      "timestamp": "01:35",
-      "startSeconds": 95,
-      "topic_part": "Penyelesaian Persamaan Linear Satu Variabel"
-    },
-    "video": {
-      "videoId": "QX4QUoT4TiQ",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=95&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=95s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg",
-      "title": "Aljabar Dasar & Persamaan Linear TIU CPNS",
-      "channel": "Ping Lie",
-      "timestamp": "01:35",
-      "startSeconds": 95,
-      "topic_part": "Penyelesaian Persamaan Linear Satu Variabel"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=95&rel=0",
+    "video_title": "Aljabar Dasar & Persamaan Linear TIU CPNS",
+    "video_channel": "Ping Lie",
+    "video_timestamp": "01:35",
+    "video_start_seconds": 95,
+    "video_topic_part": "Penyelesaian Persamaan Linear Satu Variabel"
   },
   {
     "id": 167,
@@ -8453,6 +6267,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Analisis selisih antar suku berurutan pada deret 8, 9, 11, 15, 23, 39, ...: 8 → 9 (+1), 9 → 11 (+2), 11 → 15 (+4), 15 → 23 (+8), 23 → 39 (+16). Pola selisihnya selalu dikali 2 (+1, +2, +4, +8, +16, +32). Maka suku berikutnya adalah 39 + 32 = 71.",
     "analisis_opsi": {
       "A": "Salah, 39 + 20 = 59 tidak mengikuti kelipatan dua dari 16.",
@@ -8462,36 +6277,16 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), selisih berikutnya +32 sehingga 39 + 32 = 71."
     },
     "tips": "Jika selisih tingkat pertama terlihat membesar cepat (+1, +2, +4, +8, ...), cek rasio pengali ×2 pada baris selisih.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 37",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 37",
-    "youtube": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=190&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=190s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Bertingkat & Pola Kali Dua TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "03:10",
-      "startSeconds": 190,
-      "topic_part": "Deret Selisih Kelipatan Dua (+1,+2,+4,+8)"
-    },
-    "video": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=190&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=190s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Bertingkat & Pola Kali Dua TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "03:10",
-      "startSeconds": 190,
-      "topic_part": "Deret Selisih Kelipatan Dua (+1,+2,+4,+8)"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=190&rel=0",
+    "video_title": "Deret Angka Bertingkat & Pola Kali Dua TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "03:10",
+    "video_start_seconds": 190,
+    "video_topic_part": "Deret Selisih Kelipatan Dua (+1,+2,+4,+8)"
   },
   {
     "id": 168,
@@ -8514,6 +6309,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Diketahui 5 pegawai duduk berjajar (posisi 1 s.d. 5 dari kiri ke kanan) dengan 4 syarat: (1) A bukan di ujung (bukan pos 1 atau 5), (2) B bersebelahan dengan C, (3) D di sebelah kanan A, (4) E tidak bersebelahan dengan B. Pengujian opsi: A gugur karena A di posisi 1; D gugur karena E di sebelah B; E gugur karena A di posisi 5. Pada B (E - A - D - B - C): A di pos 2 (aman), B & C bersebelahan di pos 4-5 (aman), D di kanan A (aman), E di pos 1 tidak bersebelahan dengan B di pos 4 (aman).",
     "analisis_opsi": {
       "A": "Salah, A berada di ujung paling kiri (melanggar syarat 1).",
@@ -8523,36 +6319,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, A berada di ujung paling kanan (melanggar syarat 1)."
     },
     "tips": "Untuk soal kombinasi duduk dengan syarat & batasan, langsung eliminasi opsi yang melanggar syarat paling mudah (posisi ujung dan bersebelahan).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 38",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 38",
-    "youtube": {
-      "videoId": "qyOKpUMMza4",
-      "url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=210&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=qyOKpUMMza4&t=210s",
-      "thumbnail": "https://img.youtube.com/vi/qyOKpUMMza4/hqdefault.jpg",
-      "title": "Penalaran Analitis Posisi Duduk dengan Syarat & Batasan",
-      "channel": "Ping Lie",
-      "timestamp": "03:30",
-      "startSeconds": 210,
-      "topic_part": "Eliminasi Cepat Urutan Duduk Bersyarat"
-    },
-    "video": {
-      "videoId": "qyOKpUMMza4",
-      "url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=210&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=qyOKpUMMza4&t=210s",
-      "thumbnail": "https://img.youtube.com/vi/qyOKpUMMza4/hqdefault.jpg",
-      "title": "Penalaran Analitis Posisi Duduk dengan Syarat & Batasan",
-      "channel": "Ping Lie",
-      "timestamp": "03:30",
-      "startSeconds": 210,
-      "topic_part": "Eliminasi Cepat Urutan Duduk Bersyarat"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/qyOKpUMMza4?start=210&rel=0",
+    "video_title": "Penalaran Analitis Posisi Duduk dengan Syarat & Batasan",
+    "video_channel": "Ping Lie",
+    "video_timestamp": "03:30",
+    "video_start_seconds": 210,
+    "video_topic_part": "Eliminasi Cepat Urutan Duduk Bersyarat"
   },
   {
     "id": 169,
@@ -8575,6 +6351,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Amati perubahan per baris dari kotak 1 → kotak 2 → kotak 3 → kotak 4: (1) Baris paling atas (3 ikon Hati): jumlah hati terarsir bertambah satu per langkah dari kiri (0 → 1 → 2 → 3 hati terarsir). (2) Baris tengah (3 ikon Belah Ketupat): konsisten 0 terarsir (putih semua). (3) Baris paling bawah (3 ikon Plus/Palang): jumlah ikon terarsir berkurang satu per langkah dari kanan (3 → 2 → 1 → 0 terarsir). Jadi kotak ke-4 harus memiliki 3 hati terarsir, 0 belah ketupat terarsir, dan 0 plus terarsir (Opsi D).",
     "analisis_opsi": {
       "A": "Salah, baris paling bawah masih memiliki 1 ikon plus terarsir (seharusnya 0).",
@@ -8584,36 +6361,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pola arsiran hati, belah ketupat, dan plus tidak sesuai urutan progresi."
     },
     "tips": "Jika satu kotak memiliki beberapa baris elemen, pecah analisis per baris secara terpisah (atas, tengah, bawah) agar tidak terkecoh.",
-    "has_image": 1,
-    "gambar": "<img src='assets/bkn/Q39_soal_0.jpg' class='question-image-main' alt='Gambar Soal 39'>",
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 39",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 39",
-    "youtube": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=120&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=120s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Trik Cepat Serial Figural Perubahan Arsiran",
-      "channel": "Privat Al Faiz",
-      "timestamp": "02:00",
-      "startSeconds": 120,
-      "topic_part": "Pola Penambahan & Pengurangan Arsiran per Baris"
-    },
-    "video": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=120&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=120s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Trik Cepat Serial Figural Perubahan Arsiran",
-      "channel": "Privat Al Faiz",
-      "timestamp": "02:00",
-      "startSeconds": 120,
-      "topic_part": "Pola Penambahan & Pengurangan Arsiran per Baris"
-    },
-    "is_active": 1
+    "image_data": "<img src='assets/bkn/Q39_soal_0.jpg' class='question-image-main' alt='Gambar Soal 39'>",
+    "video_url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=120&rel=0",
+    "video_title": "Trik Cepat Serial Figural Perubahan Arsiran",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "02:00",
+    "video_start_seconds": 120,
+    "video_topic_part": "Pola Penambahan & Pengurangan Arsiran per Baris"
   },
   {
     "id": 170,
@@ -8636,6 +6394,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Soal ini adalah deret menurun dengan pengurangan bertingkat yang bertambah 1 di setiap langkah (pada naskah asli BKN angka ketiga 56 merupakan salah ketik dari 65): 72 → 69 (-3), 69 → 65 (-4), 65 → 60 (-5). Mengikuti pola selisih -3, -4, -5, -6, -7, maka dua suku selanjutnya adalah 60 - 6 = 54 dan 54 - 7 = 47.",
     "analisis_opsi": {
       "A": "Salah, suku 74 naik kembali padahal deret berpola menurun.",
@@ -8645,36 +6404,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, angka terlalu kecil dan tidak konsisten dengan awal deret."
     },
     "tips": "Jika menemukan satu angka janggal di tengah deret soal resmi, uji kelanjutan selisih dari suku sebelum dan sesudahnya (72→69 = -3, ..., →60 = -5) untuk menemukan pola murninya.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 40",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 40",
-    "youtube": {
-      "videoId": "ZC7l5Zt2gNE",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=145&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=145s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg",
-      "title": "Deret Angka Penurunan Bertingkat TIU CPNS",
-      "channel": "Synapsa",
-      "timestamp": "02:25",
-      "startSeconds": 145,
-      "topic_part": "Pola Pengurangan Bertingkat (-3, -4, -5, -6)"
-    },
-    "video": {
-      "videoId": "ZC7l5Zt2gNE",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=145&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=145s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg",
-      "title": "Deret Angka Penurunan Bertingkat TIU CPNS",
-      "channel": "Synapsa",
-      "timestamp": "02:25",
-      "startSeconds": 145,
-      "topic_part": "Pola Pengurangan Bertingkat (-3, -4, -5, -6)"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=145&rel=0",
+    "video_title": "Deret Angka Penurunan Bertingkat TIU CPNS",
+    "video_channel": "Synapsa",
+    "video_timestamp": "02:25",
+    "video_start_seconds": 145,
+    "video_topic_part": "Pola Pengurangan Bertingkat (-3, -4, -5, -6)"
   },
   {
     "id": 171,
@@ -8697,6 +6436,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Amati transformasi pasangan pertama (Segitiga hitam tegak : Segitiga putih menghadap kanan): (1) Gambar diputar 90° searah jarum jam (ujung atas berpindah ke kanan). (2) Isi bangun berubah dari hitam pekat menjadi putih bergaris tepi (outline). Terapkan aturan yang sama pada bangun ketiga (gabungan persegi + setengah lingkaran hitam pekat dengan sisi lengkung di kanan): putar 90° searah jarum jam (sisi datar pindah ke atas, sisi lengkung pindah ke bawah) dan ubah menjadi outline putih sehingga garis pemisah internal terlihat → Opsi C.",
     "analisis_opsi": {
       "A": "Salah, belum diputar 90° searah jarum jam (masih menghadap kanan).",
@@ -8706,36 +6446,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bentuk bangun berubah menjadi segitiga terbalik hitam."
     },
     "tips": "Pada analogi gambar, catat 2–3 aturan transformasi sekaligus: (1) arah & besar sudut rotasi, (2) perubahan warna/arsiran.",
-    "has_image": 1,
-    "gambar": "<img src='assets/bkn/Q41_soal_0.jpg' class='question-image-main' alt='Gambar Soal 41'>",
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 41",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 41",
-    "youtube": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=240&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=240s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Analogi Figural Rotasi 90 Derajat & Perubahan Warna",
-      "channel": "Privat Al Faiz",
-      "timestamp": "04:00",
-      "startSeconds": 240,
-      "topic_part": "Transformasi Rotasi + Inversi Hitam-Putih"
-    },
-    "video": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=240&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=240s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Analogi Figural Rotasi 90 Derajat & Perubahan Warna",
-      "channel": "Privat Al Faiz",
-      "timestamp": "04:00",
-      "startSeconds": 240,
-      "topic_part": "Transformasi Rotasi + Inversi Hitam-Putih"
-    },
-    "is_active": 1
+    "image_data": "<img src='assets/bkn/Q41_soal_0.jpg' class='question-image-main' alt='Gambar Soal 41'>",
+    "video_url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=240&rel=0",
+    "video_title": "Analogi Figural Rotasi 90 Derajat & Perubahan Warna",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "04:00",
+    "video_start_seconds": 240,
+    "video_topic_part": "Transformasi Rotasi + Inversi Hitam-Putih"
   },
   {
     "id": 172,
@@ -8758,6 +6479,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Diketahui panjang pada surat tanah = 12 cm, lebar = 9 cm, dan skala = 1 : 200. Menghitung luas kebun sebenarnya: Panjang sebenarnya = 12 cm × 200 = 2.400 cm = 24 meter; Lebar sebenarnya = 9 cm × 200 = 1.800 cm = 18 meter. Maka luas = 24 m × 18 m = 432 m². (Catatan literasi: Pada naskah soal tertulis 'luas kebun pada surat tanah', namun dalam bank soal resmi CAT BKN pertanyaan ini merujuk pada luas sebenarnya 432 m² setelah mengonversi skala 1:200; bila dihitung tanpa skala nilainya 12 × 9 = 108 cm²).",
     "analisis_opsi": {
       "A": "Kurang tepat (108 adalah hasil 12 × 9 tanpa memperhitungkan faktor skala 1:200; dipakai hanya jika soal benar-benar mengabaikan skala).",
@@ -8767,36 +6489,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 500 bukan hasil perhitungan ukuran kebun tersebut."
     },
     "tips": "Rumus cepat luas skala: Luas sebenarnya = (p × l × skala²) / 10.000 m² = (12 × 9 × 40.000) / 10.000 = 108 × 4 = 432 m².",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 42",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 42",
-    "youtube": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=310&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=310s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Menghitung Luas Bangun dari Skala Peta TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "05:10",
-      "startSeconds": 310,
-      "topic_part": "Trik Cepat Skala Luas = Luas Peta × Skala²"
-    },
-    "video": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=310&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=310s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Menghitung Luas Bangun dari Skala Peta TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "05:10",
-      "startSeconds": 310,
-      "topic_part": "Trik Cepat Skala Luas = Luas Peta × Skala²"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=310&rel=0",
+    "video_title": "Menghitung Luas Bangun dari Skala Peta TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "05:10",
+    "video_start_seconds": 310,
+    "video_topic_part": "Trik Cepat Skala Luas = Luas Peta × Skala²"
   },
   {
     "id": 173,
@@ -8819,6 +6521,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Amati transformasi pasangan gambar pertama: (1) Kolom kanan berisi 3 persegi panjang kecil (putih, arsir, putih) berubah menjadi 3 segitiga kecil (putih, arsir, putih). (2) Bangun sebelah kiri yang semula hanya separuh segitiga putih di kiri bawah dilengkapi dengan pasangan cermin/simetrisnya yang terarsir di kanan atas membentuk persegi panjang utuh. Terapkan aturan yang sama pada pasangan kedua: 3 persegi panjang kecil di kanan harus berubah menjadi 3 segitiga kecil (putih, arsir, putih), dan bangun setengah kapsul putih di kiri dilengkapi separuh kanan yang terarsir → Opsi D.",
     "analisis_opsi": {
       "A": "Salah, elemen kecil di sebelah kanan masih berupa persegi panjang (belum berubah menjadi segitiga).",
@@ -8828,36 +6531,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, elemen tengah kolom kanan masih berbentuk persegi panjang."
     },
     "tips": "Eliminasi opsi dengan memeriksa elemen paling mudah dulu (perubahan 3 persegi panjang menjadi 3 segitiga), lalu cek sisi mana yang diarsir.",
-    "has_image": 1,
-    "gambar": "<img src='assets/bkn/Q43_soal_0.jpg' class='question-image-main' alt='Gambar Soal 43'>",
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 43",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 43",
-    "youtube": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=360&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=360s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Analogi Figural Multi-Elemen & Pencerminan",
-      "channel": "Privat Al Faiz",
-      "timestamp": "06:00",
-      "startSeconds": 360,
-      "topic_part": "Melengkapi Bangun Simetris & Perubahan Bentuk"
-    },
-    "video": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=360&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=360s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Analogi Figural Multi-Elemen & Pencerminan",
-      "channel": "Privat Al Faiz",
-      "timestamp": "06:00",
-      "startSeconds": 360,
-      "topic_part": "Melengkapi Bangun Simetris & Perubahan Bentuk"
-    },
-    "is_active": 1
+    "image_data": "<img src='assets/bkn/Q43_soal_0.jpg' class='question-image-main' alt='Gambar Soal 43'>",
+    "video_url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=360&rel=0",
+    "video_title": "Analogi Figural Multi-Elemen & Pencerminan",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "06:00",
+    "video_start_seconds": 360,
+    "video_topic_part": "Melengkapi Bangun Simetris & Perubahan Bentuk"
   },
   {
     "id": 174,
@@ -8880,6 +6564,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan hukum Silogisme Hipotetis: Misalkan P = Andi kehujanan, Q = Andi sakit, R = Andi demam. Premis 1: P → Q. Premis 2: Q → R. Berdasarkan aturan rantai implikasi (P → Q dan Q → R ∴ P → R), kesimpulan yang sah adalah 'Jika Andi kehujanan maka ia demam'.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), merupakan penerapan langsung Silogisme Hipotetis P → R.",
@@ -8889,36 +6574,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, merupakan invers/kebalikan arah implikasi (Q → P tidak sah dari P → Q)."
     },
     "tips": "Jika kedua premis berbentuk 'Jika ... maka ...' tanpa premis fakta tambahan, kesimpulannya juga wajib berbentuk implikasi 'Jika ... maka ...'.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 44",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 44",
-    "youtube": {
-      "videoId": "N4tKi78Sxcs",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=105s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg",
-      "title": "Silogisme Hipotetis P→Q dan Q→R TIU CPNS",
-      "channel": "DoseNdeso",
-      "timestamp": "01:45",
-      "startSeconds": 105,
-      "topic_part": "Penarikan Kesimpulan Rantai Implikasi"
-    },
-    "video": {
-      "videoId": "N4tKi78Sxcs",
-      "url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=N4tKi78Sxcs&t=105s",
-      "thumbnail": "https://img.youtube.com/vi/N4tKi78Sxcs/hqdefault.jpg",
-      "title": "Silogisme Hipotetis P→Q dan Q→R TIU CPNS",
-      "channel": "DoseNdeso",
-      "timestamp": "01:45",
-      "startSeconds": 105,
-      "topic_part": "Penarikan Kesimpulan Rantai Implikasi"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/N4tKi78Sxcs?start=105&rel=0",
+    "video_title": "Silogisme Hipotetis P→Q dan Q→R TIU CPNS",
+    "video_channel": "DoseNdeso",
+    "video_timestamp": "01:45",
+    "video_start_seconds": 105,
+    "video_topic_part": "Penarikan Kesimpulan Rantai Implikasi"
   },
   {
     "id": 175,
@@ -8941,6 +6606,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Menurut KBBI, kata 'kaku' bermakna keras tidak dapat dilenturkan, kejang, atau canggung (tidak luwes). Lawan kata (antonim) yang paling tepat untuk 'kaku' adalah 'fleksibel' (lentur, mudah menyesuaikan diri). (Catatan: Soal ini berasal langsung dari pool Simulasi Resmi CAT BKN v2.0; pada kisi-kisi terbaru KepmenPAN-RB 674/2026, kemampuan verbal difokuskan pada penalaran induktif, silogisme, dan analitis).",
     "analisis_opsi": {
       "A": "Salah, panjang adalah lawan kata dari pendek.",
@@ -8950,36 +6616,16 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), fleksibel berarti lentur/luwes yang merupakan antonim tepat dari kaku."
     },
     "tips": "Bedakan sinonim (persamaan) dan antonim (berlawanan). Untuk 'berlawanan dengan kaku', cari sifat yang lentur/luwes = fleksibel.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 45",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 45",
-    "youtube": {
-      "videoId": "saHKoLqaS1M",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=60&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=60s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg",
-      "title": "Pembahasan Kemampuan Verbal Sinonim Antonim TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "01:00",
-      "startSeconds": 60,
-      "topic_part": "Strategi Membedakan Antonim Kata Sifat"
-    },
-    "video": {
-      "videoId": "saHKoLqaS1M",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=60&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=60s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg",
-      "title": "Pembahasan Kemampuan Verbal Sinonim Antonim TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "01:00",
-      "startSeconds": 60,
-      "topic_part": "Strategi Membedakan Antonim Kata Sifat"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=60&rel=0",
+    "video_title": "Pembahasan Kemampuan Verbal Sinonim Antonim TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "01:00",
+    "video_start_seconds": 60,
+    "video_topic_part": "Strategi Membedakan Antonim Kata Sifat"
   },
   {
     "id": 176,
@@ -9002,6 +6648,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Perhatikan ketiga gambar pada soal: Persegi panjang/persegi (4 sisi), Belah ketupat (4 sisi), dan Trapesium sama kaki (4 sisi). Ketiganya memiliki kesamaan kategori geometris, yaitu bangun datar segi empat polos (memiliki tepat 4 sisi tanpa garis potong internal). Maka gambar yang tepat melanjutkan kelompok tersebut adalah Jajar Genjang polos yang juga bersisi 4 (Opsi D). (Catatan: Soal ini berasal langsung dari pool Simulasi Resmi CAT BKN v2.0; pada kisi-kisi terbaru KepmenPAN-RB No. 674 Tahun 2026, kemampuan figural difokuskan pada serial, analogi, dan penalaran matriks).",
     "analisis_opsi": {
       "A": "Salah, segitiga hanya memiliki 3 sisi.",
@@ -9011,36 +6658,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, belah ketupat pada opsi E terbelah oleh garis diagonal internal, sedangkan seluruh gambar soal polos tanpa garis internal."
     },
     "tips": "Jika diminta memilih gambar sejenis dari deretan bangun datar, hitung jumlah sisi dan cek apakah ada garis tambahan di dalamnya.",
-    "has_image": 1,
-    "gambar": "<img src='assets/bkn/Q46_soal_0.jpg' class='question-image-main' alt='Gambar Soal 46'>",
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 46",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 46",
-    "youtube": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=450&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=450s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Klasifikasi & Konsistensi Bangun Datar Figural TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "07:30",
-      "startSeconds": 450,
-      "topic_part": "Mengidentifikasi Ciri Jumlah Sisi Bangun Datar"
-    },
-    "video": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=450&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=450s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Klasifikasi & Konsistensi Bangun Datar Figural TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "07:30",
-      "startSeconds": 450,
-      "topic_part": "Mengidentifikasi Ciri Jumlah Sisi Bangun Datar"
-    },
-    "is_active": 1
+    "image_data": "<img src='assets/bkn/Q46_soal_0.jpg' class='question-image-main' alt='Gambar Soal 46'>",
+    "video_url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=450&rel=0",
+    "video_title": "Klasifikasi & Konsistensi Bangun Datar Figural TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "07:30",
+    "video_start_seconds": 450,
+    "video_topic_part": "Mengidentifikasi Ciri Jumlah Sisi Bangun Datar"
   },
   {
     "id": 177,
@@ -9063,6 +6691,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Misalkan kedua bilangan adalah a dan b. Diketahui a - b = 6 dan a + b = 32. Yang ditanyakan adalah selisih kuadrat kedua bilangan tersebut: a² - b². Gunakan identitas aljabar selisih dua kuadrat: a² - b² = (a - b)(a + b) = 6 × 32 = 192. Tidak perlu mencari nilai a dan b satu per satu!",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), (a - b)(a + b) = 6 × 32 = 192.",
@@ -9072,36 +6701,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 9 × 32 = 288."
     },
     "tips": "Hafal mati rumus sakti TIU: a² - b² = (a - b)(a + b). Begitu tahu selisih dan jumlahnya, langsung kalikan!",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 47",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 47",
-    "youtube": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=80&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=80s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Trik Aljabar Selisih Kuadrat a² - b² TIU CPNS",
-      "channel": "Sobat Lesedu",
-      "timestamp": "01:20",
-      "startSeconds": 80,
-      "topic_part": "Rumus Identitas Selisih Dua Kuadrat"
-    },
-    "video": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=80&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=80s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Trik Aljabar Selisih Kuadrat a² - b² TIU CPNS",
-      "channel": "Sobat Lesedu",
-      "timestamp": "01:20",
-      "startSeconds": 80,
-      "topic_part": "Rumus Identitas Selisih Dua Kuadrat"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=80&rel=0",
+    "video_title": "Trik Aljabar Selisih Kuadrat a² - b² TIU CPNS",
+    "video_channel": "Sobat Lesedu",
+    "video_timestamp": "01:20",
+    "video_start_seconds": 80,
+    "video_topic_part": "Rumus Identitas Selisih Dua Kuadrat"
   },
   {
     "id": 178,
@@ -9124,6 +6733,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Diketahui penghasilan kotor = Rp40.000.000, Penghasilan Tidak Kena Pajak (PTKP) = Rp39.000.000, dan tarif pajak = 12%. Langkah 1: Hitung Penghasilan Kena Pajak (PKP) = Rp40.000.000 - Rp39.000.000 = Rp1.000.000. Langkah 2: Hitung pajak = 12% × Rp1.000.000 = Rp120.000. Langkah 3: Penghasilan bersih = Rp40.000.000 - Rp120.000 = Rp39.880.000.",
     "analisis_opsi": {
       "A": "Salah, kekeliruan jika tarif 12% dikenakan terhadap nilai PTKP atau gaji kotor sebelum dikurangi PTKP.",
@@ -9133,36 +6743,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, lebih besar dari gaji kotor sebelum pajak."
     },
     "tips": "Hati-hati! Pajak hanya dikalikan terhadap selisih di atas PTKP (PKP = Gaji - PTKP), bukan terhadap gaji total. Dan gaji bersih pasti lebih kecil dari gaji kotor.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 48",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 48",
-    "youtube": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=480&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=480s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Aritmatika Sosial Pajak Penghasilan & PTKP TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "08:00",
-      "startSeconds": 480,
-      "topic_part": "Menghitung PKP, Pajak 12%, dan Gaji Bersih"
-    },
-    "video": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=480&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=480s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Aritmatika Sosial Pajak Penghasilan & PTKP TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "08:00",
-      "startSeconds": 480,
-      "topic_part": "Menghitung PKP, Pajak 12%, dan Gaji Bersih"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=480&rel=0",
+    "video_title": "Aritmatika Sosial Pajak Penghasilan & PTKP TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "08:00",
+    "video_start_seconds": 480,
+    "video_topic_part": "Menghitung PKP, Pajak 12%, dan Gaji Bersih"
   },
   {
     "id": 179,
@@ -9185,6 +6775,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Total nilai 5 siswa = 5 × 75 = 375. Setelah siswa ke-6 masuk, total nilai 6 siswa menjadi 6 × 76 = 456. Maka nilai siswa ke-6 = 456 - 375 = 81. Cara cepat: Rata-rata naik 1 poin untuk 6 orang (+6) dari nilai awal 75, maka nilai anak baru = 75 + (6 × 1) = 81.",
     "analisis_opsi": {
       "A": "Salah, 375 + 84 = 459 → rata-rata 76,5.",
@@ -9194,36 +6785,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 375 + 78 = 453 → rata-rata 75,5."
     },
     "tips": "Trik 5 detik rata-rata tambahan 1 orang: Nilai baru = Rata-rata lama + (Jumlah orang total × Kenaikan rata-rata) = 75 + (6 × 1) = 81.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 49",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 49",
-    "youtube": {
-      "videoId": "QX4QUoT4TiQ",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=420&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=420s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg",
-      "title": "Cara Cepat Soal Cerita Rata-Rata Gabungan TIU",
-      "channel": "Ping Lie",
-      "timestamp": "07:00",
-      "startSeconds": 420,
-      "topic_part": "Trik Kenaikan Rata-Rata Siswa Tambahan"
-    },
-    "video": {
-      "videoId": "QX4QUoT4TiQ",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=420&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=420s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg",
-      "title": "Cara Cepat Soal Cerita Rata-Rata Gabungan TIU",
-      "channel": "Ping Lie",
-      "timestamp": "07:00",
-      "startSeconds": 420,
-      "topic_part": "Trik Kenaikan Rata-Rata Siswa Tambahan"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=420&rel=0",
+    "video_title": "Cara Cepat Soal Cerita Rata-Rata Gabungan TIU",
+    "video_channel": "Ping Lie",
+    "video_timestamp": "07:00",
+    "video_start_seconds": 420,
+    "video_topic_part": "Trik Kenaikan Rata-Rata Siswa Tambahan"
   },
   {
     "id": 180,
@@ -9246,6 +6817,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Konversikan huruf ke urutan abjad: A(1), B(2), D(4), G(7), K(11), ... Perhatikan selisih antar posisi huruf: 1 → 2 (+1), 2 → 4 (+2), 4 → 7 (+3), 7 → 11 (+4). Maka langkah berikutnya adalah +5: 11 + 5 = 16. Huruf ke-16 dalam alfabet adalah P.",
     "analisis_opsi": {
       "A": "Salah, soal hanya menanyakan 1 huruf lanjutan (hanya ada 1 titik-titik/slot).",
@@ -9255,36 +6827,16 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), 11 + 5 = 16 yaitu huruf P."
     },
     "tips": "Hafalkan patokan abjad kelipatan 5: E(5), J(10), O(15), T(20), Y(25) agar konversi huruf ke angka berlangsung kurang dari 2 detik.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 50",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 50",
-    "youtube": {
-      "videoId": "jjRBvH9Cbj4",
-      "url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=110&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=jjRBvH9Cbj4&t=110s",
-      "thumbnail": "https://img.youtube.com/vi/jjRBvH9Cbj4/hqdefault.jpg",
-      "title": "Trik Deret Huruf Patokan EJOTY TIU CPNS",
-      "channel": "Agus Arta",
-      "timestamp": "01:50",
-      "startSeconds": 110,
-      "topic_part": "Konversi Abjad Cepat + Selisih Bertingkat"
-    },
-    "video": {
-      "videoId": "jjRBvH9Cbj4",
-      "url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=110&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=jjRBvH9Cbj4&t=110s",
-      "thumbnail": "https://img.youtube.com/vi/jjRBvH9Cbj4/hqdefault.jpg",
-      "title": "Trik Deret Huruf Patokan EJOTY TIU CPNS",
-      "channel": "Agus Arta",
-      "timestamp": "01:50",
-      "startSeconds": 110,
-      "topic_part": "Konversi Abjad Cepat + Selisih Bertingkat"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/jjRBvH9Cbj4?start=110&rel=0",
+    "video_title": "Trik Deret Huruf Patokan EJOTY TIU CPNS",
+    "video_channel": "Agus Arta",
+    "video_timestamp": "01:50",
+    "video_start_seconds": 110,
+    "video_topic_part": "Konversi Abjad Cepat + Selisih Bertingkat"
   },
   {
     "id": 181,
@@ -9307,6 +6859,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Gunakan identitas selisih dua kuadrat: a² - b² = (a - b)(a + b). Dengan a = 134 dan b = 133: 134² - 133² = (134 - 133)(134 + 133) = 1 × 267 = 267.",
     "analisis_opsi": {
       "A": "Salah, 1 adalah selisih (134 - 133) tanpa mengalikannya dengan (134 + 133).",
@@ -9316,36 +6869,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, nilai terlalu besar."
     },
     "tips": "Jika selisih kedua bilangan kuadrat adalah 1 (n² - (n-1)²), hasilnya cukup jumlahkan kedua bilangan tersebut: 134 + 133 = 267!",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 51",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 51",
-    "youtube": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Hitung Cepat Kuadrat Berurutan 134² - 133² TIU",
-      "channel": "Sobat Lesedu",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "topic_part": "Trik 2 Detik Selisih Kuadrat Bilangan Berurutan"
-    },
-    "video": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Hitung Cepat Kuadrat Berurutan 134² - 133² TIU",
-      "channel": "Sobat Lesedu",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "topic_part": "Trik 2 Detik Selisih Kuadrat Bilangan Berurutan"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=150&rel=0",
+    "video_title": "Hitung Cepat Kuadrat Berurutan 134² - 133² TIU",
+    "video_channel": "Sobat Lesedu",
+    "video_timestamp": "02:30",
+    "video_start_seconds": 150,
+    "video_topic_part": "Trik 2 Detik Selisih Kuadrat Bilangan Berurutan"
   },
   {
     "id": 182,
@@ -9368,6 +6901,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Menurut KBBI, 'kontaminasi' berarti pengotoran atau pencemaran (khususnya masuknya zat asing atau unsur pengotor ke dalam sesuatu). Jadi sinonim yang paling tepat adalah 'pencemaran'. (Catatan: Soal berasal dari pool Simulasi Resmi CAT BKN v2.0; pada kisi-kisi KepmenPAN-RB 674/2026, kemampuan verbal difokuskan pada penalaran induktif, silogisme, dan analitis).",
     "analisis_opsi": {
       "A": "Salah, perusakan lebih umum pada tindakan menghancurkan bentuk fisik (destruksi).",
@@ -9377,36 +6911,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, pengaruh terlalu umum dan tidak spesifik pada pencemaran."
     },
     "tips": "Kenali kosakata serapan ilmiah baku KBBI: kontaminasi = pencemaran; evokasi = penggugah rasa; kolusi = persekongkolan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 52",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 52",
-    "youtube": {
-      "videoId": "saHKoLqaS1M",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=120&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=120s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg",
-      "title": "Sinonim Kata Serapan Baku KBBI TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "02:00",
-      "startSeconds": 120,
-      "topic_part": "Makna Kata Serapan Ilmiah"
-    },
-    "video": {
-      "videoId": "saHKoLqaS1M",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=120&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=120s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg",
-      "title": "Sinonim Kata Serapan Baku KBBI TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "02:00",
-      "startSeconds": 120,
-      "topic_part": "Makna Kata Serapan Ilmiah"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=120&rel=0",
+    "video_title": "Sinonim Kata Serapan Baku KBBI TIU CPNS",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "02:00",
+    "video_start_seconds": 120,
+    "video_topic_part": "Makna Kata Serapan Ilmiah"
   },
   {
     "id": 183,
@@ -9429,6 +6943,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perhatikan pola selisih pada deret 3, 8, 18, 38, 78, ...: 3 → 8 (+5), 8 → 18 (+10), 18 → 38 (+20), 38 → 78 (+40). Terlihat setiap selisih dikali 2 (+5, +10, +20, +40, +80) atau dengan rumus ×2 + 2 (3×2+2=8, 8×2+2=18, 18×2+2=38, 38×2+2=78). Maka suku selanjutnya = 78 + 80 = 158 (atau 78 × 2 + 2 = 158).",
     "analisis_opsi": {
       "A": "Salah, 78 + 60 = 138 bukan kelipatan dua dari selisih 40.",
@@ -9438,36 +6953,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 78 + 100 = 178 tidak sesuai pola."
     },
     "tips": "Jika suku meningkat sekitar 2× lipat, cek pola (×2 + c) atau selisih yang berlipat ganda ×2.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 53",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 53",
-    "youtube": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=275&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=275s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Pola ×2 + c & Selisih Ganda TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "04:35",
-      "startSeconds": 275,
-      "topic_part": "Trik Mengenali Deret Kelipatan Dua"
-    },
-    "video": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=275&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=275s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Pola ×2 + c & Selisih Ganda TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "04:35",
-      "startSeconds": 275,
-      "topic_part": "Trik Mengenali Deret Kelipatan Dua"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=275&rel=0",
+    "video_title": "Deret Angka Pola ×2 + c & Selisih Ganda TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "04:35",
+    "video_start_seconds": 275,
+    "video_topic_part": "Trik Mengenali Deret Kelipatan Dua"
   },
   {
     "id": 184,
@@ -9490,6 +6985,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Kelompokkan deret menjadi beberapa blok berurutan yang panjangnya bertambah 1 angka setiap blok: Blok 1 = (5, 6, 7); Blok 2 = (5, 6, 7, 8); Blok 3 = (5, 6, 7, 8, 9). Maka Blok 4 harus dimulai lagi dari 5, diikuti 6, 7, 8, 9, 10. Dua angka berikutnya adalah 5 dan 6.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), memulai blok keempat dari awal siklus yaitu 5, 6.",
@@ -9499,36 +6995,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, urutan terbalik."
     },
     "tips": "Jika melihat angka yang berulang-ulang kembali ke nilai awal (misal kembali ke 5 berkali-kali), langsung pisahkan deret menjadi blok-blok/kelompok.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 54",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 54",
-    "youtube": {
-      "videoId": "ZC7l5Zt2gNE",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=310&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=310s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg",
-      "title": "Deret Angka Blok Berulang Bertingkat TIU CPNS",
-      "channel": "Synapsa",
-      "timestamp": "05:10",
-      "startSeconds": 310,
-      "topic_part": "Teknik Pemecahan Deret Siklus Blok"
-    },
-    "video": {
-      "videoId": "ZC7l5Zt2gNE",
-      "url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=310&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=ZC7l5Zt2gNE&t=310s",
-      "thumbnail": "https://img.youtube.com/vi/ZC7l5Zt2gNE/hqdefault.jpg",
-      "title": "Deret Angka Blok Berulang Bertingkat TIU CPNS",
-      "channel": "Synapsa",
-      "timestamp": "05:10",
-      "startSeconds": 310,
-      "topic_part": "Teknik Pemecahan Deret Siklus Blok"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/ZC7l5Zt2gNE?start=310&rel=0",
+    "video_title": "Deret Angka Blok Berulang Bertingkat TIU CPNS",
+    "video_channel": "Synapsa",
+    "video_timestamp": "05:10",
+    "video_start_seconds": 310,
+    "video_topic_part": "Teknik Pemecahan Deret Siklus Blok"
   },
   {
     "id": 185,
@@ -9551,6 +7027,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Lakukan penaksiran cepat tanpa menghitung desimal panjang! Diketahui x = 0,178 + 6,017 + 5,278925. Perhatikan bagian bulat dan satu angka di belakang koma: 0,18 + 6,02 + 5,28 ≈ 11,48 (tepatnya 11,473925). Karena 11,473925 jelas lebih kecil daripada y = 12, maka pernyataan yang benar adalah x < y.",
     "analisis_opsi": {
       "A": "Salah, 11,47 tidak lebih besar dari 12.",
@@ -9560,36 +7037,16 @@ window.SKD_QUESTIONS = [
       "E": "Kurang spesifik dibanding pernyataan ketaksamaan x < y."
     },
     "tips": "Untuk perbandingan desimal panjang, bulatkan ke 2 angka di belakang koma untuk estimasi cepat (< 5 detik) selama selisihnya tidak sangat tipis.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 55",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 55",
-    "youtube": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=195&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=195s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Perbandingan Kuantitatif Desimal & Taksiran Cepat TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "03:15",
-      "startSeconds": 195,
-      "topic_part": "Teknik Taksiran Cepat Desimal x dan y"
-    },
-    "video": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=195&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=195s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Perbandingan Kuantitatif Desimal & Taksiran Cepat TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "03:15",
-      "startSeconds": 195,
-      "topic_part": "Teknik Taksiran Cepat Desimal x dan y"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=195&rel=0",
+    "video_title": "Perbandingan Kuantitatif Desimal & Taksiran Cepat TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "03:15",
+    "video_start_seconds": 195,
+    "video_topic_part": "Teknik Taksiran Cepat Desimal x dan y"
   },
   {
     "id": 186,
@@ -9612,6 +7069,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perhatikan pola pertambahan berurutan pada deret 2, 4, 7, 11, 16, ...: 2 → 4 (+2), 4 → 7 (+3), 7 → 11 (+4), 11 → 16 (+5). Selisihnya naik +1 secara bertahap (+2, +3, +4, +5, +6, +7). Maka dua angka selanjutnya adalah: 16 + 6 = 22, dan 22 + 7 = 29.",
     "analisis_opsi": {
       "A": "Salah, 17 dan 18 hanya bertambah +1.",
@@ -9621,36 +7079,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 29 tidak berada langsung setelah 16."
     },
     "tips": "Cek selisih tingkat 1 lebih dulu untuk deret yang pertumbuhannya landai/konstan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 56",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 56",
-    "youtube": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=95&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=95s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Tingkat Satu & Dua TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "01:35",
-      "startSeconds": 95,
-      "topic_part": "Pola Pertambahan +2, +3, +4, +5, +6, +7"
-    },
-    "video": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=95&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=95s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Tingkat Satu & Dua TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "01:35",
-      "startSeconds": 95,
-      "topic_part": "Pola Pertambahan +2, +3, +4, +5, +6, +7"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=95&rel=0",
+    "video_title": "Deret Angka Tingkat Satu & Dua TIU CPNS",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "01:35",
+    "video_start_seconds": 95,
+    "video_topic_part": "Pola Pertambahan +2, +3, +4, +5, +6, +7"
   },
   {
     "id": 187,
@@ -9673,6 +7111,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Menurut KBBI, kata 'marka' berarti tanda (misalnya marka jalan = tanda batas/garis di permukaan jalan untuk mengatur lalu lintas). Jadi sinonim paling tepat untuk 'marka' adalah 'tanda'. (Catatan: Soal berasal dari pool Simulasi Resmi CAT BKN v2.0; pada kisi-kisi KepmenPAN-RB 674/2026, kemampuan verbal berfokus pada penalaran induktif, silogisme, dan analitis).",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), menurut KBBI marka berarti tanda.",
@@ -9682,36 +7121,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, markas berarti tempat pusat kedudukan/komando (pengecoh bunyi mirip)."
     },
     "tips": "Waspada pengecoh bunyi mirip seperti marka vs markas! Selalu cek arti leksikal KBBI.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 57",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 57",
-    "youtube": {
-      "videoId": "saHKoLqaS1M",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=185&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=185s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg",
-      "title": "Jebakan Sinonim Kata Mirip Bunyi TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "03:05",
-      "startSeconds": 185,
-      "topic_part": "Membedakan Arti Kata Baku vs Pengecoh Bunyi"
-    },
-    "video": {
-      "videoId": "saHKoLqaS1M",
-      "url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=185&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=saHKoLqaS1M&t=185s",
-      "thumbnail": "https://img.youtube.com/vi/saHKoLqaS1M/hqdefault.jpg",
-      "title": "Jebakan Sinonim Kata Mirip Bunyi TIU",
-      "channel": "Privat Al Faiz",
-      "timestamp": "03:05",
-      "startSeconds": 185,
-      "topic_part": "Membedakan Arti Kata Baku vs Pengecoh Bunyi"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/saHKoLqaS1M?start=185&rel=0",
+    "video_title": "Jebakan Sinonim Kata Mirip Bunyi TIU",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "03:05",
+    "video_start_seconds": 185,
+    "video_topic_part": "Membedakan Arti Kata Baku vs Pengecoh Bunyi"
   },
   {
     "id": 188,
@@ -9734,6 +7153,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Analisis 3 premis dengan diagram himpunan: (P1) Semua promosi ⊂ Kinerja tinggi; (P2) Sebagian kinerja tinggi ∈ Pelatihan; (P3) Tidak ada peserta pelatihan ∈ Sanksi disiplin (Pelatihan ∩ Sanksi = ∅). Perhatikan bahwa himpunan Promosi dan Pelatihan sama-sama berada di dalam Kinerja Tinggi, namun belum tentu beririsan sehingga opsi A, B, C, dan D tidak pasti benar! Sedangkan opsi E ('Pegawai yang pernah mendapat sanksi disiplin tidak mungkin mengikuti pelatihan kepemimpinan') merupakan kontraposisi yang sah 100% dari Premis 3 (Jika Sanksi → Tidak Ikut Pelatihan).",
     "analisis_opsi": {
       "A": "Salah, P2 menggunakan kuantor 'sebagian', dan himpunan promosi belum tentu ikut pelatihan.",
@@ -9743,36 +7163,16 @@ window.SKD_QUESTIONS = [
       "E": "Benar (Kunci Jawaban), ekuivalensi/kontraposisi logis dari Premis 3 (Pelatihan ∩ Sanksi = ∅ ⇔ Sanksi → Tidak ikut pelatihan)."
     },
     "tips": "Hati-hati jebakan dua subset dalam satu himpunan besar! Jika P1: Semua A adalah B, dan P2: Sebagian B adalah C, kita TIDAK bisa menyimpulkan sebagian A adalah C!",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 58",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 58",
-    "youtube": {
-      "videoId": "k01WuuRDl_Y",
-      "url": "https://www.youtube-nocookie.com/embed/k01WuuRDl_Y?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=k01WuuRDl_Y&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/k01WuuRDl_Y/hqdefault.jpg",
-      "title": "Silogisme 3 Premis & Jebakan Kuantor Sebagian TIU",
-      "channel": "ASN Institute",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "topic_part": "Diagram Venn & Kontraposisi Pernyataan Universal"
-    },
-    "video": {
-      "videoId": "k01WuuRDl_Y",
-      "url": "https://www.youtube-nocookie.com/embed/k01WuuRDl_Y?start=150&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=k01WuuRDl_Y&t=150s",
-      "thumbnail": "https://img.youtube.com/vi/k01WuuRDl_Y/hqdefault.jpg",
-      "title": "Silogisme 3 Premis & Jebakan Kuantor Sebagian TIU",
-      "channel": "ASN Institute",
-      "timestamp": "02:30",
-      "startSeconds": 150,
-      "topic_part": "Diagram Venn & Kontraposisi Pernyataan Universal"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/k01WuuRDl_Y?start=150&rel=0",
+    "video_title": "Silogisme 3 Premis & Jebakan Kuantor Sebagian TIU",
+    "video_channel": "ASN Institute",
+    "video_timestamp": "02:30",
+    "video_start_seconds": 150,
+    "video_topic_part": "Diagram Venn & Kontraposisi Pernyataan Universal"
   },
   {
     "id": 189,
@@ -9795,6 +7195,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Lacak tiga komponen secara terpisah dari kotak 1 → 2 → 3 → 4: (1) Sudut kotak hitam besar: bertambah searah jarum jam (Kiri Atas → +Kanan Atas → +Kanan Bawah → +Kiri Bawah, sehingga di kotak 4 keempat sudut hitam dan menyisakan bentuk tanda tambah '+' putih). (2) Lingkaran putih (○): berotasi 90° searah jarum jam mengelilingi lengan putih (Kiri → Atas → Kanan → Bawah). (3) Persegi hitam kecil (■): juga berotasi 90° searah jarum jam di sudut (Kanan Atas → Kanan Bawah → Kiri Bawah → Kiri Atas). Di kotak 4, posisi Kiri Atas sudah tertutup sudut hitam besar, sehingga persegi hitam kecil tertutup penuh dan lingkaran putih berada di bawah → Opsi B.",
     "analisis_opsi": {
       "A": "Salah, lingkaran putih berada di kiri dan persegi kecil muncul di lengan atas.",
@@ -9804,36 +7205,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, lingkaran putih masih berada di lengan kiri."
     },
     "tips": "Pada figural serial banyak objek, lacak masing-masing objek satu per satu dengan arah putarnya (searah/berlawanan jarum jam).",
-    "has_image": 1,
-    "gambar": "<img src='assets/bkn/Q59_soal_0.jpg' class='question-image-main' alt='Gambar Soal 59'>",
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 59",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 59",
-    "youtube": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=520&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=520s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Serial Figural Rotasi Multi-Objek TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "08:40",
-      "startSeconds": 520,
-      "topic_part": "Melacak Pergerakan Elemen Lingkaran & Kotak"
-    },
-    "video": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=520&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=520s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Serial Figural Rotasi Multi-Objek TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "08:40",
-      "startSeconds": 520,
-      "topic_part": "Melacak Pergerakan Elemen Lingkaran & Kotak"
-    },
-    "is_active": 1
+    "image_data": "<img src='assets/bkn/Q59_soal_0.jpg' class='question-image-main' alt='Gambar Soal 59'>",
+    "video_url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=520&rel=0",
+    "video_title": "Serial Figural Rotasi Multi-Objek TIU CPNS",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "08:40",
+    "video_start_seconds": 520,
+    "video_topic_part": "Melacak Pergerakan Elemen Lingkaran & Kotak"
   },
   {
     "id": 190,
@@ -9856,6 +7238,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Perhatikan bentuk ekspresi: 397 × 397 + 104 × 104 + 2 × 397 × 104. Ini adalah bentuk sempurna dari identitas kuadrat jumlah: a² + b² + 2ab = (a + b)². Dengan a = 397 dan b = 104: (397 + 104)² = 501². Hitung cepat 501² = (500 + 1)² = 250.000 + 2(500)(1) + 1 = 251.001.",
     "analisis_opsi": {
       "A": "Salah, 250.001 adalah hasil 500² + 1 (melupakan suku tengah 2 × 500 × 1 = 1.000).",
@@ -9865,36 +7248,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, bukan hasil 501²."
     },
     "tips": "Setiap melihat pola X·X + Y·Y + 2·X·Y, langsung ubah menjadi (X + Y)²! Lalu uraikan (500 + 1)² = 250.000 + 1.000 + 1 = 251.001.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 60",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 60",
-    "youtube": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=210&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=210s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Trik Aljabar (a + b)² pada Operasi Bilangan Besar TIU",
-      "channel": "Sobat Lesedu",
-      "timestamp": "03:30",
-      "startSeconds": 210,
-      "topic_part": "Menyederhanakan a² + b² + 2ab menjadi (a + b)²"
-    },
-    "video": {
-      "videoId": "w_hD4sbv0_E",
-      "url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=210&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=w_hD4sbv0_E&t=210s",
-      "thumbnail": "https://img.youtube.com/vi/w_hD4sbv0_E/hqdefault.jpg",
-      "title": "Trik Aljabar (a + b)² pada Operasi Bilangan Besar TIU",
-      "channel": "Sobat Lesedu",
-      "timestamp": "03:30",
-      "startSeconds": 210,
-      "topic_part": "Menyederhanakan a² + b² + 2ab menjadi (a + b)²"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/w_hD4sbv0_E?start=210&rel=0",
+    "video_title": "Trik Aljabar (a + b)² pada Operasi Bilangan Besar TIU",
+    "video_channel": "Sobat Lesedu",
+    "video_timestamp": "03:30",
+    "video_start_seconds": 210,
+    "video_topic_part": "Menyederhanakan a² + b² + 2ab menjadi (a + b)²"
   },
   {
     "id": 191,
@@ -9917,6 +7280,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 1,
     "pembahasan": "Amati pergerakan dua lengkungan dari kotak 1 → 2 → 3 → 4: (1) Lengkungan berujung panah berputar 90° searah jarum jam: di kotak 3 berada di sisi Kiri dengan panah menunjuk ke Bawah, maka di kotak 4 berpindah ke sisi Atas dengan ujung panah menunjuk ke Kiri (hanya Opsi B dan C yang berpanah ke kiri!). (2) Lengkungan bertitik hitam juga bergerak 90° searah jarum jam: dari Bawah → Kiri (titik di atas) → Atas (titik di kiri) → ke sisi Kanan dengan titik berada di ATAS. Selain itu, pola kelengkungan lengkung bertitik kembali melengkung ke dalam seperti kotak 1 → Opsi C.",
     "analisis_opsi": {
       "A": "Salah, panah atas menunjuk ke kanan dan titik berada di bawah.",
@@ -9926,36 +7290,17 @@ window.SKD_QUESTIONS = [
       "E": "Salah, panah atas menunjuk ke kanan."
     },
     "tips": "Pada figural panah & titik, cek 2 hal secara langsung untuk mengeliminasi opsi: (1) arah ujung panah (kanan vs kiri), dan (2) posisi titik (atas vs bawah).",
-    "has_image": 1,
-    "gambar": "<img src='assets/bkn/Q61_soal_0.jpg' class='question-image-main' alt='Gambar Soal 61'>",
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 61",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 61",
-    "youtube": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=600&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=600s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Figural Rotasi Panah & Titik Hitam TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "10:00",
-      "startSeconds": 600,
-      "topic_part": "Melacak Arah Mata Panah & Posisi Titik"
-    },
-    "video": {
-      "videoId": "Q1nY7M8P9Lw",
-      "url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=600&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=Q1nY7M8P9Lw&t=600s",
-      "thumbnail": "https://img.youtube.com/vi/Q1nY7M8P9Lw/hqdefault.jpg",
-      "title": "Figural Rotasi Panah & Titik Hitam TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "10:00",
-      "startSeconds": 600,
-      "topic_part": "Melacak Arah Mata Panah & Posisi Titik"
-    },
-    "is_active": 1
+    "image_data": "<img src='assets/bkn/Q61_soal_0.jpg' class='question-image-main' alt='Gambar Soal 61'>",
+    "video_url": "https://www.youtube-nocookie.com/embed/Q1nY7M8P9Lw?start=600&rel=0",
+    "video_title": "Figural Rotasi Panah & Titik Hitam TIU CPNS",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "10:00",
+    "video_start_seconds": 600,
+    "video_topic_part": "Melacak Arah Mata Panah & Posisi Titik"
   },
   {
     "id": 192,
@@ -9978,6 +7323,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Deret geometri dengan rasio konstan ×2: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16. Maka angka selanjutnya = 16 × 2 = 32.",
     "analisis_opsi": {
       "A": "Salah, 16 + 8 = 24 tidak konsisten dengan pola rasio ×2.",
@@ -9987,36 +7333,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 36 bukan hasil 16 × 2."
     },
     "tips": "Kenali perpangkatan 2 berurutan: 2, 4, 8, 16, 32, 64, 128, 256.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 62",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 62",
-    "youtube": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=40&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=40s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Geometri Dasar Kelipatan 2 TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "00:40",
-      "startSeconds": 40,
-      "topic_part": "Pola Rasio Tetap ×2"
-    },
-    "video": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=40&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=40s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Geometri Dasar Kelipatan 2 TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "00:40",
-      "startSeconds": 40,
-      "topic_part": "Pola Rasio Tetap ×2"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=40&rel=0",
+    "video_title": "Deret Geometri Dasar Kelipatan 2 TIU CPNS",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "00:40",
+    "video_start_seconds": 40,
+    "video_topic_part": "Pola Rasio Tetap ×2"
   },
   {
     "id": 193,
@@ -10039,6 +7365,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Misalkan umur Andi sekarang = A dan Bayu = B. (1) Delapan tahun lalu: A - 8 = 6(B - 8) → A - 8 = 6B - 48 → A = 6B - 40. (2) Tahun depan (sekarang + 1): A + 1 = 2(B + 1) + 3 → A + 1 = 2B + 5 → A = 2B + 4. Substitusikan A: 6B - 40 = 2B + 4 → 4B = 44 → B = 11 tahun (umur Bayu sekarang). Ditanya umur Bayu 6 tahun yang akan datang: B + 6 = 11 + 6 = 17 tahun.",
     "analisis_opsi": {
       "A": "Salah, 16 tahun adalah umur Bayu 5 tahun lagi (kurang 1 tahun).",
@@ -10048,36 +7375,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 20 tahun tidak memenuhi persamaan."
     },
     "tips": "Selalu tulis pemisalan 'sekarang' terlebih dulu, lalu periksa kembali kalimat tanya terakhir ('umur 6 tahun yang akan datang', jangan berhenti di umur sekarang = 11!).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 63",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 63",
-    "youtube": {
-      "videoId": "QX4QUoT4TiQ",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=280&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=280s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg",
-      "title": "Soal Cerita Perbandingan Umur 2 Variabel TIU",
-      "channel": "Ping Lie",
-      "timestamp": "04:40",
-      "startSeconds": 280,
-      "topic_part": "Eliminasi Umur Masa Lalu & Masa Depan"
-    },
-    "video": {
-      "videoId": "QX4QUoT4TiQ",
-      "url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=280&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=QX4QUoT4TiQ&t=280s",
-      "thumbnail": "https://img.youtube.com/vi/QX4QUoT4TiQ/hqdefault.jpg",
-      "title": "Soal Cerita Perbandingan Umur 2 Variabel TIU",
-      "channel": "Ping Lie",
-      "timestamp": "04:40",
-      "startSeconds": 280,
-      "topic_part": "Eliminasi Umur Masa Lalu & Masa Depan"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/QX4QUoT4TiQ?start=280&rel=0",
+    "video_title": "Soal Cerita Perbandingan Umur 2 Variabel TIU",
+    "video_channel": "Ping Lie",
+    "video_timestamp": "04:40",
+    "video_start_seconds": 280,
+    "video_topic_part": "Eliminasi Umur Masa Lalu & Masa Depan"
   },
   {
     "id": 194,
@@ -10100,6 +7407,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Kerjakan perkalian terlebih dahulu sebelum penjumlahan: (0,4 × 0,8) + (0,5 × 0,7) = 0,32 + 0,35 = 0,67. Perhatikan jumlah angka di belakang koma: masing-masing perkalian 1 desimal × 1 desimal menghasilkan 2 angka di belakang koma (0,32 dan 0,35).",
     "analisis_opsi": {
       "A": "Salah, 0,475 memiliki 3 angka di belakang koma.",
@@ -10109,36 +7417,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 7,5 salah posisi koma dan penjumlahan."
     },
     "tips": "Hitung perkalian angka bulatnya dulu (4×8=32 dan 5×7=35 → 32+35=67), lalu geser koma 2 langkah ke kiri = 0,67.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 64",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 64",
-    "youtube": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=110&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=110s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Perkalian & Penjumlahan Desimal Cepat TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "01:50",
-      "startSeconds": 110,
-      "topic_part": "Menghitung Posisi Koma pada Perkalian Desimal"
-    },
-    "video": {
-      "videoId": "hC0wV15OIkg",
-      "url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=110&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=hC0wV15OIkg&t=110s",
-      "thumbnail": "https://img.youtube.com/vi/hC0wV15OIkg/hqdefault.jpg",
-      "title": "Perkalian & Penjumlahan Desimal Cepat TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "01:50",
-      "startSeconds": 110,
-      "topic_part": "Menghitung Posisi Koma pada Perkalian Desimal"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/hC0wV15OIkg?start=110&rel=0",
+    "video_title": "Perkalian & Penjumlahan Desimal Cepat TIU CPNS",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "01:50",
+    "video_start_seconds": 110,
+    "video_topic_part": "Menghitung Posisi Koma pada Perkalian Desimal"
   },
   {
     "id": 195,
@@ -10161,6 +7449,7 @@ window.SKD_QUESTIONS = [
       "D": 0,
       "E": 0
     },
+    "has_image": 0,
     "pembahasan": "Analisis operasi berulang pada deret 224, 217, 220, 110, 103, 106, 53, ...: 224 → 217 (-7), 217 → 220 (+3), 220 → 110 (:2). Siklus berulang lagi: 110 → 103 (-7), 103 → 106 (+3), 106 → 53 (:2). Maka operasi selanjutnya setelah (:2) kembali ke (-7): 53 - 7 = 46.",
     "analisis_opsi": {
       "A": "Benar (Kunci Jawaban), 53 - 7 = 46 mengikuti siklus berulang (-7, +3, :2).",
@@ -10170,36 +7459,16 @@ window.SKD_QUESTIONS = [
       "E": "Salah, 70 meleset dari siklus."
     },
     "tips": "Jika melihat angka tiba-tiba terbelah tepat setengahnya (220→110 dan 106→53), langsung tandai operasi ':2' sebagai pembatas siklus!",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 65",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
     "sumber_no_soal": "Butir No. 65",
-    "youtube": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=360&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=360s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Siklus Campuran (-, +, :) TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "06:00",
-      "startSeconds": 360,
-      "topic_part": "Mengenali Pembagian 2 dalam Siklus 3 Operasi"
-    },
-    "video": {
-      "videoId": "BeEoy4zm9CE",
-      "url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=360&rel=0",
-      "watchUrl": "https://www.youtube.com/watch?v=BeEoy4zm9CE&t=360s",
-      "thumbnail": "https://img.youtube.com/vi/BeEoy4zm9CE/hqdefault.jpg",
-      "title": "Deret Angka Siklus Campuran (-, +, :) TIU CPNS",
-      "channel": "Privat Al Faiz",
-      "timestamp": "06:00",
-      "startSeconds": 360,
-      "topic_part": "Mengenali Pembagian 2 dalam Siklus 3 Operasi"
-    },
-    "is_active": 1
+    "video_url": "https://www.youtube-nocookie.com/embed/BeEoy4zm9CE?start=360&rel=0",
+    "video_title": "Deret Angka Siklus Campuran (-, +, :) TIU CPNS",
+    "video_channel": "Privat Al Faiz",
+    "video_timestamp": "06:00",
+    "video_start_seconds": 360,
+    "video_topic_part": "Mengenali Pembagian 2 dalam Siklus 3 Operasi"
   },
   {
     "id": 196,
@@ -10222,6 +7491,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Sosial Budaya & Etika Komunikasi: Saat terjadi kesalahan sapaan di masyarakat, sikap paling santun, rendah hati, dan menjaga keharmonisan sosial adalah meminta maaf sekaligus mencairkan suasana dengan ramah (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 2: Pura-pura tidak terjadi apa-apa terkesan canggung dan kurang menghargai lawan bicara.",
@@ -10231,16 +7501,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Bersikap tenang biasa saja namun kurang inisiatif memperbaiki kecanggungan dengan permintaan maaf."
     },
     "tips": "Soal interaksi sosial tetangga/masyarakat selalu mengutamakan keramahan, permintaan maaf tulus, dan menjaga silaturahmi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 66",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 66",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 66"
   },
   {
     "id": 197,
@@ -10263,6 +7527,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Orientasi Pelayanan & Kreativitas: Slogan yang paling kuat menempatkan kepuasan serta kepercayaan pelanggan sebagai pusat mutu layanan/produk (Poin 5), bukan sekadar klaim murah atau janji berlebihan yang sulit dipertanggungjawabkan.",
     "analisis_opsi": {
       "A": "Poin 4: Menekankan rekam jejak kualitas secara positif namun kurang menempatkan pelanggan sebagai subjek utama.",
@@ -10272,16 +7537,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Terlalu umum dan tidak menjelaskan nilai manfaat bagi pelanggan."
     },
     "tips": "Dalam soal orientasi pelayanan/pelanggan, pilih kalimat yang memposisikan kepuasan pelanggan sebagai prioritas tertinggi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 67",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 67",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 67"
   },
   {
     "id": 198,
@@ -10304,6 +7563,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Empati & Kemandirian Dukungan: Ketika pasangan/rekan menghadapi masalah pribadi yang memengaruhi kinerja, dukungan moral dengan menyemangati agar mampu melewati masa sulit (Poin 5) menguatkan mentalnya untuk bangkit mandiri tanpa mengambil alih seluruh beban kewajibannya.",
     "analisis_opsi": {
       "A": "Poin 3: Saran cuti dapat membantu istirahat sementara namun belum tentu menyelesaikan masalah mentalnya.",
@@ -10313,16 +7573,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Membantu tugas yang terbengkalai merupakan bentuk kepedulian konkret namun sifatnya sementara bila mentalnya belum pulih."
     },
     "tips": "Untuk masalah psikologis orang terdekat, dukungan emosional yang memberdayakan (menyemangati) lebih utama daripada membiarkan atau mendikte.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 68",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 68",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 68"
   },
   {
     "id": 199,
@@ -10345,6 +7599,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pengelolaan Diri & Kebijaksanaan Finansial: Memenuhi kebutuhan secukupnya terlebih dahulu lalu menabung sisanya (Poin 5) menunjukkan keseimbangan antara pemanfaatan hak secara wajar dan pengendalian diri demi ketahanan finansial jangka panjang.",
     "analisis_opsi": {
       "A": "Poin 4: Menabung penuh sangat baik dari sisi hemat, namun kurang seimbang dengan kebutuhan aktual.",
@@ -10354,16 +7609,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Memang wajib jika memiliki utang, namun mengindikasikan kondisi keuangan yang terbebani utang."
     },
     "tips": "Prinsip pengelolaan uang di TKP: belanjakan seperlunya (sesuai kebutuhan, bukan keinginan) lalu sisihkan untuk ditabung.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 69",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 69",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 69"
   },
   {
     "id": 200,
@@ -10386,6 +7635,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kematangan Emosi & Empati Sosial: Ketika saran kita tidak didengar orang lain, kemampuan menahan ego dan berusaha memahami kondisi/sudut pandang lawan bicara (Poin 5) mencerminkan kecerdasan emosional dan kedewasaan berorganisasi.",
     "analisis_opsi": {
       "A": "Poin 3: Merasa sedih adalah reaksi wajar namun masih berpusat pada perasaan pribadi.",
@@ -10395,16 +7645,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Dewasa, empatik, dan terbuka memahami situasi orang lain agar komunikasi tetap sehat."
     },
     "tips": "Jika pendapat/saran ditolak, hindari reaksi emosional (marah/sedih/putus asa); pilih sikap terbuka memahami kondisi atau evaluasi diri.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 70",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 70",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 70"
   },
   {
     "id": 201,
@@ -10427,6 +7671,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Tanggap & Tanggung Jawab Komunikasi: Mengangkat telepon keluarga yang sedang tidak berada di tempat dan mencatat pesannya dengan rapi (Poin 5) menjamin tidak ada informasi penting yang terlewat sekaligus tetap sopan terhadap penelepon.",
     "analisis_opsi": {
       "A": "Poin 2: Membiarkan berdering berisiko melewatkan kabar darurat atau pesan penting.",
@@ -10436,16 +7681,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Memanggil pasangan menunjukkan niat baik namun tidak efektif karena yang bersangkutan sedang tidak berada di tempat."
     },
     "tips": "Jika ada panggilan masuk untuk rekan/keluarga yang tidak di tempat, sikap terbaik di TKP adalah menerima sopan dan mencatat pesan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 71",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 71",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 71"
   },
   {
     "id": 202,
@@ -10468,6 +7707,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Profesionalisme & Pemecahan Masalah: Saat diminta menangani tugas di luar uraian tanggung jawab utama, sikap paling konstruktif adalah mencari solusi terbaik (misal berkoordinasi dengan pihak berwenang atau membantu sesuai kapasitas tanpa melanggar wewenang) (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 2: Penolakan kaku tanpa alternatif solusi menghambat koordinasi tim.",
@@ -10477,16 +7717,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Reaksi emosional berlebihan yang tidak menyelesaikan pekerjaan."
     },
     "tips": "Di TKP, hindari kata 'menolak mentah-mentah' atau 'menangis'; utamakan 'mencari solusi terbaik' melalui komunikasi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 72",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 72",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 72"
   },
   {
     "id": 203,
@@ -10509,6 +7743,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kepedulian Sosial & Gotong Royong: Inisiatif aktif menawarkan bantuan secara tulus kepada kerabat/tetangga yang memiliki hajat (Poin 5) mencerminkan semangat kekeluargaan dan gotong royong tanpa pamrih.",
     "analisis_opsi": {
       "A": "Poin 3: Menghormati undangan dengan hadir baik, namun belum menunjukkan kontribusi persiapan.",
@@ -10518,16 +7753,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Memberi dukungan perhatian meski masih kurang terlibat langsung dibanding menawarkan bantuan."
     },
     "tips": "Dalam acara sosial/keluarga, nilai tertinggi diberikan pada inisiatif aktif menawarkan bantuan tanpa pamrih.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 73",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 73",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 73"
   },
   {
     "id": 204,
@@ -10550,6 +7779,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Komunikasi Asertif & Adaptasi Layanan: Menghadapi klien yang kurang profesional saat kunjungan kerja membutuhkan kecerdasan komunikasi—tetap luwes, tidak kaku/angkuh, serta mampu menggali informasi dengan santun agar situasi mencair dan klien terdorong bersikap profesional (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 4: Melapor kepada atasan tertib secara prosedural namun kurang berinisiatif menyelesaikan kendala komunikasi di lapangan.",
@@ -10559,16 +7789,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Mengedepankan komunikasi empatik, luwes, dan persuasif demi tercapainya tujuan kerja sama profesional."
     },
     "tips": "Menghadapi mitra/klien sulit = jangan mengancam, tetap santun, luwes, dan komunikatif untuk menggali solusi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 74",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 74",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 74"
   },
   {
     "id": 205,
@@ -10591,6 +7815,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Empati & Pemecahan Masalah Berbasis Akar Masalah: Ketika anak malas berangkat sekolah, langkah paling bijaksana adalah mencoba memahami terlebih dahulu akar permasalahannya (apakah sakit, ada perundungan, atau kesulitan belajar) sebelum memberi arahan (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 4: Ketegasan penting untuk kedisiplinan, namun lebih efektif setelah mengetahui penyebab masalahnya.",
@@ -10600,16 +7825,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Sikap memaklumi tanpa mengecek penyebab sebenarnya tidak memperbaiki kebiasaan."
     },
     "tips": "Setiap menghadapi perubahan sikap negatif orang lain (anak/bawahan/rekan), langkah awal terbaik adalah menggali dan memahami akar masalahnya.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 75",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 75",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 75"
   },
   {
     "id": 206,
@@ -10632,6 +7851,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pembinaan Berkelanjutan: Tidak cukup hanya menanyakan masalah, tetapi juga mendampingi dan membantu menyelesaikannya bersama (Poin 5) agar perilaku negatif dapat berubah secara konstruktif.",
     "analisis_opsi": {
       "A": "Poin 1: Menegur di depan umum mempermalukan dan merusak harga diri serta mental anak.",
@@ -10641,16 +7861,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Lengkap—mendengarkan akar masalah sekaligus hadir aktif membantu mencari jalan keluarnya."
     },
     "tips": "Bandingkan opsi yang hanya 'bertanya' vs 'bertanya dan membantu menyelesaikan' → pilih yang paling tuntas (bertanya + mendampingi solusi).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 76",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 76",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 76"
   },
   {
     "id": 207,
@@ -10673,6 +7887,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas & Kepatuhan Regulasi: Peraturan baru instansi wajib dipatuhi secara tulus oleh seluruh pegawai, termasuk menyesuaikan kebiasaan pribadi dengan beralih memakai motor atau transportasi umum ke kantor (Poin 5), bukan mencari celah untuk tetap melanggar.",
     "analisis_opsi": {
       "A": "Poin 5: Taat penuh terhadap aturan baru dan langsung beradaptasi secara positif.",
@@ -10682,16 +7897,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Tidak melanggar area parkir kantor namun masih kurang selaras dengan semangat kebijakan pengurangan mobil pribadi."
     },
     "tips": "Aturan kantor yang sah harus dipatuhi secara substansial, bukan diakali.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 77",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 77",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 77"
   },
   {
     "id": 208,
@@ -10714,6 +7923,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kontribusi Aktif & Inovasi Organisasi: Dalam rapat kantor, pegawai yang profesional aktif menyumbangkan masukan atau gagasan konstruktif yang bermanfaat bagi kemajuan organisasi (Poin 5), bukan sekadar bicara asal-asalan atau pasif.",
     "analisis_opsi": {
       "A": "Poin 3: Berani berpartisipasi namun 'ide apa saja' kurang terarah pada mutu perkembangan organisasi.",
@@ -10723,16 +7933,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Terlalu ragu-ragu dan pasif dalam forum diskusi."
     },
     "tips": "Dalam rapat kerja, kontribusi gagasan yang bermutu bagi kemajuan organisasi selalu bernilai 5.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 78",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 78",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 78"
   },
   {
     "id": 209,
@@ -10755,6 +7959,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Etos Kerja & Kepedulian Tim: Saat pekerjaan menumpuk sementara rekan kerja bermain game di jam kerja, menegur secara baik untuk mengingatkan tanggung jawab lalu tetap fokus menyelesaikan tugas (Poin 5) menjaga disiplin tim sekaligus produktivitas pribadi.",
     "analisis_opsi": {
       "A": "Poin 4: Tetap fokus bekerja sangat profesional, namun kurang mengingatkan rekan satu tim yang melalaikan tugas.",
@@ -10764,16 +7969,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Pergi meninggalkan lokasi kerja tidak membantu tugas selesai."
     },
     "tips": "Menghadapi rekan lalai saat kerja: ingatkan baik-baik + tetap fokus selesaikan tugas kita.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 79",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 79",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 79"
   },
   {
     "id": 210,
@@ -10796,6 +7995,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kualitas Kerja & Inisiatif Nilai Tambah: Tidak hanya memenuhi standar minimal dan tanggung jawab biasa, pegawai unggul berinisiatif memberikan nilai tambah (value added) yang meningkatkan kualitas hasil pekerjaan (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 3: Bekerja sesuai aturan adalah standar dasar yang wajib, namun belum melampaui ekspektasi.",
@@ -10805,16 +8005,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Selalu bergantung pada petunjuk atasan menunjukkan kurangnya kemandirian kerja."
     },
     "tips": "Bekerja melampaui standar dengan memberi nilai tambah positif adalah ciri profesionalisme skor 5.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 80",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 80",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 80"
   },
   {
     "id": 211,
@@ -10837,6 +8031,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pembinaan Relasi Profesional: Mengingatkan mitra/klien dengan cara yang baik agar lebih disiplin waktu demi kelancaran kerja sama (Poin 5) menunjukkan komunikasi yang konstruktif, menghormati waktu, dan tidak langsung memutus hubungan atau menghakimi.",
     "analisis_opsi": {
       "A": "Poin 3: Sikap pribadi untuk tidak meniru memang baik, namun pasif terhadap kelancaran jadwal bersama.",
@@ -10846,16 +8041,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Langsung mengadukan ke atasannya tanpa komunikasi awal berisiko merusak hubungan kemitraan."
     },
     "tips": "Utamakan teguran/pengingat yang sopan dan persuasif kepada pihak bersangkutan sebelum melapor ke atasan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 81",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 81",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 81"
   },
   {
     "id": 212,
@@ -10878,6 +8067,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Tata Krama & Kepatuhan Bakti: Segera melaksanakan nasihat dan perintah baik orang tua dengan penuh ketulusan (Poin 5) mencerminkan bakti, kedisiplinan, dan akhlak sosial budaya Indonesia yang luhur.",
     "analisis_opsi": {
       "A": "Poin 4: Mempercayai adalah dasar baik, namun belum diwujudkan dalam tindakan nyata.",
@@ -10887,16 +8077,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Terlalu ragu-ragu atas perintah kebaikan orang tua."
     },
     "tips": "Jika perintah berasal dari otoritas moral yang positif (orang tua/norma baik), pilih tindakan cepat melaksanakan dengan tulus.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 82",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 82",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 82"
   },
   {
     "id": 213,
@@ -10919,6 +8103,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Nilai Dasar BerAKHLAK (Akuntabel & Integritas): Kejujuran merupakan fondasi paling utama dari integritas seorang aparatur negara (Poin 5). Pegawai yang jujur akan otomatis menjaga disiplin, bekerja keras secara amanah, dan bebas dari praktik korupsi/manipulasi.",
     "analisis_opsi": {
       "A": "Poin 4: Disiplin sangat penting sebagai cerminan tanggung jawab waktu dan aturan.",
@@ -10928,16 +8113,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Loyalitas tanpa kejujuran berisiko menjerumuskan ke dalam kepatuhan buta."
     },
     "tips": "Dalam hierarki karakter ASN: Kejujuran/Integritas/Amanah selalu menempati posisi tertinggi (Poin 5).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 83",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 83",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 83"
   },
   {
     "id": 214,
@@ -10960,6 +8139,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Etos Kerja & Tangguh Menghadapi Tantangan: Mengerjakan beban kerja yang dipercayakan pimpinan dengan sungguh-sungguh dan penuh dedikasi (Poin 5) mencerminkan profesionalisme tinggi dan kesiapan memikul amanah besar.",
     "analisis_opsi": {
       "A": "Poin 4: Bangga atas kepercayaan pimpinan adalah sikap positif, namun harus diwujudkan dalam kerja sungguh-sungguh.",
@@ -10969,16 +8149,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Menyerah sebelum berupaya maksimal mencerminkan mental kerja yang lemah."
     },
     "tips": "Diberi beban lebih berat = kesempatan pembuktian kapasitas, sikap terbaik adalah mengerjakannya dengan sungguh-sungguh.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 84",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 84",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 84"
   },
   {
     "id": 215,
@@ -11001,6 +8175,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pelayanan Berbasis Umpan Balik (Customer-Centric): Mendengarkan dan menerima masukan langsung dari pelanggan (Poin 5) memastikan inovasi produk atau layanan benar-benar menjawab kebutuhan pengguna sehingga menghasilkan respon positif.",
     "analisis_opsi": {
       "A": "Poin 2: Nama unik hanya daya tarik permukaan tanpa menjamin kecocokan kebutuhan pelanggan.",
@@ -11010,16 +8185,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Memberi sampel produk adalah cara uji pasar yang baik, melengkapi masukan pelanggan."
     },
     "tips": "Kunci pelayanan publik maupun inovasi produk: dengar kebutuhan & umpan balik pengguna/masyarakat.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 85",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 85",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 85"
   },
   {
     "id": 216,
@@ -11042,6 +8211,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Amanah & Akuntabilitas: Bagi seorang pemimpin maupun pegawai, sifat paling mulia yang menjadi teladan adalah 'amanah' (dapat dipercaya dalam menjaga tanggung jawab, kejujuran, serta kepercayaan tim dan masyarakat) (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 3: Rajin mencerminkan ketekunan kerja.",
@@ -11051,16 +8221,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Disiplin sangat bernilai tinggi dalam budaya kerja tertib."
     },
     "tips": "Jika ada pilihan karakter 'Amanah' atau 'Jujur' dalam konteks penilaian diri di tempat kerja, hampir selalu menjadi Poin 5.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 86",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 86",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 86"
   },
   {
     "id": 217,
@@ -11083,6 +8247,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Jejaring Kerja & Etika Profesional: Meski berstatus kompetitor, menyapa dengan ramah dan profesional saat bertemu di forum resmi seperti seminar (Poin 5) menunjukkan kedewasaan bersaing yang sehat (fair play) dan kecerdasan membangun jejaring.",
     "analisis_opsi": {
       "A": "Poin 2: Pura-pura tidak melihat terkesan kekanak-kanakan dan canggung.",
@@ -11092,16 +8257,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Tersenyum sinis adalah sikap meremehkan yang merusak etika pergaulan."
     },
     "tips": "Bertemu kompetitor di acara publik: sapa dengan ramah dan profesional (fair play).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 87",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 87",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 87"
   },
   {
     "id": 218,
@@ -11124,6 +8283,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Manajemen Stres & Komitmen Tugas: Saat merasa jenuh, beristirahat sejenak untuk memulihkan fokus lalu segera melanjutkan pekerjaan yang masih ada (Poin 5) menunjukkan keseimbangan kesehatan mental dan tanggung jawab penyelesaian tugas.",
     "analisis_opsi": {
       "A": "Poin 4: Menyegarkan pikiran sebentar positif, namun tidak langsung menegaskan komitmen kembali menuntaskan pekerjaan.",
@@ -11133,16 +8293,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Bermain game di ponsel kurang tepat dilakukan saat pekerjaan kantor masih menumpuk."
     },
     "tips": "Untuk soal kejenuhan kerja, pilih istirahat sebentar lalu langsung melanjutkan pekerjaan (tetap ada komitmen kembali kerja).",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 88",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 88",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 88"
   },
   {
     "id": 219,
@@ -11165,6 +8319,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kepemimpinan Teladan (Lead by Example): Seorang pemimpin yang efektif mengajak bawahannya mematuhi tata tertib dengan memberi teladan nyata lebih dulu (berpakaian rapi terlebih dahulu sembari mengajak staf turut serta) (Poin 5), jauh lebih dihormati dibanding sekadar menempel aturan atau langsung menghukum.",
     "analisis_opsi": {
       "A": "Poin 3: Penghargaan baik sebagai motivasi, tetapi contoh keteladanan langsung dari pemimpin lebih fundamental.",
@@ -11174,16 +8329,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Membentuk tim penegak disiplin membantu pengawasan sistem, namun keteladanan pemimpin tetap nomor satu."
     },
     "tips": "Prinsip Ki Hadjar Dewantara dalam TKP kepemimpinan: 'Ing Ngarsa Sung Tuladha' — pemimpin memberi contoh dulu!",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 89",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 89",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 89"
   },
   {
     "id": 220,
@@ -11206,6 +8355,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas & Komunikasi Tegas: Menghadapi permintaan manipulatif untuk menyembunyikan hasil audit, sikap terbaik ketua tim adalah menolak secara tegas namun tetap santun dengan menjelaskan alasan yang logis dan berlandaskan aturan/etika profesi (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 4: Menolak tegas sudah berintegritas, namun memberikan penjelasan logis lebih edukatif dan profesional.",
@@ -11215,16 +8365,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Tidak transparan dalam komunikasi (pura-pura setuju), meski akhirnya tetap melapor."
     },
     "tips": "Saat diajak berbuat curang oleh teman: tolak dengan tegas + beri penjelasan logis/aturan agar teman paham.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 90",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 90",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 90"
   },
   {
     "id": 221,
@@ -11247,6 +8391,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas & Budaya Kerja Positif: Sebagai pegawai baru, tidak terbawa arus kebiasaan buruk senior dan justru memberi contoh disiplin datang lebih awal (Poin 5) adalah sikap elegan, profesional, dan membawa pengaruh positif tanpa konfrontasi yang tidak perlu.",
     "analisis_opsi": {
       "A": "Poin 4: Menjaga diri untuk tidak ikut terlambat sudah benar, namun memberi teladan lebih awal lebih unggul.",
@@ -11256,16 +8401,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Sebagai junior, langsung menegur keras senior tanpa pendekatan etis dapat memicu gesekan, sedangkan memberi contoh lebih persuasif."
     },
     "tips": "Menghadapi kebiasaan buruk lingkungan kantor sebagai junior: jangan ikut-ikutan dan beri teladan positif.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 91",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 91",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 91"
   },
   {
     "id": 222,
@@ -11288,6 +8427,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Empati & Realisme Finansial: Saat pengeluaran sedang banyak namun anak berharap hari ulang tahunnya dirayakan, memberi ucapan hangat dan kado sederhana sesuai kemampuan (Poin 5) menjaga kebahagiaan anak sekaligus menjaga kesehatan keuangan keluarga tanpa berutang.",
     "analisis_opsi": {
       "A": "Poin 5: Realistis dan penuh kasih—tetap merayakan secara sederhana melalui ucapan dan kado tanpa memaksakan biaya pesta.",
@@ -11297,16 +8437,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Memberi ucapan perhatian baik, namun sentuhan personal langsung berupa kado lebih bermakna."
     },
     "tips": "Hindari opsi 'meminjam uang' untuk hal konsumtif; pilih solusi sederhana yang tetap penuh perhatian sesuai kemampuan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 92",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 92",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 92"
   },
   {
     "id": 223,
@@ -11329,6 +8463,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Komitmen & Tanggung Jawab Kerja: Tugas yang menjadi amanah kita wajib diselesaikan sampai tuntas dengan penuh tanggung jawab (Poin 5), tidak boleh ditinggalkan atau dilemparkan begitu saja kepada orang lain.",
     "analisis_opsi": {
       "A": "Poin 5: Berkomitmen penuh menuntaskan tanggung jawab hingga selesai.",
@@ -11338,16 +8473,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Meski tidak melepas tugas, sekadar bersedih tidak produktif dibanding langsung menyelesaikannya."
     },
     "tips": "Jika tugas belum selesai, komitmen utama ASN adalah tetap menyelesaikannya sampai tuntas.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 93",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 93",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 93"
   },
   {
     "id": 224,
@@ -11370,6 +8499,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kesiapan Memimpin & Continuous Learning: Ketika dipercaya pimpinan menduduki jabatan baru, menerima amanah dengan siap serta langsung proaktif mempelajari kompetensi kepemimpinan yang dibutuhkan (Poin 5) membuktikan kesiapan mental dan semangat belajar tinggi.",
     "analisis_opsi": {
       "A": "Poin 4: Siap mengemban amanah adalah sikap positif, namun belum disertai rencana proaktif belajar.",
@@ -11379,16 +8509,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Merendah baik, namun menolak penunjukan resmi organisasi menghambat regenerasi."
     },
     "tips": "Saat ditunjuk pimpinan mengemban amanah baru: JANGAN menolak! Selalu terima dengan siap + segera belajar.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 94",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 94",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 94"
   },
   {
     "id": 225,
@@ -11411,6 +8535,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Keterbukaan Evaluasi & Perbaikan Berkelanjutan: Tidak berkecil hati atau memaksakan kehendak saat ide kurang diterima dalam rapat, melainkan mengevaluasi nilai guna gagasan tersebut dan berkomitmen menyajikan ide yang lebih matang di kemudian hari (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 1: Memaksakan kehendak kepada pimpinan tidak sesuai etika musyawarah.",
@@ -11420,16 +8545,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Reflektif, objektif menilai manfaat bagi organisasi, dan berkomitmen aktif memberi gagasan lebih baik."
     },
     "tips": "Respons terbaik atas penolakan gagasan: refleksi + komitmen menghadirkan gagasan yang lebih bermanfaat untuk organisasi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 95",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 95",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 95"
   },
   {
     "id": 226,
@@ -11452,6 +8571,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Persiapan Tugas Pokok: Setibanya di lingkungan sekolah sebelum pembelajaran dimulai, hal paling esensial bagi penguasaan materi dan mutu pengajaran hari itu adalah meninjau kembali serta mempelajari materi yang akan diajarkan (Poin 5), diikuti menata ruang kelas (Poin 4).",
     "analisis_opsi": {
       "A": "Poin 1: Membuka media sosial di awal jam kerja menunjukkan tidak fokus pada tugas.",
@@ -11461,16 +8581,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Memastikan kesiapan substansi materi hari itu secara profesional dan bertanggung jawab."
     },
     "tips": "Prioritaskan persiapan tugas inti (substansi pekerjaan/pembelajaran hari itu) setibanya di tempat kerja.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 96",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 96",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 96"
   },
   {
     "id": 227,
@@ -11493,6 +8607,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Sopan Santun & Menghargai Orang Lain: Saat sedang membaca buku dan seseorang datang bertanya, segera menutup buku dan memberikan perhatian penuh mendengarkannya (Poin 5) adalah wujud penghormatan dan tata krama komunikasi yang paling santun.",
     "analisis_opsi": {
       "A": "Poin 4: Mengalihkan fokus dan menyimak sudah sopan, namun menutup buku memberi sinyal perhatian penuh.",
@@ -11502,16 +8617,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Menghindar dan melempar ke orang lain tidak ramah."
     },
     "tips": "Saat orang lain meminta bantuan/bertanya, hentikan sejenak kesibukan pribadi dan berikan perhatian penuh.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 97",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 97",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 97"
   },
   {
     "id": 228,
@@ -11534,6 +8643,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kedewasaan Berorganisasi & Loyalitas Sistem: Dalam keputusan promosi yang menjadi kewenangan atasan, bersikap dewasa mengikuti dan menghormati keputusan pimpinan (Poin 5) tanpa melakukan intrik atau iri hati menjaga keharmonisan tim sambil terus meningkatkan kinerja.",
     "analisis_opsi": {
       "A": "Poin 5: Menghormati kewenangan pimpinan secara profesional dan legawa.",
@@ -11543,16 +8653,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Meminta teman mengalah untuk digantikan tidak pantas secara etika."
     },
     "tips": "Hormati keputusan pimpinan yang sah dan hindari menjatuhkan rekan kerja yang dipromosikan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 98",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 98",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 98"
   },
   {
     "id": 229,
@@ -11575,6 +8679,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Pengelolaan Konflik Konstruktif: Jalan keluar paling sehat dalam konflik antarsesama rekan kerja adalah berdialog terbuka dan mencari solusi bersama melalui komunikasi yang baik (Poin 5) sehingga hubungan kerja tetap harmonis dan produktif.",
     "analisis_opsi": {
       "A": "Poin 2: Menghindari rekan kerja membuat koordinasi tim macet.",
@@ -11584,16 +8689,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Mengabaikan konflik hanya membiarkan masalah berlarut-larut."
     },
     "tips": "Resolusi konflik TKP: dialog langsung mencari solusi bersama > lapor atasan > menghindar > membalas.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 99",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 99",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 99"
   },
   {
     "id": 230,
@@ -11616,6 +8715,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas Diri (Honesty When No One Is Watching): Kesalahan sekecil apa pun, meskipun tidak diketahui orang lain, harus segera diperbaiki dengan jujur dan bertanggung jawab (Poin 5) karena integritas adalah melakukan hal benar meski tidak diawasi.",
     "analisis_opsi": {
       "A": "Poin 2: Menyembunyikan kesalahan dapat menumpuk masalah lebih besar di kemudian hari.",
@@ -11625,16 +8725,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Jujur dan bertanggung jawab langsung memperbaiki kekeliruan."
     },
     "tips": "Prinsip integritas: perbaiki kesalahan diri sendiri segera, jangan sembunyikan apalagi menyalahkan orang lain.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 100",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 100",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 100"
   },
   {
     "id": 231,
@@ -11657,6 +8751,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kemampuan Beradaptasi: Menghadapi regulasi atau sistem kerja baru, sikap paling adaptif adalah mengikuti sekaligus menyesuaikan cara kerja diri secara aktif (Poin 5) agar transisi berjalan mulus dan produktif.",
     "analisis_opsi": {
       "A": "Poin 1: Menolak mengikuti peraturan resmi menunjukkan pembangkangan.",
@@ -11666,16 +8761,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Tidak menuruti aturan melanggar disiplin kerja."
     },
     "tips": "Di era perubahan (aturan atau TIK baru), sikap skor 5 selalu 'mengikuti dan cepat beradaptasi'.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 101",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 101",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 101"
   },
   {
     "id": 232,
@@ -11698,6 +8787,7 @@ window.SKD_QUESTIONS = [
       "D": 1,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Mental Bertumbuh (Growth Mindset): Ketika atasan memberi tantangan di luar keahlian utama kita (menulis ulasan buku), menjadikannya sebagai peluang belajar dan menggali potensi baru diri (Poin 5) menunjukkan semangat pengembangan diri dan loyalitas tinggi.",
     "analisis_opsi": {
       "A": "Poin 5: Berpikir positif, menerima tantangan, dan antusias mengembangkan keterampilan baru.",
@@ -11707,16 +8797,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Mengalihkan tugas kepada orang lain tanpa diminta pimpinan."
     },
     "tips": "Diberi tugas baru yang belum dikuasai? Gunakan sebagai kesempatan belajar dan menggali potensi diri!",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 102",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 102",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 102"
   },
   {
     "id": 233,
@@ -11739,6 +8823,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kepedulian Tim & Etika Komunikasi: Melihat rekan kerja terlambat menuntaskan tugas, mengingatkan dengan sopan dan penuh empati (Poin 5) membantu rekan sadar tenggat waktu sekaligus menjaga keharmonisan hubungan kerja.",
     "analisis_opsi": {
       "A": "Poin 2: Membiarkan rekan terlambat bisa berdampak pada keterlambatan target tim secara keseluruhan.",
@@ -11748,16 +8833,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Ikut-ikutan terlambat merusak kedisiplinan tim."
     },
     "tips": "Ingatkan rekan kerja dengan sopan lebih dulu; jangan ikut-ikutan melanggar dan jangan langsung memarahi.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 103",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 103",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 103"
   },
   {
     "id": 234,
@@ -11780,6 +8859,7 @@ window.SKD_QUESTIONS = [
       "D": 5,
       "E": 2
     },
+    "has_image": 0,
     "pembahasan": "Indikator Kemampuan Berbaur & Kepekaan Sosial: Meskipun dahulu pendiam/kurang pandai bergaul, berusaha membuka diri dan membaur hangat saat menghadiri reuni (Poin 5) menunjukkan kemampuan adaptasi sosial serta menjaga silaturahmi.",
     "analisis_opsi": {
       "A": "Poin 4: Berbincang seperlunya cukup sopan bagi pribadi introver, namun berbaur lebih membangun jejaring.",
@@ -11789,16 +8869,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 2: Menjadikan pasangan tameng untuk menghindari teman tidak ramah."
     },
     "tips": "Pada acara sosial/reuni, pilih sikap proaktif berusaha membaur dan ramah menyapa.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 104",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 104",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 104"
   },
   {
     "id": 235,
@@ -11821,6 +8895,7 @@ window.SKD_QUESTIONS = [
       "D": 2,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Etika Kerja & Penggunaan TIK: Jam kerja adalah waktu yang dibayar negara/perusahaan untuk fokus melaksanakan tugas. Menonton tayangan hiburan YouTube sambil bekerja jelas tidak diperbolehkan (Poin 5) karena memecah konsentrasi, menurunkan kualitas kerja, dan melanggar etika pemanfaatan TIK di jam dinas.",
     "analisis_opsi": {
       "A": "Poin 1: Menganggap boleh saja mencerminkan ketidakdisiplinan terhadap amanah jam kerja.",
@@ -11830,16 +8905,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Memperhatikan ketenangan rekan lain dengan headset baik secara sopan santun, namun aktivitas menonton hiburan saat bekerja tetap tidak tepat."
     },
     "tips": "Pemanfaatan TIK pribadi (YouTube/game/medsos) untuk hiburan saat jam kerja tidak dibenarkan.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 105",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 105",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 105"
   },
   {
     "id": 236,
@@ -11862,6 +8931,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 4
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas: Inti utama dari integritas adalah kesesuaian antara perkataan, hati nurani, dan perbuatan yang berlandaskan pada kejujuran (Poin 5).",
     "analisis_opsi": {
       "A": "Poin 1: Menyalahkan orang lain adalah wujud lepas tanggung jawab dan tidak berintegritas.",
@@ -11871,16 +8941,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 4: Bekerja santai tanpa penyimpangan jauh lebih baik daripada menyalahkan orang lain, namun kejujuran adalah jawaban tepat."
     },
     "tips": "Integritas = Kejujuran + Kepatuhan Moral + Tanggung Jawab.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 106",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 106",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 106"
   },
   {
     "id": 237,
@@ -11903,6 +8967,7 @@ window.SKD_QUESTIONS = [
       "D": 3,
       "E": 1
     },
+    "has_image": 0,
     "pembahasan": "Indikator Semangat Belajar & Pengembangan Kompetensi: Saat instansi menyediakan kursus bahasa Inggris untuk peningkatan SDM, mempersiapkan diri dengan sungguh-sungguh untuk mengikutinya (Poin 5) adalah wujud nyata komitmen pengembangan diri guna mendukung kinerja organisasi.",
     "analisis_opsi": {
       "A": "Poin 5: Berinisiatif tinggi mempersiapkan diri untuk meningkatkan kompetensi melalui fasilitas instansi.",
@@ -11912,16 +8977,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 1: Menolak peluang pelatihan dan menganggapnya buang waktu adalah mental anti-pembelajaran."
     },
     "tips": "Ada tawaran diklat/kursus dari instansi? Siapkan diri ikut serta (5) dan ajak rekan kerja (4), jangan sembunyikan informasi!",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 107",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 107",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 107"
   },
   {
     "id": 238,
@@ -11944,6 +9003,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Loyalitas ASN & Adaptabilitas: Setiap ASN telah menandatangani kesiapan ditempatkan di seluruh wilayah NKRI dan unit kerja mana pun. Menerima mutasi dengan lapang dada serta melaksanakan tugas dengan sepenuh hati (Poin 5) menunjukkan loyalitas dan adaptabilitas tinggi.",
     "analisis_opsi": {
       "A": "Poin 2: Menolak perintah resmi penempatan melanggar disiplin kepegawaian.",
@@ -11953,16 +9013,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Menutup diri dari rekan kerja baru menghambat adaptasi sosial dan kolaborasi tim."
     },
     "tips": "Soal mutasi ke tempat jauh/berbeda: terima dengan tulus, jalankan sepenuh hati, dan bangun hubungan dengan tim baru.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 108",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 108",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 108"
   },
   {
     "id": 239,
@@ -11985,6 +9039,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 5
     },
+    "has_image": 0,
     "pembahasan": "Indikator Integritas & Edukasi Etika: Penerimaan uang transportasi di luar ketentuan resmi saat menjalankan tugas audit merupakan bentuk gratifikasi terlarang yang mengancam independensi. Memberikan penjelasan santun kepada rekan auditor mengenai kode etik profesi (Poin 5) menjaga integritas pribadi sekaligus memperbaiki sistem kerja tim.",
     "analisis_opsi": {
       "A": "Poin 2: Menganggap biasa gratifikasi saat audit menormalisasi pelanggaran etik.",
@@ -11994,16 +9049,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 5: Berintegritas sekaligus mengedukasi rekan sejawat tentang standar kode etik dan anti-gratifikasi."
     },
     "tips": "Menghadapi kebiasaan gratifikasi di tim: hindari dan berikan edukasi kode etik secara profesional.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 109",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 109",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 109"
   },
   {
     "id": 240,
@@ -12026,6 +9075,7 @@ window.SKD_QUESTIONS = [
       "D": 4,
       "E": 3
     },
+    "has_image": 0,
     "pembahasan": "Indikator Solusi Win-Win Tugas Negara & Keluarga: Mendapat promosi penting di luar pulau saat orang tua sakit membutuhkan solusi terpadu—menerima amanah promosi tersebut sambil mengupayakan agar keluarga ikut pindah atau terawat dengan baik (Poin 5) membuktikan komitmen tinggi pada jabatan sekaligus tanggung jawab terhadap keluarga.",
     "analisis_opsi": {
       "A": "Poin 2: Langsung menolak promosi tanpa mencari jalan keluar keluarga.",
@@ -12035,16 +9085,10 @@ window.SKD_QUESTIONS = [
       "E": "Poin 3: Menawar lokasi promosi yang tidak sesuai kebutuhan organisasi."
     },
     "tips": "Saat dihadapkan dilema promosi jauh vs keluarga sakit, cari opsi win-win: terima tugas sambil membawa/merawat keluarga secara terencana.",
-    "has_image": 0,
-    "gambar": null,
-    "sumber": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id) - Butir No. 110",
     "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (cat.bkn.go.id)",
     "sumber_url": "https://cat.bkn.go.id/simulasi/",
     "sumber_halaman": "Simulasi CAT SKD CPNS v2.0",
-    "sumber_no_soal": "Butir No. 110",
-    "youtube": null,
-    "video": null,
-    "is_active": 1
+    "sumber_no_soal": "Butir No. 110"
   },
   {
     "id": 241,
@@ -14385,7 +11429,6 @@ window.SKD_QUESTIONS = [
     "sumber_url": "https://csrc.nist.gov",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-065",
-    "media": "<svg viewBox=\"0 0 560 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:560px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"550\" height=\"165\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"58\" width=\"90\" height=\"58\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"65\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">Internet</text><text x=\"65\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b91c1c\">(Untrusted)</text><rect x=\"145\" y=\"45\" width=\"95\" height=\"84\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"192\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#92400e\">Firewall</text><text x=\"192\" y=\"99\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b45309\">Filter L3-L7</text><rect x=\"280\" y=\"20\" width=\"120\" height=\"62\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"340\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e40af\">Zona [ X ]</text><text x=\"340\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1d4ed8\">WebGIS / Portal</text><rect x=\"280\" y=\"96\" width=\"250\" height=\"60\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"405\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Jaringan Internal (LAN)</text><text x=\"405\" y=\"139\" text-anchor=\"middle\" font-size=\"10\" fill=\"#15803d\">DB Server &amp; Core Aplikasi Balai</text><line x1=\"110\" y1=\"87\" x2=\"145\" y2=\"87\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"240\" y1=\"70\" x2=\"280\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"240\" y1=\"104\" x2=\"280\" y2=\"126\" stroke=\"#16a34a\" stroke-width=\"2\"/></svg>",
     "image_data": "<svg viewBox=\"0 0 560 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:560px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"550\" height=\"165\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"58\" width=\"90\" height=\"58\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"65\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">Internet</text><text x=\"65\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b91c1c\">(Untrusted)</text><rect x=\"145\" y=\"45\" width=\"95\" height=\"84\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"192\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#92400e\">Firewall</text><text x=\"192\" y=\"99\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b45309\">Filter L3-L7</text><rect x=\"280\" y=\"20\" width=\"120\" height=\"62\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"340\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e40af\">Zona [ X ]</text><text x=\"340\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1d4ed8\">WebGIS / Portal</text><rect x=\"280\" y=\"96\" width=\"250\" height=\"60\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"405\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Jaringan Internal (LAN)</text><text x=\"405\" y=\"139\" text-anchor=\"middle\" font-size=\"10\" fill=\"#15803d\">DB Server &amp; Core Aplikasi Balai</text><line x1=\"110\" y1=\"87\" x2=\"145\" y2=\"87\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"240\" y1=\"70\" x2=\"280\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"240\" y1=\"104\" x2=\"280\" y2=\"126\" stroke=\"#16a34a\" stroke-width=\"2\"/></svg>"
   },
   {
@@ -14963,7 +12006,6 @@ window.SKD_QUESTIONS = [
     "sumber_url": "https://www.omg.org",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-081",
-    "media": "<svg viewBox=\"0 0 520 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:520px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"510\" height=\"145\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"38\" width=\"155\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"64\" x2=\"185\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"107\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">PesananIrigasi</text><text x=\"40\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- nomorDokumen</text><text x=\"40\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">+ hitungDebit()</text><rect x=\"325\" y=\"38\" width=\"165\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"325\" y1=\"64\" x2=\"490\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"407\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">DetailSaluran</text><text x=\"335\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- panjangMeter</text><text x=\"335\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">- kondisiTersier</text><polygon points=\"185,77 203,69 221,77 203,85\" fill=\"#0f4c81\" stroke=\"#0f4c81\" stroke-width=\"1.5\"/><line x1=\"221\" y1=\"77\" x2=\"325\" y2=\"77\" stroke=\"#0f4c81\" stroke-width=\"2\"/><text x=\"272\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">1 .. *</text></svg>",
     "image_data": "<svg viewBox=\"0 0 520 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:520px;width:100%;height:auto;font-family:sans-serif;\"><rect x=\"5\" y=\"5\" width=\"510\" height=\"145\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"38\" width=\"155\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"64\" x2=\"185\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"107\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">PesananIrigasi</text><text x=\"40\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- nomorDokumen</text><text x=\"40\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">+ hitungDebit()</text><rect x=\"325\" y=\"38\" width=\"165\" height=\"78\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f4c81\" stroke-width=\"1.8\"/><line x1=\"325\" y1=\"64\" x2=\"490\" y2=\"64\" stroke=\"#0f4c81\" stroke-width=\"1.2\"/><text x=\"407\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f4c81\">DetailSaluran</text><text x=\"335\" y=\"83\" font-size=\"10.5\" fill=\"#334155\">- panjangMeter</text><text x=\"335\" y=\"100\" font-size=\"10.5\" fill=\"#334155\">- kondisiTersier</text><polygon points=\"185,77 203,69 221,77 203,85\" fill=\"#0f4c81\" stroke=\"#0f4c81\" stroke-width=\"1.5\"/><line x1=\"221\" y1=\"77\" x2=\"325\" y2=\"77\" stroke=\"#0f4c81\" stroke-width=\"2\"/><text x=\"272\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">1 .. *</text></svg>"
   },
   {
@@ -15649,5 +12691,1085 @@ window.SKD_QUESTIONS = [
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-100"
+  },
+  {
+    "id": 341,
+    "no": 341,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (CTE & Window Function)",
+    "soal": "Dalam sistem monitoring irigasi BPLIP Kelas I Bandung, Anda diminta menampilkan daftar <strong>3 jaringan irigasi tersier dengan rasio layanan tertinggi pada setiap kabupaten</strong> dari tabel <code>jaringan_tersier(id, kabupaten_id, nama_saluran, luas_layanan_ha, luas_baku_ha)</code>. Perhatikan potongan kueri PostgreSQL berikut:<pre><code>WITH peringkat AS (\n  SELECT kabupaten_id, nama_saluran,\n         ROUND((luas_layanan_ha / NULLIF(luas_baku_ha, 0)) * 100, 2) AS rasio_pct,\n         DENSE_RANK() OVER (\n           PARTITION BY kabupaten_id\n           ORDER BY (luas_layanan_ha / NULLIF(luas_baku_ha, 0)) DESC\n         ) AS rk\n  FROM jaringan_tersier\n)\nSELECT kabupaten_id, nama_saluran, rasio_pct\nFROM peringkat\nWHERE rk &lt;= 3;</code></pre>Mengapa pendekatan CTE + Window Function tersebut lebih tepat dibanding menambahkan <code>LIMIT 3</code> di akhir <code>GROUP BY kabupaten_id</code>?",
+    "opsi": {
+      "A": "Karena `LIMIT 3` di PostgreSQL hanya valid digunakan pada kueri tanpa klausa `ORDER BY`",
+      "B": "Karena `DENSE_RANK()` secara otomatis menghapus data bernilai `NULL` tanpa perlu fungsi `NULLIF`",
+      "C": "Karena `LIMIT 3` membatasi total baris hasil akhir secara global menjadi 3 baris saja, sedangkan `PARTITION BY kabupaten_id` memungkinkan pemeringkatan Top-3 untuk setiap kabupaten secara paralel dan aman dari pembagian nol via `NULLIF`",
+      "D": "Karena CTE di PostgreSQL selalu dieksekusi di memori RAM klien sehingga tidak membebani server database",
+      "E": "Karena fungsi agregat tidak bisa dikombinasikan dengan pengurutan menurun (`DESC`) di SQL standar"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Untuk kasus <strong>Top-N per group</strong> di PostgreSQL/SQL modern, <code>LIMIT 3</code> hanya memotong output keseluruhan menjadi 3 baris global, bukan 3 baris per kabupaten. Menggunakan CTE (<code>WITH</code>) + Window Function <code>DENSE_RANK() OVER (PARTITION BY kabupaten_id ORDER BY ... DESC)</code> akan memberi peringkat independen per kabupaten, sementara <code>NULLIF(luas_baku_ha, 0)</code> mencegah error <em>division by zero</em> ketika terdapat baris dengan luas baku nol.",
+    "analisis_opsi": {
+      "A": "`LIMIT` justru lazim berpasangan dengan `ORDER BY` agar urutannya deterministik.",
+      "B": "`DENSE_RANK()` tidak menghapus nilai `NULL`; pencegahan error pembagian nol dilakukan oleh `NULLIF(..., 0)`.",
+      "C": "Tepat! Pola Top-N per grup wajib memakai Window Function dengan `PARTITION BY`, bukan `LIMIT` global.",
+      "D": "CTE dieksekusi di mesin database PostgreSQL server, bukan di RAM klien.",
+      "E": "Fungsi agregat sangat umum dipasangkan dengan `ORDER BY ... DESC`."
+    },
+    "tips": "Soal praktik Top-N per grup hampir selalu diuji dengan Window Function (`ROW_NUMBER`/`RANK`/`DENSE_RANK`) + `PARTITION BY` + proteksi `NULLIF(divisor, 0)`.",
+    "sumber_nama": "Praktik SQL Lanjutan PostgreSQL - Evaluasi Teknis Prakom",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-101"
+  },
+  {
+    "id": 342,
+    "no": 342,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Index & EXPLAIN ANALYZE)",
+    "soal": "Kueri dasbor pemantauan tinggi muka air (TMA) BPLIP menjadi lambat saat tabel <code>log_sensor_tma</code> mencapai 25 juta baris. Bentuk kueri yang paling sering dijalankan aplikasi setiap detik adalah:<pre><code>SELECT waktu_ukur, nilai_tma_cm\nFROM log_sensor_tma\nWHERE stasiun_id = $1\n  AND status_valid = true\n  AND waktu_ukur &gt;= NOW() - INTERVAL '7 days'\nORDER BY waktu_ukur DESC;</code></pre>Hasil <code>EXPLAIN ANALYZE</code> menunjukkan <em>Parallel Seq Scan</em> dengan waktu eksekusi 4,2 detik. Desain composite B-Tree index mana yang paling optimal untuk mempercepat kueri tersebut?",
+    "opsi": {
+      "A": "`CREATE INDEX idx_log_1 ON log_sensor_tma (waktu_ukur DESC);` tanpa kolom lain karena ada `ORDER BY`",
+      "B": "`CREATE INDEX idx_log_2 ON log_sensor_tma (nilai_tma_cm, stasiun_id);` agar nilai TMA terbaca lebih cepat",
+      "C": "`CREATE INDEX idx_log_3 ON log_sensor_tma (status_valid);` karena kolom boolean memiliki ukuran paling kecil",
+      "D": "Menghapus semua indeks lalu mengganti tabel dengan view biasa agar kueri tidak melakukan pencarian indeks",
+      "E": "`CREATE INDEX idx_log_opt ON log_sensor_tma (stasiun_id, waktu_ukur DESC) WHERE status_valid = true;` (kolom kesetaraan lebih dulu, diikuti range/sort column, serta partial index untuk filter konstan)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Aturan utama perancangan B-Tree composite index adalah <strong>Equality before Range/Sort (ESR rule)</strong>: letakkan kolom kesetaraan berselektivitas tinggi (<code>stasiun_id = $1</code>) di depan, baru kolom jangkauan sekaligus pengurutan (<code>waktu_ukur DESC</code>). Karena kueri selalu memfilter <code>status_valid = true</code>, menambahkan klausa <code>WHERE status_valid = true</code> (Partial Index) membuat ukuran indeks jauh lebih ramping dan menghindari <em>Sort</em> tambahan.",
+    "analisis_opsi": {
+      "A": "Mengindeks `waktu_ukur` saja membuat DB memindai data 7 hari untuk seluruh stasiun lalu menyaring `stasiun_id`.",
+      "B": "`nilai_tma_cm` tidak ada di klausa `WHERE` atau `ORDER BY` sehingga indeks tidak terpakai.",
+      "C": "Indeks boolean berkardinalitas rendah (hanya true/false) sering diabaikan planner karena tidak selektif.",
+      "D": "View biasa tanpa indeks tetap mengeksekusi full sequential scan pada tabel dasar.",
+      "E": "Tepat! Urutan kolom `(stasiun_id, waktu_ukur DESC)` + partial index memenuhi Equality-Sort-Range dengan sangat efisien."
+    },
+    "tips": "Ingat aturan emas B-Tree Composite Index: Equality columns dulu, baru Range/Sort column; pakai Partial Index jika ada filter konstan berulang.",
+    "sumber_nama": "PostgreSQL Query Tuning & Indexing Best Practices",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-102"
+  },
+  {
+    "id": 343,
+    "no": 343,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (LEFT JOIN Filter Trap)",
+    "soal": "Seorang pengembang junior ingin menampilkan <strong>seluruh kelompok P3A (Perkumpulan Petani Pemakai Air) yang BELUM pernah menerima paket rehabilitasi pada tahun 2026</strong>, namun tetap menampilkan P3A yang pernah menerima bantuan di tahun-tahun sebelumnya. Ia menulis kueri:<pre><code>SELECT p.id, p.nama_p3a, r.paket_id\nFROM p3a p\nLEFT JOIN rehab_2026_log r ON r.p3a_id = p.id\nWHERE r.tahun_anggaran = 2026\n  AND r.paket_id IS NULL;</code></pre>Mengapa kueri tersebut selalu mengembalikan <strong>0 baris</strong> saat dijalankan?",
+    "opsi": {
+      "A": "Karena syarat `r.tahun_anggaran = 2026` di klausa `WHERE` membuang seluruh baris hasil `LEFT JOIN` yang bernilai `NULL` sebelum `r.paket_id IS NULL` dievaluasi, sehingga secara implisit mengubahnya menjadi `INNER JOIN`",
+      "B": "Karena `LEFT JOIN` di SQL tidak boleh memiliki lebih dari satu kondisi pada klausa `WHERE`",
+      "C": "Karena kolom `p.id` dan `r.p3a_id` wajib memiliki nama kolom yang persis sama",
+      "D": "Karena operator `IS NULL` hanya bisa dipakai pada subkueri, bukan pada tabel hasil join",
+      "E": "Karena tahun anggaran bertipe integer harus ditulis dalam tanda kutip tunggal `'2026'`"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Kesalahan klasik ini disebut <em>LEFT JOIN WHERE trap</em>: P3A yang belum menerima bantuan memiliki <code>r.tahun_anggaran = NULL</code> pada hasil outer join. Ketika <code>r.tahun_anggaran = 2026</code> ditaruh di <code>WHERE</code>, baris dengan nilai <code>NULL</code> gugur karena <code>NULL = 2026</code> bernilai UNKNOWN, lalu syarat <code>r.paket_id IS NULL</code> juga menggugurkan baris yang cocok. Solusinya: pindahkan <code>r.tahun_anggaran = 2026</code> ke klausa <code>ON</code> atau gunakan <code>WHERE NOT EXISTS (...)</code>.",
+    "analisis_opsi": {
+      "A": "Tepat! Kondisi filter tabel kanan harus berada di klausa `ON` (atau pakai `NOT EXISTS`), bukan di `WHERE`.",
+      "B": "`WHERE` dapat menampung banyak kondisi logika tanpa batas jumlah.",
+      "C": "Nama kolom foreign key tidak harus identik dengan primary key tabel induk.",
+      "D": "`IS NULL` sangat sah dan umum digunakan untuk pola anti-join bersama `LEFT JOIN`.",
+      "E": "Tipe integer justru tepat dibandingkan dengan angka tanpa tanda kutip."
+    },
+    "tips": "Bila memakai `LEFT JOIN` untuk mencari data yang tidak ada (`IS NULL`), syarat filter milik tabel kanan WAJIB ditaruh di `ON`, bukan di `WHERE`!",
+    "sumber_nama": "Praktik SQL Query Debugging - BPLIP Data Engineering",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-103"
+  },
+  {
+    "id": 344,
+    "no": 344,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Idempotent UPSERT)",
+    "soal": "Aplikasi seluler survei lapangan BPLIP sering mengirim ulang payload sinkronisasi saat jaringan seluler di area persawahan tidak stabil. Untuk memastikan data luasan saluran pada tabel <code>rekap_irigasi(kode_di, tahun, luas_potensial, updated_at)</code> dengan primary key komposit <code>(kode_di, tahun)</code> tidak duplikat namun tetap terbarui oleh kirim ulang terbaru, perintah SQL paling aman dan atomik adalah:<pre><code>INSERT INTO rekap_irigasi (kode_di, tahun, luas_potensial, updated_at)\nVALUES ($1, $2, $3, NOW())\n-- [LENGKAPI KLAUSA BERIKUT]</code></pre>",
+    "opsi": {
+      "A": "Menjalankan dua perintah terpisah di kode aplikasi: `SELECT COUNT(*)` lalu memutuskan `INSERT` atau `UPDATE` tanpa transaksi",
+      "B": "`IGNORE DUPLICATES AND FORCE REPLACE ROW;`",
+      "C": "`DELETE FROM rekap_irigasi;` setiap kali sebelum menjalankan `INSERT`",
+      "D": "`ON CONFLICT (kode_di, tahun) DO UPDATE SET luas_potensial = EXCLUDED.luas_potensial, updated_at = EXCLUDED.updated_at;`",
+      "E": "Menghapus primary key dari tabel agar seluruh baris duplikat dapat tersimpan dan difilter belakangan"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "PostgreSQL menyediakan mekanisme <strong>UPSERT atomik</strong> melalui <code>ON CONFLICT (kolom_kunci) DO UPDATE SET ...</code> dengan referensi pseudo-tabel <code>EXCLUDED</code> yang merepresentasikan nilai baru yang gagal di-insert akibat konflik kunci unik. Cara ini bebas dari <em>race condition</em> dibandingkan pola cek-lalu-tulis (check-then-act) terpisah.",
+    "analisis_opsi": {
+      "A": "Pola `SELECT` lalu `INSERT` tanpa penguncian rentan race condition saat dua request masuk bersamaan.",
+      "B": "Sintaks tersebut bukan sintaks SQL PostgreSQL yang valid.",
+      "C": "Menghapus seluruh isi tabel akan melenyapkan data daerah irigasi lainnya.",
+      "D": "Tepat! `ON CONFLICT ... DO UPDATE SET ... EXCLUDED` menjamin operasi idempoten dan atomik.",
+      "E": "Menghapus primary key merusak integritas data dan menciptakan duplikasi masif."
+    },
+    "tips": "Sinkronisasi idempoten di PostgreSQL = `INSERT ... ON CONFLICT (...) DO UPDATE SET col = EXCLUDED.col`.",
+    "sumber_nama": "PostgreSQL Concurrency & UPSERT Documentation",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-104"
+  },
+  {
+    "id": 345,
+    "no": 345,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (PostGIS Spasial Irigasi)",
+    "soal": "Dalam sistem GIS pemetaan jaringan irigasi BPLIP, tabel <code>saluran</code> menyimpan kolom <code>geom GEOMETRY(LineString, 4326)</code> (koordinat derajat lintang/bujur WGS84). Tim ingin mencari semua ruas saluran yang berjarak <strong>maksimal 500 meter</strong> dari titik laporan longsor <code>ST_SetSRID(ST_MakePoint(107.6191, -6.9175), 4326)</code> sambil tetap memanfaatkan indeks GiST spasial secara cepat. Kueri mana yang paling akurat dan efisien?",
+    "opsi": {
+      "A": "`WHERE ST_Distance(geom, ST_SetSRID(ST_MakePoint(107.6191, -6.9175), 4326)) <= 500` karena angka 500 otomatis dianggap meter oleh SRID 4326",
+      "B": "`WHERE ST_DWithin(geom::geography, ST_SetSRID(ST_MakePoint(107.6191, -6.9175), 4326)::geography, 500)` karena tipe `geography` menghitung jarak geodesik dalam meter dan `ST_DWithin` memakai indeks GiST bounding-box",
+      "C": "Mengonversi koordinat ke string WKT lalu memakai operator `LIKE '%107.6191%'` agar lebih cepat",
+      "D": "Menggunakan `ORDER BY id DESC LIMIT 500` tanpa fungsi spasial karena jaraknya selalu proporsional dengan ID",
+      "E": "`WHERE ST_Area(geom) <= 500` karena saluran irigasi memiliki luas penampang di bawah 500 meter"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pada SRID 4326 dengan tipe <code>geometry</code> biasa, satuan perhitungan jarak adalah <strong>derajat</strong>, sehingga angka 500 berarti 500 derajat (keliling bumi!). Selain itu, <code>ST_Distance(...) &lt;= X</code> sering memicu <em>sequential scan</em>. Menggunakan <code>ST_DWithin(a::geography, b::geography, 500)</code> menjamin satuan meter geodesik yang akurat di permukaan bumi sekaligus memanfaatkan indeks spasial GiST bounding-box.",
+    "analisis_opsi": {
+      "A": "Pada `geometry(4326)`, satuan `ST_Distance` adalah derajat, bukan meter, dan tidak efisien memakai indeks.",
+      "B": "Tepat! Casting ke `geography` + `ST_DWithin(..., 500)` akurat dalam meter dan ramah indeks GiST.",
+      "C": "Pencarian teks WKT tidak bisa menghitung radius geografis 500 meter.",
+      "D": "ID sekuensial tidak berhubungan dengan kedekatan koordinat geografis.",
+      "E": "`ST_Area` pada LineString selalu bernilai 0 dan bukan untuk jarak."
+    },
+    "tips": "Di PostGIS: SRID 4326 geometry memakai satuan derajat; untuk radius meter gunakan `::geography` + `ST_DWithin`, bukan `ST_Distance <=`!",
+    "sumber_nama": "PostGIS Spatial Queries & BPLIP GIS Engineering",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-105"
+  },
+  {
+    "id": 346,
+    "no": 346,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (JSONB & GIN Index)",
+    "soal": "Tabel <code>kuesioner_p3a(id, metadata_json JSONB)</code> menyimpan data dinamis hasil asesmen kelembagaan petani, seperti <code>{\"irigasi_pompa\": true, \"sumber_air\": \"sungai\", \"komoditas\": [\"padi\", \"jagung\"]}</code>. Jika indeks dibuat dengan <code>CREATE INDEX idx_meta_gin ON kuesioner_p3a USING GIN (metadata_json jsonb_path_ops);</code>, kueri manakah yang dapat memanfaatkan indeks GIN tersebut secara optimal?",
+    "opsi": {
+      "A": "`SELECT * FROM kuesioner_p3a WHERE metadata_json->>'sumber_air' LIKE '%sung%';`",
+      "B": "`SELECT * FROM kuesioner_p3a ORDER BY metadata_json->'komoditas';`",
+      "C": "`SELECT * FROM kuesioner_p3a WHERE jsonb_array_length(metadata_json->'komoditas') > 1;`",
+      "D": "`SELECT * FROM kuesioner_p3a WHERE metadata_json @> '{\"sumber_air\": \"sungai\", \"irigasi_pompa\": true}';`",
+      "E": "`SELECT * FROM kuesioner_p3a WHERE id::text = metadata_json->>'sumber_air';`"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Operator class <code>jsonb_path_ops</code> pada indeks GIN PostgreSQL dirancang khusus dan sangat hemat ruang untuk mengakselerasi operator containment <strong><code>@&gt;</code></strong> (apakah JSON kiri mengandung objek/struktur JSON kanan). Operator ekstraksi teks <code>-&gt;&gt;</code> dengan <code>LIKE '%...'</code> atau fungsi kalkulasi <code>jsonb_array_length()</code> tidak menggunakan indeks <code>jsonb_path_ops</code>.",
+    "analisis_opsi": {
+      "A": "`LIKE '%sung%'` dengan wildcard depan tidak dapat memanfaatkan indeks GIN JSONB.",
+      "B": "GIN index tidak mendukung operasi pengurutan `ORDER BY`.",
+      "C": "Fungsi ekspresi `jsonb_array_length(...)` tidak terindeks oleh GIN `jsonb_path_ops`.",
+      "D": "Tepat! Operator containment `@>` adalah target utama indeks `GIN (col jsonb_path_ops)`.",
+      "E": "Perbandingan lintas ekspresi teks tidak memakai indeks JSONB."
+    },
+    "tips": "Di PostgreSQL JSONB: `GIN + jsonb_path_ops` bekerja cepat khusus bersama operator containment `@>`.",
+    "sumber_nama": "PostgreSQL JSONB Indexing Documentation",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-106"
+  },
+  {
+    "id": 347,
+    "no": 347,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Conditional Aggregation)",
+    "soal": "Untuk menyusun laporan ringkas kerusakan bangunan air ke Direktorat Jenderal Lahan dan Irigasi Pertanian, Anda menulis kueri tunggal:<pre><code>SELECT d.nama_di,\n       COUNT(*) AS total_bangunan,\n       COUNT(*) FILTER (WHERE b.kondisi = 'RUSAK_BERAT') AS jml_rusak_berat,\n       ROUND(SUM(b.estimasi_biaya_rehab) FILTER (WHERE b.kondisi IN ('RUSAK_SEDANG', 'RUSAK_BERAT')), 0) AS kebutuhan_anggaran\nFROM daerah_irigasi d\nJOIN bangunan_air b ON b.di_id = d.id\nGROUP BY d.id, d.nama_di\nHAVING COUNT(*) FILTER (WHERE b.kondisi = 'RUSAK_BERAT') &gt;= 5;</code></pre>Apa fungsi utama kombinasi klausa <code>FILTER (WHERE ...)</code> dan <code>HAVING</code> pada kueri tersebut?",
+    "opsi": {
+      "A": "Menghitung metrik agregasi bersyarat beberapa kategori dalam satu kali pemindaian tabel (single pass), lalu menyaring hanya Daerah Irigasi yang memiliki minimal 5 bangunan berstatus RUSAK_BERAT",
+      "B": "Menghapus permanen bangunan berstatus BAIK dari tabel fisik sebelum laporan dicetak",
+      "C": "Menyaring baris mentah sebelum proses `JOIN` berlangsung sehingga mempercepat penghapusan data duplikat",
+      "D": "Mengubah struktur tabel menjadi dua tabel terpisah secara otomatis di database",
+      "E": "Membatasi hasil akhir agar hanya menampilkan 5 baris Daerah Irigasi teratas"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Klausa standar SQL/PostgreSQL <code>COUNT(*) FILTER (WHERE ...)</code> (ekuivalen ringkas dari <code>SUM(CASE WHEN ... THEN 1 ELSE 0 END)</code>) memungkinkan beberapa metrik bersyarat dihitung sekaligus dalam satu kali scan (<em>single pass aggregation</em>). Sementara itu, <code>HAVING</code> menyaring hasil <strong>setelah pengelompokan</strong> <code>GROUP BY</code> untuk hanya meloloskan Daerah Irigasi dengan minimal 5 bangunan rusak berat.",
+    "analisis_opsi": {
+      "A": "Tepat! Single-pass conditional aggregation + post-group filtering oleh `HAVING`.",
+      "B": "`SELECT` bersifat baca-saja dan tidak menghapus baris fisik tabel.",
+      "C": "Penyaringan sebelum `GROUP BY` dilakukan oleh `WHERE`; `HAVING` bekerja setelah agregasi.",
+      "D": "Kueri pelaporan tidak mengubah skema DDL tabel.",
+      "E": "Angka `>= 5` memfilter jumlah kerusakan per grup, bukan batas jumlah baris output (`LIMIT`)."
+    },
+    "tips": "Bedakan `WHERE` (filter baris sebelum `GROUP BY`), `FILTER (WHERE ...)` (filter per fungsi agregat), dan `HAVING` (filter grup setelah agregasi).",
+    "sumber_nama": "PostgreSQL Aggregate Expressions & Conditional Reporting",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-107"
+  },
+  {
+    "id": 348,
+    "no": 348,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Transaction & Concurrency Lock)",
+    "soal": "Pada program bantuan pompanisasi Kementan, tersedia kuota 1 unit terakhir pompa air 6 dim di gudang BPLIP dengan <code>stok = 1</code> pada tabel <code>stok_alsintan</code>. Dua operator kabupaten menekan tombol klaim kuota pada milidetik yang sama. Tanpa penguncian yang benar di level <code>READ COMMITTED</code>, kedua transaksi sama-sama membaca <code>stok = 1</code> lalu menguranginya menjadi <code>-1</code>. Pola SQL transaksi mana yang mencegah <em>race condition / lost update</em> tersebut secara presisi?",
+    "opsi": {
+      "A": "Menambahkan indeks unik pada kolom integer `stok` agar nilai stok tidak boleh sama antar gudang",
+      "B": "Menambahkan jeda `time.sleep(2)` di aplikasi web sebelum menjalankan `UPDATE`",
+      "C": "Mengirim permintaan kedua ke browser berbeda agar tidak bentrok di sesi cookie yang sama",
+      "D": "Menggunakan kueri `SELECT stok` terlebih dahulu, menaruhnya ke cache Redis selama 10 menit, lalu baru menjalankan `INSERT`",
+      "E": "Membungkus proses dalam transaksi dengan penguncian baris (`SELECT stok FROM stok_alsintan WHERE id = $1 FOR UPDATE`) atau pembaruan atomik bersyarat (`UPDATE stok_alsintan SET stok = stok - 1 WHERE id = $1 AND stok >= 1 RETURNING stok`)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Untuk mencegah <em>TOCTOU / race condition</em> pada pengurangan kuota stok, database relasional menyediakan <strong>Pessimistic Row Locking</strong> (<code>SELECT ... FOR UPDATE</code> di dalam blok <code>BEGIN ... COMMIT</code>) atau <strong>Atomic Conditional Update</strong> (<code>UPDATE ... SET stok = stok - 1 WHERE id = $1 AND stok &gt;= 1 RETURNING stok</code>) ditambah constraint <code>CHECK (stok &gt;= 0)</code> sebagai pengaman berlapis.",
+    "analisis_opsi": {
+      "A": "Indeks unik pada stok akan melarang dua gudang berbeda sama-sama punya stok 1 unit.",
+      "B": "Sleep di level aplikasi tidak menyingkronkan dua worker bersamaan dan hanya memperlambat respons.",
+      "C": "Masalah terjadi pada concurrency di database server, bukan pada cookie browser klien.",
+      "D": "Cache Redis berdurasi 10 menit justru memperparah pembacaan stok basi (stale read).",
+      "E": "Tepat! Row locking `FOR UPDATE` atau atomic `UPDATE ... WHERE stok >= 1` memastikan tidak ada alokasi ganda."
+    },
+    "tips": "Anti-race-condition di SQL: `SELECT ... FOR UPDATE` dalam transaksi atau `UPDATE ... SET stok = stok - 1 WHERE id = $1 AND stok >= 1 RETURNING ...`.",
+    "sumber_nama": "Database Transaction Isolation & Locking Patterns",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-108"
+  },
+  {
+    "id": 349,
+    "no": 349,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Secure Parameterized Query)",
+    "soal": "Dalam audit kode backend Python layanan data irigasi BPLIP, Anda menemukan fungsi pencarian berikut:<pre><code>def cari_p3a(conn, nama):\n    sql = f\"SELECT id, nama_p3a, kabupaten FROM p3a WHERE nama_p3a ILIKE '%{nama}%'\"\n    with conn.cursor() as cur:\n        cur.execute(sql)\n        return cur.fetchall()</code></pre>Selain rentan <em>SQL Injection</em> (misal input <code>' OR 1=1 --</code>), perbaikan kode Python (<code>psycopg</code>) mana yang benar untuk menambal celah keamanan tersebut?",
+    "opsi": {
+      "A": "Mengganti tanda petik dengan `nama.replace(\"'\", \"\")` sambil tetap memakai Python f-string agar kode tetap pendek",
+      "B": "Menggunakan parameterized query dengan placeholder driver database: `cur.execute(\"SELECT id, nama_p3a, kabupaten FROM p3a WHERE nama_p3a ILIKE %s\", (f\"%{nama}%\",))`",
+      "C": "Mengubah metode HTTP endpoint menjadi `POST` agar parameter tidak terlihat di URL browser",
+      "D": "Mengenkripsi string `nama` dengan Base64 sebelum memasukkannya ke dalam f-string SQL",
+      "E": "Menjalankan `cur.execute(sql)` di dalam blok `try...except Exception: pass` agar penyerang tidak melihat pesan error"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Mitigasi baku dan wajib untuk mencegah SQL Injection sesuai OWASP Top 10 adalah <strong>Parameterized Queries / Prepared Statements</strong> yang memisahkan struktur sintaks perintah SQL dari data parameter masukan. Pada driver PostgreSQL Python (<code>psycopg</code>/<code>psycopg2</code>), wildcard <code>%...%</code> digabungkan pada variabel argumen tuple <code>(f\"%{nama}%\",)</code>, sementara placeholder di string SQL tetap berupa <code>%s</code>.",
+    "analisis_opsi": {
+      "A": "Sanitasi blacklist manual (`replace`) mudah ditembus via encoding, backslash, atau vektor injeksi tanpa tanda petik.",
+      "B": "Tepat! Parameterized query memperlakukan seluruh input user murni sebagai literal nilai data, bukan kode SQL.",
+      "C": "Metode `POST` tetap meneruskan payload injeksi ke backend jika kueri masih dirakit dengan f-string.",
+      "D": "Jika didecode kembali ke f-string atau tidak dicocokkan, Base64 bukan proteksi SQL Injection.",
+      "E": "Menyembunyikan pesan error hanya mencegah error-based SQLi, bukan blind/boolean/time-based SQLi."
+    },
+    "tips": "Jangan pernah merakit SQL dengan `+` atau `f-string`! Selalu pakai placeholder driver (`%s`, `$1`, `?`) lewat parameterized query.",
+    "sumber_nama": "OWASP SQL Injection Prevention Cheat Sheet & Python DB-API",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-109"
+  },
+  {
+    "id": 350,
+    "no": 350,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Resilient API Integration)",
+    "soal": "Anda menulis worker Python untuk mengirim rekap harian realisasi optimalisasi lahan BPLIP ke API gateway Pusdatin Kementan. Pada jam sibuk, API gateway sesekali mengembalikan status HTTP <code>429 Too Many Requests</code> atau <code>503 Service Unavailable</code>. Pola integrasi API manakah yang paling tepat untuk menjaga keandalan sistem tanpa membanjiri server pusat atau menduplikasi record?",
+    "opsi": {
+      "A": "Melakukan loop `while True:` tanpa jeda (instant tight retry) untuk semua jenis error termasuk `400 Bad Request`",
+      "B": "Menonaktifkan timeout HTTP client agar koneksi terbuka selamanya hingga respon sukses datang",
+      "C": "Menerapkan retry hanya untuk kode transient (`429`, `502`, `503`, timeout jaringan) menggunakan Exponential Backoff + Jitter (menghormati header `Retry-After`), menyertakan `Idempotency-Key`, serta batas maksimal percobaan sebelum masuk Dead-Letter Queue (DLQ)",
+      "D": "Mengabaikan error jaringan dan langsung menandai status pengiriman di database lokal sebagai BERHASIL agar dashboard terlihat rapi",
+      "E": "Memecah pengiriman menjadi 100 thread paralel tambahan setiap kali menerima respon `429 Too Many Requests`"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam sistem terdistribusi antar-instansi, kegagalan sementara (<em>transient failures</em> seperti 429/503/network timeout) ditangani dengan <strong>Exponential Backoff with Random Jitter</strong> (mencegah <em>thundering herd</em>), menghormati <code>Retry-After</code>, serta mengirim <code>Idempotency-Key</code> unik per transaksi agar pengulangan tidak memicu pencatatan ganda. Sementara error klien seperti <code>400</code>/<code>401</code>/<code>422</code> tidak boleh di-retry membabi buta melainkan masuk ke log/DLQ.",
+    "analisis_opsi": {
+      "A": "Tight retry tanpa jeda justru memperparah beban server (self-DDoS), dan error 400 tidak akan sembuh hanya dengan retry.",
+      "B": "Koneksi tanpa timeout memicu kehabisan thread/file descriptor dan menggantung seluruh antrean worker.",
+      "C": "Tepat! Exponential Backoff + Jitter + Idempotency Key + max-retry DLQ adalah standar industri integrasi API andal.",
+      "D": "Memalsukan status keberhasilan menghilangkan akuntabilitas data laporan resmi Kementan.",
+      "E": "Menambah thread saat mendapat `429` justru memperburuk pembatasan laju (rate limit)."
+    },
+    "tips": "Integrasi API tahan banting = Retry hanya transient error + Exponential Backoff with Jitter + Timeout eksplisit + Idempotency-Key + DLQ.",
+    "sumber_nama": "Distributed Systems Patterns & Interoperabilitas Satu Data",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-110"
+  },
+  {
+    "id": 351,
+    "no": 351,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Data Cleaning Python/GeoPandas)",
+    "soal": "Seorang analis data BPLIP mengimpor CSV hasil survei titik koordinat pintu air dari 120 perangkat surveyor ke DataFrame <code>df</code> menggunakan Python Pandas:<pre><code># Contoh baris bermasalah di CSV:\n# kode_pintu='PA-01', lat=0.0, lon=0.0, updated_at='2026-11-10T09:00'\n# kode_pintu='PA-02', lat=-6.91, lon=107.61, updated_at='2026-11-10T08:00'\n# kode_pintu='PA-02', lat=-6.9102, lon=107.6105, updated_at='2026-11-10T10:30'</code></pre>Urutan pembersihan data paling tepat sebelum memasukkan koordinat ke basis data geospasial Pulau Jawa bagian barat adalah...",
+    "opsi": {
+      "A": "Langsung memanggil `df.fillna(0)` untuk seluruh kolom kosong lalu menganggap titik `(0, 0)` valid sebagai titik pusat peta",
+      "B": "Menyaring keluar nilai null dan anomali di luar bounding box wilayah kerja (termasuk koordinat nol `0,0`), mengonversi `updated_at` ke datetime, mengurutkan menaik berdasar waktu, lalu menjalankan `drop_duplicates(subset=['kode_pintu'], keep='last')` serta mencatat anomali ke log karantina",
+      "C": "Menggunakan `drop_duplicates(keep='first')` tanpa mengurutkan waktu agar data survei lama selalu dipertahankan",
+      "D": "Menghapus kolom `kode_pintu` lalu membangkitkan koordinat acak di sekitar Bandung untuk titik yang gagal GPS lock",
+      "E": "Mengubah semua nilai latitude menjadi positif dengan fungsi `abs()` agar seluruh lokasi berpindah ke belahan bumi utara"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Koordinat <code>(0, 0)</code> (<em>Null Island</em> di Samudra Atlantik) adalah anomali klasik akibat perangkat GPS belum memperoleh kunci satelit. Pipeline ETL geospasial harus: (1) memvalidasi rentang koordinat terhadap <em>bounding box</em> wilayah layanan BPLIP (misal lintang selatan negatif untuk Jawa Barat & sekitarnya) dan membuang/mengkarantina anomali, (2) melakukan normalisasi tipe <code>pd.to_datetime()</code>, dan (3) mengurutkan waktu secara kronologis lalu memakai <code>drop_duplicates(subset=['kode_pintu'], keep='last')</code> agar pembaruan terkini yang tersimpan.",
+    "analisis_opsi": {
+      "A": "Mengisi koordinat kosong dengan `0` menempatkan bangunan irigasi di tengah Samudra Atlantik.",
+      "B": "Tepat! Validasi bounding box + parse datetime + sort + `keep='last'` menjaga akurasi lokasi sekaligus jejak audit anomali.",
+      "C": "`keep='first'` tanpa sort bisa mempertahankan entri lama/kotor dan membuang pembaruan terbaru.",
+      "D": "Membuat data koordinat acak palsu merusak integritas rekayasa irigasi di lapangan.",
+      "E": "Wilayah Indonesia (Jawa Barat) berada di Lintang Selatan (nilai latitude negatif); mempositifkannya memindahkan titik ke luar negeri."
+    },
+    "tips": "Pipeline data koordinat lapangan: Buang/karantina `(0,0)` & luar bounding box -> `to_datetime` -> sort kronologis -> deduplikasi `keep='last'`.",
+    "sumber_nama": "Data Quality Engineering & Geospasial BPLIP",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-111"
+  },
+  {
+    "id": 352,
+    "no": 352,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Time-Series Anomaly SQL)",
+    "soal": "Untuk mendeteksi lonjakan tiba-tiba (<em>spike</em> sensor rusak) di atas 50 cm dalam satu interval pembacaan pada tiap stasiun pengukur air irigasi <code>sensor_tma(stasiun_id, waktu, nilai_cm)</code>, analis sistem menulis kueri:<pre><code>WITH selisih AS (\n  SELECT stasiun_id, waktu, nilai_cm,\n         nilai_cm - LAG(nilai_cm) OVER (\n           PARTITION BY stasiun_id ORDER BY waktu\n         ) AS delta_cm\n  FROM sensor_tma\n)\nSELECT * FROM selisih WHERE ABS(delta_cm) &gt; 50;</code></pre>Apa nilai <code>delta_cm</code> pada pembacaan <strong>paling awal</strong> setiap stasiun dan bagaimana perilakunya pada klausa <code>WHERE ABS(delta_cm) &gt; 50</code>?",
+    "opsi": {
+      "A": "Bernilai `0` karena PostgreSQL otomatis menganggap tinggi muka air sebelumnya nol",
+      "B": "Membandingkan nilai stasiun tersebut dengan pembacaan terakhir stasiun lain sebelum diurutkan",
+      "C": "Melempar runtime exception IndexError karena tidak ada baris sebelumnya",
+      "D": "Bernilai `NULL` karena belum ada baris pendahulu dalam partisi `stasiun_id` tersebut, sehingga tidak lolos filter `WHERE ABS(delta_cm) > 50` (aman dari false positive)",
+      "E": "Otomatis terisi nilai median dari seluruh tabel `sensor_tma`"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Fungsi Window <code>LAG(nilai_cm) OVER (PARTITION BY stasiun_id ORDER BY waktu)</code> mengambil nilai baris sebelumnya di dalam partisi stasiun yang sama. Pada baris pertama tiap partisi, <code>LAG()</code> mengembalikan <code>NULL</code> (kecuali ditentukan nilai default argumen ke-3). Hasil pengurangan dengan <code>NULL</code> tetap <code>NULL</code>, sehingga perbandingan <code>ABS(NULL) &gt; 50</code> bernilai UNKNOWN dan baris awal tidak memicu alarm palsu.",
+    "analisis_opsi": {
+      "A": "Default argumen ketiga `LAG(col, 1, 0)` tidak ditulis, sehingga default-nya `NULL`, bukan `0`.",
+      "B": "`PARTITION BY stasiun_id` mengisolasi batas perhitungan hanya di dalam stasiun yang sama.",
+      "C": "SQL deklaratif tidak melempar IndexError saat membaca batas partisi.",
+      "D": "Tepat! Baris perdana tiap stasiun menghasilkan `NULL` dan otomatis tersaring aman tanpa alarm palsu.",
+      "E": "`LAG()` tidak menghitung nilai median."
+    },
+    "tips": "Pahami tiga hal pada `LAG(col, offset, default)`: tanpa argumen ke-3, baris pertama tiap `PARTITION BY` pasti mengembalikan `NULL`.",
+    "sumber_nama": "SQL Window Functions for Time-Series Telemetry",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-112"
+  },
+  {
+    "id": 353,
+    "no": 353,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Security Code Review - IDOR)",
+    "soal": "Perhatikan potongan endpoint API pengunduhan dokumen RAB pengadaan irigasi yang ditulis pada framework web backend:<pre><code>@app.get(\"/api/dokumen/{dokumen_id}\")\ndef unduh_dokumen(dokumen_id: int, current_user=Depends(verify_jwt)):\n    doc = db.query(\"SELECT * FROM dokumen_rab WHERE id = %s\", (dokumen_id,))\n    return send_file(doc.file_path)</code></pre>Meskipun pengguna telah terautentikasi lewat JWT (<code>verify_jwt</code>), kerentanan keamanan kritis apa yang masih terdapat pada endpoint tersebut?",
+    "opsi": {
+      "A": "Cross-Site Scripting (XSS) karena endpoint mengembalikan respon file biner",
+      "B": "SQL Injection karena memakai placeholder `%s` dengan argumen tuple",
+      "C": "Broken Object Level Authorization (BOLA / IDOR) karena endpoint hanya memvalidasi status login (autentikasi) tanpa memeriksa apakah `current_user` memiliki hak akses/kepemilikan terhadap `dokumen_id` atau unit kerjanya",
+      "D": "Buffer Overflow karena tipe parameter `dokumen_id` dideklarasikan sebagai integer",
+      "E": "Race Condition karena endpoint memakai metode HTTP `GET`"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Endpoint sudah memiliki autentikasi (<code>verify_jwt</code>), tetapi gagal memvalidasi <strong>otorisasi di level objek (Object-Level Authorization)</strong>. Seorang pengguna dari Balai/Kabupaten A cukup mengganti angka <code>dokumen_id</code> di URL (misal <code>101</code> menjadi <code>102</code>) untuk mengunduh dokumen RAB rahasia milik unit lain. Ini merupakan kerentanan #1 OWASP API Security Top 10: <strong>Broken Object Level Authorization (BOLA / IDOR)</strong>.",
+    "analisis_opsi": {
+      "A": "Isu utama bukan XSS melainkan akses file milik pihak lain dengan menebak ID sekuensial.",
+      "B": "Penggunaan placeholder `%s` dengan tuple justru sudah aman dari SQL Injection.",
+      "C": "Tepat! Autentikasi tanpa pengecekan kepemilikan objek/scope unit kerja menimbulkan celah IDOR/BOLA.",
+      "D": "Python tidak rentan buffer overflow akibat type hint integer endpoint.",
+      "E": "Operasi baca `GET` semata tidak memicu race condition pengubahan data."
+    },
+    "tips": "Setiap endpoint berparameter ID wajib mengecek dua hal: (1) Siapa kamu? (Authentication), dan (2) Apakah ID ini milikmu/lingkupmu? (Authorization -> cegah IDOR/BOLA).",
+    "sumber_nama": "OWASP API Security Top 10 (API1:2023 BOLA)",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-113"
+  },
+  {
+    "id": 354,
+    "no": 354,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Backup & Point-in-Time Recovery)",
+    "soal": "Basis data operasional BPLIP memiliki RPO (<em>Recovery Point Objective</em>) maksimal <strong>15 menit</strong> — artinya jika server mati mendadak pukul 14:30, kehilangan data tidak boleh lebih dari 15 menit terakhir. Sementara itu, skrip cron harian sebelumnya hanya menjalankan <code>pg_dump</code> setiap pukul 01:00 WIB ke partisi disk yang sama dengan database. Strategi arsitektur cadangan mana yang memenuhi RPO &le; 15 menit tersebut?",
+    "opsi": {
+      "A": "Mengaktifkan Physical Base Backup + Continuous WAL Archiving (Point-in-Time Recovery / PITR) ke object storage / server terpisah dengan interval arsip WAL (`archive_timeout`) <= 5-10 menit serta melaksanakan uji simulasi restore berkala",
+      "B": "Memindahkan jam eksekusi `pg_dump` dari pukul 01:00 WIB ke pukul 12:00 WIB siang di partisi disk yang sama",
+      "C": "Menjalankan perintah `pg_dump` di satu server lokal tanpa pernah menguji proses `pg_restore`",
+      "D": "Mengandalkan fitur Recycle Bin sistem operasi agar file tabel yang terhapus bisa dikembalikan",
+      "E": "Menjadikan server database sebagai RAID-0 tanpa salinan eksternal karena kecepatan tulis disk lebih tinggi"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "<code>pg_dump</code> sekali sehari memiliki RPO hingga 24 jam dan tidak memenuhi target RPO 15 menit; penyimpanan di disk yang sama juga merupakan <em>Single Point of Failure</em>. Solusi standar PostgreSQL adalah <strong>PITR (Base Backup + Continuous WAL Archiving)</strong> ke media eksternal (off-site/object storage) dengan <code>archive_timeout</code> di bawah RPO, serta prinsip 'backup belum sah sebelum sukses diuji restore'.",
+    "analisis_opsi": {
+      "A": "Tepat! Base backup + WAL archiving ke lokasi terpisah + pengujian restore menjamin RPO <= 15 menit secara nyata.",
+      "B": "`pg_dump` harian di disk yang sama tetap memiliki RPO 24 jam dan musnah jika disk rusak.",
+      "C": "Backup yang tidak pernah diuji restore berisiko korup saat kondisi darurat terjadi.",
+      "D": "Database PostgreSQL tidak bekerja menggunakan Recycle Bin OS dan korupsi transaksi tidak bisa pulih dari sana.",
+      "E": "RAID-0 tidak memiliki redundansi sama sekali; satu disk rusak melenyapkan seluruh data."
+    },
+    "tips": "RPO hitungan menit + PostgreSQL = Base Backup + WAL Archiving (PITR) off-site + uji restore berkala!",
+    "sumber_nama": "PostgreSQL Continuous Archiving & Disaster Recovery Plan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-114"
+  },
+  {
+    "id": 355,
+    "no": 355,
+    "kategori": "SKB",
+    "subkategori": "SKB Praktik - Coding & SQL Lanjutan (Linux Production Troubleshooting)",
+    "soal": "Pengguna melaporkan portal pelaporan irigasi BPLIP menampilkan error <strong><code>502 Bad Gateway</code></strong> saat diakses via Nginx di server Ubuntu produksi. Rangkaian perintah diagnostik Linux yang paling sistematis untuk melacak apakah proses backend aplikasi mati, port tidak mendengar, atau log mengalami error adalah...",
+    "opsi": {
+      "A": "Langsung menjalankan `rm -rf /var/log/nginx/*` agar disk bersih lalu me-reboot server tanpa memeriksa penyebab",
+      "B": "Mengubah kode halaman HTML menjadi teks 'Sedang Baik-Baik Saja' agar kode status berubah menjadi `200 OK`",
+      "C": "Menjalankan perintah `ping 8.8.8.8` saja, lalu menyimpulkan database pasti korup",
+      "D": "Membuka seluruh port firewall `ufw disable` supaya semua traffic bisa langsung masuk",
+      "E": "Memeriksa status layanan backend (`systemctl status nama-service`), memeriksa port socket yang aktif (`ss -tlnp`), serta membaca jejak error terkini pada log (`journalctl -u nama-service -n 50` dan `/var/log/nginx/error.log`)"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Error <code>502 Bad Gateway</code> berarti Nginx (reverse proxy) hidup, tetapi gagal menerima respon valid dari <em>upstream backend</em>. Triase teknis terstruktur dilakukan secara berurutan: cek kesehatan unit systemd backend (<code>systemctl status</code>), verifikasi apakah socket upstream benar-benar berstatus LISTEN pada port target (<code>ss -tlnp</code>), lalu baca log systemd dan log error Nginx (<code>journalctl</code> &amp; <code>/var/log/nginx/error.log</code>) untuk menemukan akar masalah sebelum melakukan restart/perbaikan.",
+    "analisis_opsi": {
+      "A": "Menghapus log justru melenyapkan jejak root cause insiden, dan reboot buta memicu insiden terulang kembali.",
+      "B": "Memanipulasi pesan tanpa memperbaiki backend tidak mengembalikan fungsi layanan.",
+      "C": "`ping 8.8.8.8` hanya menguji konektivitas internet keluar, bukan status proses upstream lokal.",
+      "D": "Mematikan firewall justru membuka permukaan serangan tanpa menyelesaikan kegagalan proses upstream.",
+      "E": "Tepat! Urutan `systemctl status` -> `ss -tlnp` -> `journalctl` & log Nginx adalah triase Linux standar profesional."
+    },
+    "tips": "Jika melihat HTTP 502 di Nginx: masalah ada di jalur upstream/backend! Triase: `systemctl status` -> `ss -tlnp` -> `journalctl -n` + `nginx error.log`.",
+    "sumber_nama": "Linux Systems Administration & DevOps Troubleshooting",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Modul Praktik Coding & SQL",
+    "sumber_no_soal": "SKB-115"
+  },
+  {
+    "id": 356,
+    "no": 356,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Tekanan Deadline & Eksekusi Data Pimpinan",
+    "soal": "<strong>[Skenario Wawancara User BPLIP]</strong> Penguji bertanya: <em>'Dua jam sebelum rapat pimpinan Ditjen LIP di Jakarta, Kepala BPLIP Kelas I Bandung meminta rekap capaian rehabilitasi jaringan irigasi tersier dan luas layanan per kabupaten di Jawa Barat, sementara dashboard BI kantor sedang macet memproses data. Apa tindakan konkret dan jawaban profesional Anda?'</em>",
+    "opsi": {
+      "A": "Menolak permintaan Kepala Balai karena sesuai SOP pengembangan, permintaan laporan baru harus diajukan minimal H-7 lewat surat resmi",
+      "B": "Mengatakan kepada penguji bahwa Anda akan mencoba memperbaiki keseluruhan kode dashboard BI terlebih dahulu meski rapat terancam lewat",
+      "C": "Mengirim angka perkiraan hasil tebakan tahun lalu agar pimpinan tetap memiliki bahan presentasi tanpa mencolok",
+      "D": "Menyalahkan tim pengembang aplikasi sebelumnya di hadapan pimpinan agar Anda tidak dianggap bertanggung jawab",
+      "E": "Mengutamakan kebutuhan rapat melalui jalur cepat terverifikasi: menarik data langsung dari replica/database operasional memakai kueri SQL agregasi read-only yang teruji, melakukan validasi silang terhadap sampel kabupaten, menyerahkan ringkasan eksekutif tepat waktu sebelum rapat, dan menjadwalkan optimasi permanen dashboard BI setelah rapat usai"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam wawancara SKB user Kementan, penguji menilai kombinasi <strong>ketangkasan teknis (agility)</strong>, <strong>akuntabilitas data</strong>, dan <strong>orientasi pelayanan pimpinan</strong>. Saat dashboard melambat dalam situasi tenggat ketat, Prakom yang sigap tidak mengorbankan akurasi dengan angka kira-kira dan tidak pula membiarkan pimpinan rapat tanpa bahan. Menggunakan SQL tervalidasi langsung (pada replica/read-only) memenuhi tenggat sambil tetap menyiapkan perbaikan akar masalah BI pasca-rapat.",
+    "analisis_opsi": {
+      "A": "Sikap kaku birokratis pada situasi mendesak pimpinan menunjukkan minimnya fleksibilitas operasional.",
+      "B": "Memperbaiki penuh arsitektur BI dalam 2 jam berisiko gagal total dan membuat pimpinan tidak punya data saat rapat.",
+      "C": "Mengirim angka tebakan/lama tanpa basis nyata melanggar integritas dan keakuratan laporan negara.",
+      "D": "Saling menyalahkan menunjukkan sikap tidak profesional.",
+      "E": "Tepat! Eksekusi taktis cepat + validasi silang akurasi data + rencana perbaikan sistem permanen setelahnya."
+    },
+    "tips": "Pola jawaban wawancara deadline mendesak: Sampaikan solusi taktis cepat yang TETAP tervalidasi akurasinya untuk kebutuhan rapat, lalu follow-up perbaikan struktural permanen setelah krisis lewat.",
+    "sumber_nama": "Simulasi Wawancara Teknis User & Pejabat Kementan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-116"
+  },
+  {
+    "id": 357,
+    "no": 357,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Pertanggungjawaban Pilihan Teknis ke Non-IT",
+    "soal": "<strong>[Skenario Wawancara Penguji Teknik Pengairan/Lahan]</strong> Saat memaparkan rancangan basis data pemantauan irigasi, penguji berlatar belakang teknik pertanian bertanya: <em>'Kenapa tabel data petani, kelompok P3A, dan saluran harus dipisah-pisah pakai kode relasi segala? Bukankah satu file Excel atau satu tabel besar jauh lebih gampang dibaca tim lapangan?'</em> Jawaban terbaik yang menunjukkan kompetensi komunikasi Pranata Komputer adalah...",
+    "opsi": {
+      "A": "Menjelaskan panjang lebar istilah akademis Codd's 3NF, Boyce-Codd Normal Form, dan B-Tree pointer page tanpa menyentuh dampak kerja lapangan",
+      "B": "Menjelaskan dengan bahasa dampak praktis: pemisahan (normalisasi) memastikan bila ada perubahan nama ketua atau luas lahan di satu P3A, cukup diperbarui di satu tempat tanpa risiko ganda atau salah hitung di puluhan lembar laporan; sementara tim lapangan tetap menerima tampilan rekap gabungan yang mudah dibaca melalui View/ekspor siap pakai",
+      "C": "Menyetujui usulan penguji dan berjanji menyimpan seluruh database inti hanya di dalam satu file spreadsheet bersama",
+      "D": "Mengatakan bahwa itu urusan orang IT sehingga pengguna teknis lapangan cukup mengikuti saja tanpa perlu mengerti alasannya",
+      "E": "Menyampaikan bahwa memisah tabel diwajibkan oleh sistem agar ukuran server terlihat lebih besar"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Salah satu kompetensi kunci Pranata Komputer Ahli Pertama adalah <strong>menerjemahkan keputusan teknis menjadi manfaat bisnis organisasi</strong> bagi pemangku kepentingan non-TI. Di BPLIP, tim pengairan/pertanian peduli pada kemudahan kerja lapangan dan ketepatan angka luas tanam/bantuan. Menjelaskan bahwa normalisasi mencegah duplikasi data dan anomali update—sambil menjanjikan output UI/ekspor datar (flattened view) yang tetap ramah pengguna—adalah jawaban wawancara bernilai tertinggi.",
+    "analisis_opsi": {
+      "A": "Terlalu banyak jargon akademis membuat penguji non-TI sulit menangkap urgensi operasionalnya.",
+      "B": "Tepat! Menghubungkan konsep normalisasi dengan penghindaran kesalahan hitung data lapangan sekaligus tetap memberi tampilan praktis bagi user.",
+      "C": "Mengalah pada desain database flat anti-pola hanya karena tekanan pertanyaan mengorbankan keandalan sistem.",
+      "D": "Sikap eksklusif merusak kolaborasi lintas fungsional di balai teknis pertanian.",
+      "E": "Normalisasi justru mengefisienkan ruang dan konsistensi, bukan memperbesar ukuran."
+    },
+    "tips": "Di depan penguji non-IT, hindari jargon kosong! Terjemahkan teknis ke dampak nyata (hemat waktu, cegah salah hitung anggaran/luas, tetap mudah dipakai petugas).",
+    "sumber_nama": "Kisi-Kisi Wawancara Komunikasi Teknis Prakom Kementan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-117"
+  },
+  {
+    "id": 358,
+    "no": 358,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Dilema UU PDP & Data Petani P3A",
+    "soal": "<strong>[Skenario Wawancara Integritas & Keamanan Data]</strong> Seorang pegawai senior di lingkungan kerja meminta Anda mengekspor file Excel berisi seluruh NIK, nomor telepon, dan alamat lengkap pengurus kelompok tani/P3A penerima bantuan lalu mengirimkannya lewat grup WhatsApp pribadi 'agar koordinasi dengan pihak ketiga dan tenaga lapangan cepat'. Bagaimana sikap yang harus Anda tunjukkan saat wawancara?",
+    "opsi": {
+      "A": "Menolak dengan sopan pengiriman data pribadi mentah ke kanal WhatsApp pribadi berdasarkan prinsip UU PDP (UU No. 27/2022) dan tata kelola SPBE, lalu menawarkan alternatif solusi yang aman dan tetap cepat: menyediakan akses berbasis akun terotorisasi (RBAC) atau ekspor kolom terbatas (data minimisasi) melalui portal resmi yang terenkripsi serta tercatat audit log-nya",
+      "B": "Langsung memenuhi permintaan tersebut karena pemintanya adalah pegawai yang lebih senior di struktur organisasi",
+      "C": "Mengirim seluruh NIK ke WhatsApp namun memberi catatan 'jangan disebar ke orang lain' di pesan pengantar",
+      "D": "Memarahi senior tersebut dan mengunggah tangkapan layar permintaannya ke media sosial sebagai bentuk ketegasan",
+      "E": "Menghapus seluruh data NIK dari database utama kantor supaya tidak ada lagi pihak yang bisa meminta data"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "NIK, alamat, dan kontak individu merupakan <strong>Data Pribadi</strong> yang dilindungi UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) dan kebijakan keamanan informasi SPBE. Pranata Komputer harus tegas menjaga kepatuhan (menolak distribusi bebas di chat pribadi), namun tetap <strong>solutif</strong> dengan prinsip <em>data minimization</em> (hanya kolom yang diperlukan) melalui kanal resmi berbasis peran (RBAC) dan audit log.",
+    "analisis_opsi": {
+      "A": "Tepat! Tegas pada kepatuhan UU PDP + tetap suportif memberikan saluran resmi yang aman bagi kebutuhan kerja.",
+      "B": "Menuruti permintaan melanggar hukum meski dari senior mencerminkan lemahnya integritas keamanan informasi ASN.",
+      "C": "Imbauan lisan di WhatsApp tidak mengamankan file yang sudah tersebar di perangkat pribadi dan server chat pihak ketiga.",
+      "D": "Membuka konflik ke media sosial tidak etis dan melanggar etika ASN.",
+      "E": "Menghapus data resmi kantor merupakan perusakan aset informasi instansi."
+    },
+    "tips": "Skenario keamanan data di wawancara: Tolak saluran tidak aman dengan sopan + rujuk UU PDP/SPBE + selalu berikan ALTERNATIF solusi resmi yang aman dan tetap cepat!",
+    "sumber_nama": "UU No. 27/2022 (UU PDP) & Kode Etik Prakom",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-118"
+  },
+  {
+    "id": 359,
+    "no": 359,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Rekonsiliasi Data Lahan & Satu Data Pertanian",
+    "soal": "<strong>[Skenario Wawancara Satu Data Indonesia]</strong> Penguji menanyakan kasus koordinasi lintas unit: <em>'Data luas baku sawah/irigasi yang dikirim Dinas Pertanian Kabupaten di wilayah layanan BPLIP Bandung selisih 12% dibandingkan peta jaringan irigasi Balai Wilayah Sungai (BWS Kementerian PU) dan data Pusdatin Kementan. Bagaimana peran dan langkah Anda?'</em>",
+    "opsi": {
+      "A": "Memilih angka terbesar secara sepihak agar target serapan kegiatan BPLIP terlihat tercapai di atas kertas",
+      "B": "Menutup aplikasi pelaporan BPLIP secara total sampai kedua kementerian mengubah angkanya tanpa komunikasi",
+      "C": "Menginisiasi rekonsiliasi teknis berbasis metadata dan standar geospasial Satu Data Indonesia (Perpres 39/2019): membandingkan timestamp rujukan, kode wilayah administrasi (BPS/Kemendagri) serta overlay poligon spasial (SHP/GeoJSON) untuk melacak apakah selisih berasal dari perbedaan definisi kewenangan (primer/sekunder vs tersier) atau overlap poligon, lalu menyusun berita acara sinkronisasi bersama wali data terkait",
+      "D": "Mengambil rata-rata aritmetika antara angka Dinas Pertanian dan angka BWS lalu menimpanya langsung ke database produksi",
+      "E": "Menghapus seluruh peta BWS karena berbeda dengan format shapefile internal balai"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam ekosistem pengelolaan lahan & irigasi pertanian, irisan data antara <strong>Kementan (Ditjen LIP / BPLIP)</strong>, <strong>Kemen-PU (BWS - jaringan primer/sekunder)</strong>, <strong>ATR/BPN (LBS)</strong>, dan <strong>Dinas Daerah</strong> sering memicu perbedaan definisi spasial dan kode referensi. Sesuai prinsip <strong>Satu Data Indonesia (Perpres 39/2019)</strong>, penyelesaiannya melalui penelusuran standar data, kesepakatan kode referensi, overlay geospasial, serta validasi bersama Wali Data (Pusdatin) dan Produsen Data.",
+    "analisis_opsi": {
+      "A": "Memanipulasi angka demi tampilan target merusak akuntabilitas program swasembada pangan.",
+      "B": "Menghentikan layanan pelaporan tanpa fasilitasi rekonsiliasi menghambat operasional balai.",
+      "C": "Tepat! Penyelarasan standar metadata, kode referensi, overlay GIS, dan berita acara lintas wali data sesuai Satu Data Indonesia.",
+      "D": "Menghitung rata-rata dua angka spasial berbeda definisi tidak memiliki validitas teknis maupun hukum.",
+      "E": "Menghapus data mitra instansi lain memutus interoperabilitas data nasional."
+    },
+    "tips": "Jika ada dua sumber data instansi berbeda -> jangan dirata-rata atau pilih sepihak! Terapkan prinsip Satu Data Indonesia: cek definisi/metadata, samakan kode referensi, overlay spasial, rekonsiliasi wali data.",
+    "sumber_nama": "Perpres No. 39/2019 (Satu Data Indonesia) & Tata Kelola Data Kementan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-119"
+  },
+  {
+    "id": 360,
+    "no": 360,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Manajemen Krisis Bug Deployment",
+    "soal": "<strong>[Skenario Wawancara Kejadian Nyata]</strong> Anda baru saja merilis pembaruan sistem pelaporan OPLAH (Optimalisasi Lahan). Pada hari terakhir tenggat laporan bulanan, puluhan petugas lapangan serentak mengeluh gagal mengunggah berita acara foto geotag. Penguji bertanya bagaimana langkah Anda menangani situasi krisis tersebut.",
+    "opsi": {
+      "A": "Menunggu hingga hari kerja Senin berikutnya sambil menyalahkan jaringan internet petugas di daerah terpencil",
+      "B": "Melakukan perubahan kode secara langsung (cowboy coding) di server produksi tanpa menguji dan tanpa pemberitahuan",
+      "C": "Mengirim email massal berisi kode stack-trace error mentah ke semua petani agar mereka paham tingkat kesulitannya",
+      "D": "Segera berkomunikasi transparan ke pimpinan dan koordinator lapangan, mengisolasi pemicu kegagalan lewat log server serta cepat melakukan rollback ke versi stabil sebelumnya jika perbaikan butuh waktu, memastikan data yang sempat tertunda tetap aman tersimpan/tersinkron, lalu mengadakan dokumentasi blameless post-mortem untuk mencegah terulangnya insiden",
+      "E": "Menghapus riwayat deploy di Git agar tim evaluasi tidak mengetahui rilis baru tersebut yang menyebabkan kegagalan"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Penguji ingin melihat kematangan insinyur TI dalam manajemen insiden: <strong>(1) Recovery First</strong> (rollback cepat atau hotfix teruji demi memulihkan layanan pengguna di hari tenggat), <strong>(2) Komunikasi krisis yang jelas</strong> ke pimpinan/petugas, <strong>(3) Proteksi data lapangan</strong> agar tidak hilang, dan <strong>(4) Blameless Post-Mortem</strong> guna menambah checklist tes/staging sebelum rilis berikutnya.",
+    "analisis_opsi": {
+      "A": "Menunda penanganan saat tenggat nasional mengganggu pelaporan capaian kementerian.",
+      "B": "Mengedit langsung kode produksi tanpa staging berisiko memicu kerusakan lebih parah.",
+      "C": "Stack trace mentah tidak membantu pengguna lapangan dan dapat membocorkan detail konfigurasi internal server.",
+      "D": "Tepat! Mengutamakan pemulihan layanan (rollback terukur), komunikasi aktif, jaminan integritas data, dan perbaikan sistemik lewat post-mortem.",
+      "E": "Menghilangkan rekam jejak perubahan melanggar kejujuran, integritas ASN, dan tata kelola perubahan TI."
+    },
+    "tips": "Urutan emas jawab pertanyaan insiden produksi di wawancara: Pulihkan layanan dulu (rollback/mitigasi) -> Komunikasi ke user/pimpinan -> Amankan data -> Post-mortem & perbaikan pengujian.",
+    "sumber_nama": "Site Reliability Engineering & Tata Kelola Layanan TIK Kementan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-120"
+  },
+  {
+    "id": 361,
+    "no": 361,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Kontribusi Strategis Prakom di BPLIP Bandung",
+    "soal": "<strong>[Pertanyaan Visi & Pemahaman Formasi]</strong> Panelis wawancara BPLIP Kelas I Bandung bertanya: <em>'Ini unit pelaksana teknis di bidang lahan dan irigasi pertanian, bukan kementerian teknologi. Mengapa BPLIP membutuhkan Pranata Komputer Ahli Pertama dan apa kontribusi nyata yang bisa Anda wujudkan di tahun pertama?'</em>",
+    "opsi": {
+      "A": "Menegaskan bahwa kualitas program teknis Ditjen LIP (rehabilitasi jaringan irigasi tersier, pompanisasi, optimasi lahan) sangat bergantung pada data akurat, peta spasial presisi, dan layanan administrasi cepat; Prakom berperan mengintegrasikan sistem data irigasi berbasis GIS & offline-first bagi surveyor, menyatukan alur pelaporan yang kompatibel dengan Satu Data Kementan/Pusdatin, serta memastikan keandalan infrastruktur TI dan keamanan informasi balai",
+      "B": "Menjawab bahwa tugas Prakom di BPLIP hanya membetulkan printer rusak, menginstal ulang Windows, dan membuat akun Zoom rapat harian",
+      "C": "Menyampaikan rencana mengganti seluruh staf teknik pengairan dengan sistem AI otomatis penuh dalam 3 bulan",
+      "D": "Menyatakan bahwa Anda akan fokus membangun aplikasi media sosial hiburan internal agar pegawai tidak bosan bekerja",
+      "E": "Mengakui bahwa Anda sebenarnya tidak tahu tugas BPLIP dan hanya memilih formasi secara acak saat pendaftaran"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Wawancara formasi UPT Kementan menguji apakah pelamar benar-benar memahami <strong>Tugas dan Fungsi (Tusi) unit kerja yang dilamar</strong> serta posisi <strong>Jabatan Fungsional Pranata Komputer Ahli Pertama</strong>. Jawaban unggul menggabungkan tugas inti BPLIP (pengelolaan lahan, irigasi pertanian tersier, pemantauan teknis lapangan) dengan peran strategis TI Ahli Pertama (sistem informasi & basis data terintegrasi, pemanfaatan GIS, keterpaduan SPBE/Pusdatin, dan tata kelola data akurat).",
+    "analisis_opsi": {
+      "A": "Tepat! Menghubungkan langsung keahlian TI Prakom dengan penguatan Tusi BPLIP Kelas I Bandung & Ditjen LIP.",
+      "B": "Perbaikan printer/OS adalah pekerjaan support harian level pelaksana dasar, bukan esensi peran analis/pembangun sistem Ahli Pertama.",
+      "C": "Klaim berlebihan yang tidak realistis serta mengabaikan peran keahlian agroteknik/irigasi di balai.",
+      "D": "Tidak relevan dengan mandat kinerja utama BPLIP dan Kementan.",
+      "E": "Menunjukkan ketidakseriusan dan kurangnya riset terhadap formasi yang dilamar."
+    },
+    "tips": "Sebelum wawancara BPLIP Kelas I Bandung, kuasai Tusi Ditjen LIP & BPLIP lalu hubungkan setiap skill TI Anda (SQL, GIS, integrasi API, keamanan, SPBE) ke output nyata balai!",
+    "sumber_nama": "OTK Ditjen Lahan & Irigasi Pertanian (Kementan) & PermenPAN-RB 32/2020",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-121"
+  },
+  {
+    "id": 362,
+    "no": 362,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Manajemen Backlog & Prioritas Kebutuhan",
+    "soal": "<strong>[Skenario Wawancara Prioritas Pengembangan]</strong> Pada awal semester anggaran, dua kelompok pemangku kepentingan di balai mengajukan permintaan bersamaan: tim survei lapangan meminta perbaikan kecepatan formulir peta di HP sinyal lemah, sedangkan bagian evaluasi menginginkan fitur ekspor laporan PDF multiparameter untuk evaluasi pimpinan. Dengan sumber daya 1 Prakom, bagaimana Anda menentukan prioritas?",
+    "opsi": {
+      "A": "Menolak keduanya hingga balai merekrut 5 pengembang tambahan dari luar terlebih dahulu",
+      "B": "Mengerjakan tampilan animasi grafis beranda web lebih dulu karena paling mudah terlihat secara visual",
+      "C": "Melakukan pemetaan dampak-upaya (Impact vs Effort / MoSCoW) bersama perwakilan user: mendahulukan kelancaran input data lapangan karena tanpa data hulu yang valid, laporan evaluasi pimpinan pun kosong; sembari mengirim format CSV/SQL sementara untuk evaluasi dan menyusul fitur PDF otomatis di iterasi berikutnya",
+      "D": "Memprioritaskan siapa yang mengirim pesan paling sering setiap hari tanpa analisis kebutuhan alur data",
+      "E": "Mengerjakan kedua fitur secara acak setengah jalan lalu melaporkannya sudah selesai 100%"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Secara logika alur data (<em>data pipeline</em>), <strong>data capture di hulu (tim survei lapangan) adalah prasyarat bagi pelaporan di hilir (evaluasi pimpinan)</strong>. Prakom Ahli Pertama menggunakan kerangka prioritas objektif (MoSCoW / Impact-Effort) dan komunikasi ekspektasi yang jujur: mengamankan input lapangan yang andal lebih dulu sambil memberi jembatan solusi sementara (quick win ekspor tabel) bagi kebutuhan pelaporan pimpinan.",
+    "analisis_opsi": {
+      "A": "Menunda total hanya karena keterbatasan personel tidak produktif bagi ASN.",
+      "B": "Kosmetik visual UI tidak menyelesaikan hambatan bisnis di lapangan maupun kebutuhan evaluasi.",
+      "C": "Tepat! Memprioritaskan hulu alur data dengan kerangka objektif + memberi jembatan output sementara yang solutif.",
+      "D": "Prioritas berdasarkan siapa yang paling cerewet merusak objektivitas rekayasa perangkat lunak.",
+      "E": "Melaporkan fitur setengah jadi sebagai selesai melanggar prinsip integritas dan akuntabilitas."
+    },
+    "tips": "Dalam manajemen backlog sistem data: amankan dulu kualitas & kelancaran data masuk (hulu) supaya pelaporan hilir tidak 'garbage-in garbage-out'!",
+    "sumber_nama": "Product Prioritization & Software Engineering Governance",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-122"
+  },
+  {
+    "id": 363,
+    "no": 363,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Integritas Pengadaan TIK & Anti-Gratifikasi",
+    "soal": "<strong>[Skenario Wawancara Integritas ASN]</strong> BPLIP berencana mengadakan perangkat jaringan dan server pemantauan tahun anggaran berjalan. Anda diminta menyusun kajian spesifikasi teknis untuk KAK. Sebelum proses e-Purchasing dimulai, seorang perwakilan vendor menghubungi Anda secara pribadi, mengajak makan malam sambil menawarkan tablet kerja baru serta draf spesifikasi teknis yang hanya cocok dengan merek tertentu. Sikap ASN berintegritas adalah...",
+    "opsi": {
+      "A": "Menerima tablet tersebut sebagai fasilitas penunjang kerja dan menggunakan draf spesifikasi dari vendor agar penyusunan KAK lebih cepat selesai",
+      "B": "Menerima ajakan makan malamnya lalu meminta bagian komisi disalurkan ke kas non-resmi ruangan",
+      "C": "Menyepakati penguncian merek tunggal di dokumen spesifikasi dengan alasan merek lain belum tentu bagus",
+      "D": "Menolak ajakan bertemu tetapi diam-diam menyalin bulat-bulat spesifikasi eksklusif milik vendor tersebut",
+      "E": "Menolak secara tegas namun sopan ajakan pertemuan pribadi maupun pemberian barang apa pun (komitmen anti-gratifikasi sesuai BerAKHLAK & aturan LKPP/KPK), menyusun KAK spesifikasi teknis secara objektif berbasis kebutuhan kinerja fungsional (netral merek) sesuai aturan pengadaan pemerintah, dan melaporkan indikasi gratifikasi sesuai mekanisme UPG instansi"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam pengadaan TIK pemerintah (Perpres PBJ & ketentuan LKPP), tim teknis penyusun KAK dilarang menerima gratifikasi dalam bentuk apa pun dan dilarang menyusun spesifikasi yang mengarah pada penyedia/merek tertentu secara tidak sah (<em>vendor lock-in</em>). Spesifikasi harus disusun berbasis fungsi dan standar terbuka, disertai ketegasan menolak pemberian serta pelaporan gratifikasi ke Unit Pengendalian Gratifikasi (UPG) / Inspektorat Jenderal Kementan.",
+    "analisis_opsi": {
+      "A": "Menerima fasilitas dari calon penyedia pengadaan merupakan tindak gratifikasi terlarang.",
+      "B": "Menyalurkan komisi ke kas tidak resmi tetap merupakan pelanggaran etik dan pidana korupsi.",
+      "C": "Mengunci merek tanpa dasar pembenaran teknis/e-katalog sesuai aturan melanggar prinsip persaingan usaha sehat.",
+      "D": "Menyalin spesifikasi eksklusif vendor secara diam-diam tetap merusak objektivitas pengadaan.",
+      "E": "Tepat! Menolak pemberian, menyusun spesifikasi netral berbasis fungsi kinerja, dan patuh mekanisme pengendalian gratifikasi."
+    },
+    "tips": "Setiap kasus vendor & spesifikasi pengadaan: Tolak gratifikasi -> Susun spek berbasis kinerja/fungsional (netral merek) -> Laporkan lewat mekanisme UPG bila ada upaya suap/gratifikasi.",
+    "sumber_nama": "Perpres Pengadaan Barang/Jasa Pemerintah & Nilai BerAKHLAK ASN",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-123"
+  },
+  {
+    "id": 364,
+    "no": 364,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Adopsi Aplikasi oleh Petugas Lapangan Senior",
+    "soal": "<strong>[Skenario Wawancara Manajemen Perubahan & UX]</strong> Penguji bercerita: <em>'Aplikasi pemantauan pintu air sudah selesai dibangun, tetapi petugas pengamat pengairan senior di daerah enggan memakainya dan kembali memakai buku catatan kertas karena form-nya terlalu panjang serta tombolnya kecil di HP.'</em> Bagaimana Anda mengatasi masalah adopsi ini?",
+    "opsi": {
+      "A": "Mengusulkan surat sanksi pemotongan tunjangan bagi petugas senior yang masih menulis di buku catatan",
+      "B": "Mengganti bahasa seluruh antarmuka aplikasi menjadi bahasa Inggris penuh agar tampak modern",
+      "C": "Menghentikan dukungan perangkat lunak secara sepihak dan menyatakan petugas lapangan tidak mau berkembang",
+      "D": "Turun langsung melakukan observasi lapangan (User-Centered Design / Usability Testing) untuk menyederhanakan alur input (misal auto-isi lokasi GPS, pilihan kondisi berikon besar, mode offline dan kirim sekali tekan), membuat panduan visual ringkas berbahasa sederhana, serta mendampingi secara persuasif bersama koordinator wilayah dalam masa transisi paralel",
+      "E": "Meminta kepala balai membelikan monitor desktop layar besar ke tiap rumah petugas pintu air"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Kegagalan sistem informasi instansi daerah sering bukan karena server error, melainkan karena <strong>ketidakcocokan antarmuka dengan kondisi pengguna lapangan</strong> (<em>usability & adoption gap</em>). Pranata Komputer harus berempati secara profesional: menyederhanakan UX di perangkat mobile (tap target lega, kurangi ketikan manual lewat default/autocomplete/GPS, offline-ready), memandu lewat pendampingan humanis, bukan sekadar memaksakan aturan hukum tanpa memperbaiki desain produk.",
+    "analisis_opsi": {
+      "A": "Ancaman sanksi tanpa memperbaiki kerumitan form aplikasi justru melahirkan entri asal-asalan (data palsu).",
+      "B": "Bahasa Inggris memperbesar hambatan bahasa bagi petugas lapangan di pedesaan.",
+      "C": "Menyerah dan menyalahkan pengguna berarti gagal dalam peran pengelolaan layanan TI.",
+      "D": "Tepat! Evaluasi usability lapangan + simplifikasi UX mobile + pendampingan humanis menyelesaikan akar keengganan user.",
+      "E": "Monitor desktop tidak praktis dibawa menyusuri saluran irigasi di area persawahan."
+    },
+    "tips": "User menolak pakai aplikasi baru -> Jangan salahkan user! Lakukan Usability Audit di lapangan, pangkas langkah input yang berbelit, buat UI mobile ramah sentuh, lalu lakukan pendampingan.",
+    "sumber_nama": "Human-Centered Design in GovTech & Manajemen Perubahan SPBE",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-124"
+  },
+  {
+    "id": 365,
+    "no": 365,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Arsitektur Multi-Wilayah Kerja BPLIP Kelas I",
+    "soal": "<strong>[Skenario Wawancara Arsitektur Sektoral BPLIP]</strong> BPLIP Kelas I Bandung menangani pengelolaan lahan dan irigasi pertanian pada wilayah kerja yang mencakup beragam tipologi lahan (sawah irigasi permukaan teknis, tadah hujan, dataran tinggi/lereng, hingga rawa/pasang surut) lintas provinsi/kabupaten. Jika Anda merancang platform basis data pengawasan lahan & irigasi balai, prinsip desain apa yang Anda paparkan?",
+    "opsi": {
+      "A": "Membuat satu instalasi server dan database terpisah secara fisik untuk setiap kecamatan di Indonesia sehingga ada ribuan database independen",
+      "B": "Merancang skema inti terstandar nasional (kode wilayah Kemendagri/BPS & ID Daerah Irigasi) dilengkapi metadata atribut tipologi lahan yang dapat dikonfigurasi sehingga parameter spesifik tiap jenis lahan diakomodasi tanpa menduplikasi kode aplikasi, disertai kontrol akses berbasis cakupan wilayah kerja",
+      "C": "Mewajibkan seluruh lahan tadah hujan dan rawa mengisi kolom 'Nomor Pintu Bendung Teknis' yang sejatinya tidak ada di lokasi tersebut",
+      "D": "Menyimpan gambar foto kondisi lahan secara langsung dalam bentuk teks base64 di dalam satu file JSON statis di browser",
+      "E": "Membatasi aplikasi hanya dapat menyimpan data lahan di wilayah Kota Bandung saja"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam arsitektur perangkat lunak untuk UPT berwilayah kerja luas dengan karakteristik agroekologi beragam (BPLIP Kelas I), pendekatan <strong>Core Standardized Schema + Extensible Tipology Attributes + Role/Wilayah Scoping</strong> menghindari duplikasi kode per wilayah sekaligus tetap lentur mengikuti karakteristik lahan yang berbeda.",
+    "analisis_opsi": {
+      "A": "Ribuan database terpisah per kecamatan mustahil dipelihara oleh tim TI balai dan menyulitkan agregasi laporan.",
+      "B": "Tepat! Skema inti terstandar + ekstensi atribut per tipologi lahan + scoping akses per wilayah kerja.",
+      "C": "Memaksa input kolom yang tidak relevan membuat petugas memasukkan data fiktif agar form lolos validasi.",
+      "D": "Menyimpan seluruh file gambar dalam JSON statis di browser akan membuat aplikasi crash karena kehabisan memori.",
+      "E": "BPLIP Kelas I Bandung memiliki cakupan wilayah kerja lintas kabupaten/provinsi, bukan hanya Kota Bandung."
+    },
+    "tips": "Arsitektur lintas wilayah kerja UPT: Gunakan kode referensi nasional baku + atribut dinamis sesuai tipologi lahan + otorisasi akses berbasis cakupan wilayah.",
+    "sumber_nama": "Arsitektur Sistem Informasi UPT & Tipologi Lahan Pertanian",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-125"
+  },
+  {
+    "id": 366,
+    "no": 366,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Tanggap Insiden Keamanan Siber (CSIRT/BSSN)",
+    "soal": "<strong>[Skenario Wawancara Keamanan Siber SPBE]</strong> Menjelang peluncuran rekap penerima bantuan optimalisasi lahan, portal web informasi publik balai tiba-tiba berubah tampilannya akibat <em>web defacement</em> (judi online/tautan asing). Saat ditanya penguji mengenai urutan langkah tanggap insiden (<em>Incident Response</em>), jawaban paling tepat adalah...",
+    "opsi": {
+      "A": "Langsung menghapus seluruh mesin virtual server dan memformat harddisk tanpa menyimpan bukti log apa pun supaya cepat bersih",
+      "B": "Membiarkannya tayang sampai jam kerja selesai sambil menunggu pesan dari peretas",
+      "C": "Membayar uang tebusan lewat anggaran rutin kantor kepada pelaku peretasan",
+      "D": "Menjalankan siklus tanggap insiden NIST/BSSN: mengisolasi/mengalihkan situs ke mode pemeliharaan (containment), mengamankan salinan artefak & log forensik tanpa merusak bukti, menambal celah akar penyebab lalu memulihkan dari backup bersih terverifikasi + rotasi seluruh kredensial/kunci API, serta melapor ke Pusdatin / Kementan-CSIRT (koordinasi BSSN)",
+      "E": "Hanya mengganti file `index.html` tanpa mengganti kata sandi SSH/database dan tanpa memeriksa adanya web shell tersembunyi"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Penanganan insiden siber instansi pemerintah merujuk siklus <strong>Preparation &rarr; Detection &amp; Analysis &rarr; Containment, Eradication &amp; Recovery &rarr; Post-Incident &amp; Pelaporan CSIRT</strong>. Hanya menimpa <code>index.html</code> meninggalkan <em>backdoor / web shell</em> pelaku di direktori unggahan, sedangkan memformat server tanpa menjaga log menghilangkan jejak forensik akar serangan. Koordinasi ke CSIRT Kementan (Pusdatin) dan BSSN wajib dilakukan pada insiden keamanan informasi pemerintah.",
+    "analisis_opsi": {
+      "A": "Menghapus server & log menghilangkan bukti forensik cara masuk penyerang sehingga celah yang sama akan ditembus ulang.",
+      "B": "Membiarkan situs instansi menampilkan konten judi online/malware merusak reputasi negara dan membahayakan masyarakat.",
+      "C": "Pembayaran tebusan dilarang, tidak menjamin pemulihan, dan menyalahi keuangan negara.",
+      "D": "Tepat! Isolasi (containment) -> preservasi log forensik -> pembersihan menyeluruh (rotasi kredensial & patching) -> restore backup bersih -> lapor CSIRT Kementan/BSSN.",
+      "E": "Web shell dan kredensial yang bocor akan langsung dimanfaatkan pelaku untuk melakukan defacement ulang dalam hitungan menit."
+    },
+    "tips": "Urutan Incident Response Instansi (CSIRT): Containment (isolasi/maintenance mode) -> Preservasi Log -> Eradication (cari backdoor + patch + rotasi kunci) -> Restore backup bersih -> Lapor Pusdatin/CSIRT.",
+    "sumber_nama": "Peraturan BSSN tentang Penanggulangan Insiden Siber & SPBE Kementan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-126"
+  },
+  {
+    "id": 367,
+    "no": 367,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Efisiensi Aplikasi SPBE vs Bangun Baru",
+    "soal": "<strong>[Skenario Wawancara Tata Kelola SPBE]</strong> Pimpinan di balai mengusulkan pembuatan aplikasi seluler presensi baru dan sistem persuratan khusus internal dengan anggaran pengembangan baru karena merasa sistem kementerian kurang sesuai selera warna antarmuka balai. Sebagai Pranata Komputer Ahli Pertama, saran strategis apa yang Anda sampaikan?",
+    "opsi": {
+      "A": "Memberikan pertimbangan berbasis regulasi arsitektur SPBE & efisiensi APBN (Perpres 95/2018 dan kebijakan moratorium duplikasi aplikasi): fungsi umum seperti persuratan (SRIKANDI) dan presensi wajib memakai Aplikasi Umum nasional/Kementan tanpa membangun ulang hanya demi estetika; inovasi dan anggaran TI balai dialokasikan untuk modul layanan teknis unik balai (pemantauan lahan & irigasi) yang terintegrasi API ke sistem pusat",
+      "B": "Mendukung penuh pembuatan aplikasi presensi baru agar anggaran proyek TI di balai terserap 100% setiap tahun",
+      "C": "Menyetujui asal nama aplikasinya menggunakan bahasa daerah agar tidak terlihat sama dengan aplikasi kementerian",
+      "D": "Mengusulkan pengadaan dua tim pengembang berbeda untuk membuat dua aplikasi persuratan paralel supaya ada cadangan",
+      "E": "Meminta pegawai menulis presensi di grup obrolan publik setiap pagi karena sistem presensi kementerian dianggap terlalu formal"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pemerintah menetapkan kebijakan ketat <strong>pencegahan duplikasi aplikasi dan pemborosan anggaran TIK</strong> dalam Arsitektur SPBE Nasional. Prakom berperan menjadi penasihat teknis yang mengarahkan pemanfaatan <strong>Aplikasi Umum</strong> (SRIKANDI, SIMPEG/presensi Kementan) untuk fungsi generik, serta menaruh energi dan anggaran hanya pada kebutuhan spesifik bisnis balai (aplikasi khusus terregistrasi & interoperabel).",
+    "analisis_opsi": {
+      "A": "Tepat! Menjaga kepatuhan SPBE, menghemat anggaran negara, dan memfokuskan inovasi pada tusi inti teknis lahan/irigasi.",
+      "B": "Menciptakan aplikasi duplikat semata demi serapan anggaran menyalahi efisiensi belanja negara dan audit SPBE.",
+      "C": "Mengganti nama tidak menghapus pelanggaran duplikasi fungsi pada arsitektur SPBE.",
+      "D": "Membangun dua aplikasi paralel untuk fungsi yang sama memperparah fragmentasi data dan pemborosan.",
+      "E": "Presensi ASN terikat bukti elektronik sistem kepegawaian resmi."
+    },
+    "tips": "Prinsip konsultasi SPBE Prakom: Jangan bangun ulang aplikasi fungsi generik (surat, absensi, keuangan)! Fokuskan pengembangan khusus hanya pada urusan teknis spesifik balai.",
+    "sumber_nama": "Perpres No. 95/2018 (SPBE) & Kebijakan Integrasi Layanan Digital Nasional",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-127"
+  },
+  {
+    "id": 368,
+    "no": 368,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Refactoring Skrip ETL Warisan & Dokumentasi",
+    "soal": "<strong>[Skenario Wawancara Reproducibility & Knowledge Continuity]</strong> Anda ditugaskan merawat skrip Python ETL mingguan untuk menarik dan menggabungkan data penyaluran alsintan/irigasi yang dibuat oleh pegawai lama (sudah mutasi). Skrip tersebut sepanjang 1.500 baris dalam satu file tanpa dokumentasi, menggunakan kredensial hardcoded, dan sering mati diam-diam tanpa pesan error jelas. Apa rencana perbaikan bertahap Anda?",
+    "opsi": {
+      "A": "Menghapus skrip tersebut langsung di hari pertama tanpa membuat penggantinya terlebih dahulu",
+      "B": "Membiarkannya berjalan apa adanya dan cukup me-restart manual setiap kali pimpinan komplain datanya tidak terbarui",
+      "C": "Menyalin skrip tersebut ke komputer pribadi lalu mengganti nama variabel menjadi inisial pribadi agar orang lain tidak bisa mengubahnya",
+      "D": "Menulis ulang dari nol dalam bahasa pemrograman baru yang tidak dikuasai satu pun staf lain tanpa dokumentasi juga",
+      "E": "Memastikan jalur produksi tetap berjalan aman sambil menyusun baseline di Git, mengekstrak kredensial ke environment variable/secret manager, memecah fungsi monolitik menjadi modul teruji (ingest, validasi skema, transform, load idempoten) lengkap dengan structured logging & alert kegagalan serta buku petunjuk operasi (runbook) untuk keberlanjutan organisasi"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "ASN fungsional harus memastikan <strong>keberlanjutan layanan organisasi</strong> (bukan ketergantungan pada satu individu / <em>single point of knowledge</em>). Strategi refactoring profesional: amankan kondisi saat ini lewat version control (Git), bersihkan bahaya keamanan (hardcoded credentials &rarr; env/secrets), tambahkan observabilitas (structured logging &amp; failure alert), uji kesamaan output (parity testing) sebelum memotong jalur lama, lalu dokumentasikan runbook operasional.",
+    "analisis_opsi": {
+      "A": "Menghapus proses aktif sebelum penggantinya siap akan menghentikan pelaporan rutin balai.",
+      "B": "Membiarkan silent failure dan kredensial hardcoded membahayakan keamanan serta akuntabilitas data.",
+      "C": "Menyamarkan kode justru menciptakan ketergantungan tidak sehat dan melanggar etika kepemilikan aset perangkat lunak instansi.",
+      "D": "Menulis ulang tanpa dokumentasi di teknologi asing justru mengulangi masalah yang sama di masa depan.",
+      "E": "Tepat! Pendekatan bertahap berbasis Git, pembersihan secret, modularisasi + pengujian parity, alerting, dan runbook."
+    },
+    "tips": "Merawat legacy code instansi = Simpan di Git -> Keluarkan hardcoded secret -> Tambah logging/alert -> Pecah bertahap dengan uji output sama (parity check) -> Tulis runbook.",
+    "sumber_nama": "Software Maintainability & Good Governance TI Instansi",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-128"
+  },
+  {
+    "id": 369,
+    "no": 369,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Live Troubleshooting Performance Database",
+    "soal": "<strong>[Skenario Wawancara Live Debugging]</strong> Penguji melemparkan kasus mendadak: <em>'Setiap pukul 08.00 pagi saat semua admin kabupaten login bersamaan ke sistem monitoring BPLIP, CPU database PostgreSQL melonjak 100% dan web hang selama 15 menit. Jelaskan alur investigasi logis Anda dari gejala hingga solusi!'</em>",
+    "opsi": {
+      "A": "Langsung mengusulkan pembelian server baru senilai miliaran rupiah di menit pertama sebelum melihat satu baris log pun",
+      "B": "Mengamati aktivitas kueri aktif saat jam puncak lewat `pg_stat_activity` dan `pg_stat_statements` untuk menemukan kueri berbiaya tinggi / lock contention, memeriksa rencana eksekusi (`EXPLAIN ANALYZE`) apakah terjadi Sequential Scan atau masalah N+1 query saat login, serta mengecek lonjakan koneksi; lalu menerapkan solusi terukur seperti composite index, perbaikan N+1, caching/materialized view dashboard pagi, serta connection pooling (PgBouncer)",
+      "C": "Melarang seluruh admin kabupaten login sebelum pukul 11.00 siang sebagai solusi permanen",
+      "D": "Menghapus seluruh data riwayat tahun lalu setiap pagi agar isi tabel tetap sedikit",
+      "E": "Mengganti jam server menjadi pukul 03.00 pagi secara permanen agar tidak pernah terjadi pukul 08.00"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Penguji menilai cara berpikir <strong>root-cause diagnosis berbasis data metrik</strong> (bukan menebak atau sekadar upgrade hardware). Di PostgreSQL, alat bedah utama meliputi <code>pg_stat_activity</code> (melihat sesi aktif, lock/wait event real-time) dan <code>pg_stat_statements</code> (melihat top query penyerap waktu CPU), dilanjutkan <code>EXPLAIN (ANALYZE, BUFFERS)</code>. Lonjakan serentak di jam login pagi umumnya dipicu oleh kueri dashboard agregat berat tanpa indeks/materialized view, efek N+1 ORM, atau tidak adanya connection pooler.",
+    "analisis_opsi": {
+      "A": "Upgrade hardware tanpa memperbaiki kueri mahal / Seq Scan tidak menyelesaikan bottleneck dan memboroskan anggaran.",
+      "B": "Tepat! Diagnosis berbasis observabilitas (`pg_stat_*` + `EXPLAIN ANALYZE`) diikuti solusi presisi (index, cache/MV, pooling).",
+      "C": "Membatasi jam kerja operasional admin daerah mengganggu produktivitas layanan kementerian.",
+      "D": "Menghapus arsip riwayat merusak kebutuhan analisis tren multi-tahun.",
+      "E": "Mengubah jam sistem akan merusak seluruh jadwal sinkronisasi, sertifikat TLS, dan integritas log waktu."
+    },
+    "tips": "Urutan investigasi bottleneck PostgreSQL: `pg_stat_activity` (apa yang sedang macet/blocking) -> `pg_stat_statements` (kueri mana yang termahal) -> `EXPLAIN (ANALYZE, BUFFERS)` -> Index / MV / Connection Pooling.",
+    "sumber_nama": "PostgreSQL Observability & Performance Diagnostics",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-129"
+  },
+  {
+    "id": 370,
+    "no": 370,
+    "kategori": "SKB",
+    "subkategori": "SKB Wawancara Kementan - Smart Irrigation & Keberlanjutan Sistem",
+    "soal": "<strong>[Skenario Wawancara Visi Inovasi Pertanian]</strong> Di akhir sesi, penguji meminta gagasan Anda mengenai pemanfaatan teknologi <em>Smart Farming / IoT sensor irigasi &amp; citra drone</em> di BPLIP Kelas I agar implementasinya benar-benar bermanfaat mendukung swasembada pangan dan tidak menjadi 'proyek TI mangkrak'. Jawaban paling matang adalah...",
+    "opsi": {
+      "A": "Memasang ribuan sensor IoT mahal sekaligus di seluruh Indonesia tanpa uji coba, tanpa rencana pasokan daya/perawatan lapangan, dan tanpa SDM operator",
+      "B": "Menulis aplikasi dashboard dengan grafik futuristik menggunakan data simulasi acak karena sensor fisik sulit dirawat",
+      "C": "Memulai dari pilot project terbatas pada Daerah Irigasi prioritas dengan standar komunikasi data terbuka (MQTT/HTTPS ke database terpadu), mendesain perangkat agar hemat daya (solar/LoRaWAN untuk area blank spot) serta tahan cuaca lahan sawah, menyiapkan SOP pemeliharaan & kalibrasi berkala bersama penyuluh/petugas pengairan, serta mengaitkan telemetri langsung ke aksi operasional (peringatan dini kekeringan atau jadwal pintu air)",
+      "D": "Memilih teknologi AI blockchain tercanggih yang tidak terhubung dengan kebutuhan pengaturan debit irigasi petani",
+      "E": "Menyerahkan seluruh pemeliharaan sensor lapangan kepada masyarakat desa tanpa pelatihan, anggaran suku cadang, ataupun dukungan teknis balai"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Banyak proyek TI/IoT sektor publik gagal karena mengejar kata kunci tren tanpa memikirkan <strong>keberlanjutan (sustainability), konektivitas pedesaan, perawatan fisik, dan nilai aksi operasional</strong>. Jawaban level Ahli Pertama menunjukkan kepekaan kondisi lapang pertanian: dimulai dari uji petik terukur, arsitektur terbuka (tidak terkunci vendor), desain tahan cuaca &amp; hemat daya, kejelasan SOP kalibrasi/perawatan, dan integrasi data sensor ke keputusan irigasi yang konkret.",
+    "analisis_opsi": {
+      "A": "Pengadaan masif tanpa studi kelayakan, daya, dan perawatan adalah penyebab klasik aset pemerintah mangkrak.",
+      "B": "Data simulasi tanpa fakta lapangan tidak memberi nilai guna bagi pengelolaan irigasi.",
+      "C": "Tepat! Pendekatan bertahap (pilot -> skala), standar terbuka, ramah kondisi lapang, siap perawatan, dan berorientasi keputusan nyata petani/balai.",
+      "D": "Teknologi dipilih berdasar kecocokan masalah (fit-for-purpose), bukan sekadar mengejar buzzword.",
+      "E": "Melepas tanggung jawab teknis balai membuat perangkat cepat rusak akibat ketiadaan suku cadang dan keahlian kalibrasi."
+    },
+    "tips": "Menjawab visi inovasi Smart Farming/IoT di Kementan: Tekankan 4 pilar -> Fit-for-purpose (tahan lapangan/blank spot) + Standar terbuka + Rencana maintenance jelas + Output aksi nyata bagi irigasi/petani.",
+    "sumber_nama": "Visi Modernisasi Irigasi Pertanian & Smart Farming Ditjen LIP Kementan",
+    "sumber_url": "https://www.pertanian.go.id",
+    "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
+    "sumber_no_soal": "SKB-130"
   }
 ];
