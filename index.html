@@ -29,9 +29,9 @@
   <meta name="FacebookBot" content="noindex, nofollow">
   <meta name="tdm-reservation" content="1">
   <meta name="pinterest" content="nopin">
-  <title>CAT Assessment System - SKD CASN</title>
-  <meta name="description" content="Sistem Simulasi CAT Terpadu - Seleksi Kompetensi Dasar (SKD) CASN CPNS & PPPK dengan Mode Simulasi Ujian Terkunci, Mode Belajar Mandiri, dan Riwayat Evaluasi Sesi.">
-  <link rel="stylesheet" href="css/style.css?v=20261207a">
+  <title>CAT Assessment System - SKD &amp; SKB Pranata Komputer Kementan 2026</title>
+  <meta name="description" content="Sistem Simulasi CAT Terpadu SKD (240 soal) & SKB Pranata Komputer Ahli Pertama Kementerian Pertanian / BPLIP Kelas I Bandung (130 soal) sesuai KepmenPAN-RB No. 674/2026, Permentan No. 01/2026 & Surat Kepala BKN No. 9002/2026.">
+  <link rel="stylesheet" href="css/style.css?v=20261228a">
   <style>
     /* Critical Auth Gate CSS (mencegah konten bocor / cache lama) */
     body.auth-locked { overflow: hidden !important; }
@@ -215,6 +215,11 @@
             <span>Direktorat Jenderal Lahan dan Irigasi Pertanian</span>
             <span class="trail-sep">&rsaquo;</span>
             <span><strong>Balai Pengelolaan Lahan dan Irigasi Pertanian Kelas I Bandung</strong></span>
+          </div>
+          <div class="formasi-extra-pills">
+            <span class="formasi-meta-pill">Alokasi Unit: <strong>2 Orang</strong> (D4/S1)</span>
+            <span class="formasi-meta-pill">Target Lolos SKB (3&times;): <strong>Maks. 6 Besar SKD</strong></span>
+            <span class="formasi-meta-pill">Rasio Nasional (19 Des): <strong>1 : 22,9</strong> (1.168 / 51 Formasi)</span>
           </div>
         </div>
       </section>
@@ -476,7 +481,7 @@
               </div>
               <div class="integrasi-input-item">
                 <label for="calc-skb-cat-weight">Bobot SKB CAT di Instansi (%)</label>
-                <input type="number" id="calc-skb-cat-weight" min="50" max="100" value="100" title="100% jika murni CAT BKN; misal 75% jika instansi menggelar praktik/wawancara 25%">
+                <input type="number" id="calc-skb-cat-weight" min="50" max="100" value="100" title="100% jika murni CAT BKN; PermenPAN-RB 18/2026 mengizinkan tes tambahan maks. 50% (CAT min. 50%, wawancara maks. 10%) di Instansi Pusat">
               </div>
               <div class="integrasi-input-item">
                 <label for="calc-skb-extra">Skor Tambahan Non-CAT (0–100)</label>
@@ -500,6 +505,123 @@
                 <strong class="final-score-val" id="calc-out-final">77.82</strong>
               </div>
             </div>
+            <div class="integrasi-note">
+              <strong>Catatan Regulasi (PermenPAN-RB 18/2026):</strong> Instansi Pusat dapat menambah tes non-CAT maks. 50% (wawancara maks. 10%). Per 28 Des 2026, <strong>Pengumuman B-3728 Kementan</strong> belum merinci SKB non-CAT khusus Pranata Komputer (biarkan 100% jika simulasi full CAT BKN).
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION RESMI: JADWAL, STATISTIK & UPDATE TES CPNS KEMENTAN 2026 -->
+      <section class="landing-kementan-section" id="landing-kementan-section">
+        <div class="kementan-header-row">
+          <div>
+            <span class="portal-card-badge" style="background: #dbeafe; color: #1e40af;">RESMI &bull; SURAT BKN 9002/2026 &amp; CASN.PERTANIAN.GO.ID</span>
+            <h2 class="kementan-title">Jadwal Resmi, Statistik Pelamar &amp; Update Tes CASN 2026</h2>
+            <p class="kementan-sub">
+              Berdasarkan <strong>KepmenPAN-RB No. 656/2026</strong>, <strong>Pengumuman B-3728/KP.110/A2/11/2026</strong> (28 Nov 2026), <strong>Permentan No. 01/2026</strong> (21 Jan 2026), dan perpanjangan pendaftaran <strong>Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026</strong> (21 Des 2026, Kementan no. 21/23 instansi). Status dihitung otomatis per <strong id="kementan-as-of-date">-</strong>.
+            </p>
+          </div>
+          <div class="kementan-official-links">
+            <a class="kementan-ext-link" href="https://casn.pertanian.go.id/2026" target="_blank" rel="noopener noreferrer">Portal CASN Kementan &nearr;</a>
+            <a class="kementan-ext-link" href="https://sscasn.bkn.go.id" target="_blank" rel="noopener noreferrer">SSCASN BKN &nearr;</a>
+            <a class="kementan-ext-link" href="https://cat.bkn.go.id/simulasi" target="_blank" rel="noopener noreferrer">Simulasi CAT BKN &nearr;</a>
+          </div>
+        </div>
+
+        <!-- Live Active Stage & Countdowns -->
+        <div class="kementan-countdown-strip">
+          <div class="kementan-active-box">
+            <span class="kementan-active-lbl">Tahap Berjalan Saat Ini</span>
+            <span class="kementan-active-val" id="kementan-active-stage">Seleksi Administrasi</span>
+            <span class="kementan-active-dates" id="kementan-active-dates">27 Nov 2026 – 4 Jan 2027</span>
+          </div>
+          <div class="kementan-cd-card">
+            <span class="kementan-cd-lbl">Pengumuman Administrasi</span>
+            <span class="kementan-cd-val" id="cd-admin-val">-</span>
+            <span class="kementan-cd-date">5 – 8 Jan 2027</span>
+          </div>
+          <div class="kementan-cd-card">
+            <span class="kementan-cd-lbl">Pelaksanaan SKD CAT BKN</span>
+            <span class="kementan-cd-val" id="cd-skd-val">-</span>
+            <span class="kementan-cd-date">2 – 21 Feb 2027</span>
+          </div>
+          <div class="kementan-cd-card">
+            <span class="kementan-cd-lbl">Pelaksanaan SKB CAT BKN</span>
+            <span class="kementan-cd-val" id="cd-skb-val">-</span>
+            <span class="kementan-cd-date">30 Mar – 6 Apr 2027</span>
+          </div>
+        </div>
+
+        <!-- Verified KPI Cards -->
+        <div class="kementan-kpi-grid">
+          <div class="kementan-kpi-card">
+            <span class="kementan-kpi-lbl">Formasi BPLIP Kelas I Bandung</span>
+            <strong class="kementan-kpi-val">2 Orang (Umum)</strong>
+            <span class="kementan-kpi-note">D4/S1 Informatika/Ilkom/SI/TK/TI &bull; Unit #42</span>
+          </div>
+          <div class="kementan-kpi-card">
+            <span class="kementan-kpi-lbl">Kuota Lolos SKB (3&times; Formasi)</span>
+            <strong class="kementan-kpi-val">Maks. 6 Besar SKD</strong>
+            <span class="kementan-kpi-note">Sesuai Bab VIII.6 Pengumuman B-3728</span>
+          </div>
+          <div class="kementan-kpi-card highlight">
+            <span class="kementan-kpi-lbl">Statistik Prakom Ahli Pertama*</span>
+            <strong class="kementan-kpi-val">1.168 / 51 (1:22,9)</strong>
+            <span class="kementan-kpi-note">*Snapshot 19 Des 2026 (belum termasuk 20–27 Des)</span>
+          </div>
+          <div class="kementan-kpi-card">
+            <span class="kementan-kpi-lbl">Status SKB Non-CAT Kementan</span>
+            <strong class="kementan-kpi-val">Belum Diumumkan</strong>
+            <span class="kementan-kpi-note">Slot nasional BKN: 3–12 Apr 2027</span>
+          </div>
+        </div>
+
+        <!-- Schedule Table (6 milestones default, expandable to all 27 stages) -->
+        <div class="kementan-schedule-wrap">
+          <div class="kementan-schedule-bar">
+            <strong>Tahapan Resmi CPNS 2026 (Lampiran Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026)</strong>
+            <button type="button" class="btn-schedule-toggle" id="btn-toggle-full-schedule" aria-expanded="false">
+              Lihat Semua 27 Tahapan
+            </button>
+          </div>
+          <div class="kementan-table-scroll">
+            <table class="kementan-schedule-table">
+              <thead>
+                <tr>
+                  <th style="width: 48px;">No</th>
+                  <th>Kegiatan</th>
+                  <th style="width: 215px;">Jadwal Resmi</th>
+                  <th style="width: 120px;">Status</th>
+                </tr>
+              </thead>
+              <tbody id="kementan-schedule-tbody">
+                <!-- Populated dynamically by js/app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Official Job Description & CAT BKN 2026 Exam Updates -->
+        <div class="kementan-info-grid">
+          <div class="kementan-info-card">
+            <h3>Deskripsi Jabatan Resmi &amp; Helpdesk Kementan</h3>
+            <p>
+              <strong>Pranata Komputer Ahli Pertama (BPLIP Kelas I Bandung):</strong> Menganalisis kebutuhan sistem informasi dan menyusun rancangan solusi teknologi informasi sesuai proses bisnis unit kerja. Mengembangkan, menguji, dan memelihara aplikasi, basis data, serta integrasi sistem informasi. Melaksanakan analisis kebutuhan keamanan, kualitas data, dan kinerja sistem serta menangani permasalahan teknis. Menyusun dokumentasi pengembangan, panduan pengguna, dan laporan pengelolaan sistem informasi.
+            </p>
+            <div class="kementan-helpdesk-line">
+              <strong>Helpdesk Resmi:</strong> <code>casn@pertanian.go.id</code> &bull; <code>082123443490</code> (Senin–Jumat, 08.00–16.00 WIB) &bull; IG <code>@casn_pertanian</code> &bull; TikTok <code>@casnpertanian</code>
+            </div>
+          </div>
+
+          <div class="kementan-info-card">
+            <h3>Update Teknis Tes CAT BKN &amp; Afirmasi 2026</h3>
+            <ul>
+              <li><strong>Face Recognition &amp; Liveness Detection:</strong> Diaktifkan saat pendaftaran SSCASN dan kembali dipindai di bilik ujian sebelum login CAT BKN (anti-joki).</li>
+              <li><strong>Transparansi Live Score:</strong> Nilai SKD/SKB tampil real-time di layar sesaat setelah ujian selesai. Gunakan <code>cat.bkn.go.id/simulasi</code> untuk adaptasi antarmuka resmi.</li>
+              <li><strong>Afirmasi KDKMP / KNMP (+10% SKB):</strong> Sesuai KepmenPAN-RB 674/2026, eks peserta seleksi SDM KDKMP/KNMP dengan <strong>TPK &ge; 120</strong> mendapat tambahan 10% dari nilai maks. SKB (+50 untuk 100 soal, total tetap dibatasi maks. 500).</li>
+              <li><strong>Pembanding Rasio IT Kementan (19 Des 2026):</strong> Prakom Terampil <code>81/14 (1:5,8)</code>, Penata Kelola STI <code>619/32 (1:19,3)</code>, Pengolah Data &amp; Info <code>4.118/215 (1:19,2)</code>.</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -1957,13 +2079,14 @@
         </div>
 
         <div class="kisi-section-card" style="border-color: #ddd6fe; background: #faf5ff;">
-          <div class="kisi-section-title" style="color: #5b21b6;">E. SKB Pranata Komputer Ahli Pertama (PermenPAN-RB 32/2020) &amp; Integrasi Nilai (40% + 60%)</div>
+          <div class="kisi-section-title" style="color: #5b21b6;">E. SKB Pranata Komputer Ahli Pertama (PermenPAN-RB 32/2020 &amp; Permentan 01/2026) &amp; Integrasi (40% + 60%)</div>
           <ul class="kisi-list">
-            <li><strong>Formasi Penempatan:</strong> Pranata Komputer Ahli Pertama (Umum) &bull; Kementerian Pertanian &bull; Ditjen Lahan dan Irigasi Pertanian &bull; Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) Kelas I Bandung &bull; Lokasi Ujian BKN Bandung.</li>
-            <li><strong>Format &amp; Durasi SKB CAT BKN:</strong> 100 butir soal pilihan ganda, waktu <strong>90 menit</strong> (120 menit disabilitas sensorik netra), skala nilai 0–500 (konversi 0–100).</li>
+            <li><strong>Dasar Hukum Formasi &amp; Jadwal:</strong> KepmenPAN-RB No. <strong>656/2026</strong> (Penetapan Kebutuhan Kementan), Pengumuman <strong>B-3728/KP.110/A2/11/2026</strong> (28 Nov 2026), Permentan No. <strong>01 Tahun 2026</strong> (21 Jan 2026 — OTK UPT Ditjen LIP / BPLIP Kelas I &amp; II), dan Surat Kepala BKN No. <strong>9002/B-KS.04.01/SD/K/2026</strong> (21 Des 2026 — Pendaftaran s.d. 27 Des 2026, SKD 2–21 Feb 2027, SKB CAT 30 Mar–6 Apr 2027).</li>
+            <li><strong>Formasi Penempatan:</strong> Pranata Komputer Ahli Pertama (Umum, <strong>2 orang</strong>, kuota SKB 3&times; = maks. <strong>6 besar SKD</strong>) &bull; Kementerian Pertanian &bull; Ditjen Lahan dan Irigasi Pertanian &bull; BPLIP Kelas I Bandung (Unit #42) &bull; Lokasi Ujian BKN Bandung. Statistik nasional per 19 Des 2026: <strong>1.168 submit / 51 formasi (1:22,9)</strong>.</li>
+            <li><strong>Format, Durasi &amp; Afirmasi SKB CAT BKN:</strong> 100 butir soal (tidak dominan hitungan), waktu <strong>90 menit</strong> (120 menit disabilitas sensorik netra), skala 0–500 (konversi 0–100). Peserta seleksi SDM KDKMP/KNMP dengan <strong>TPK &ge; 120</strong> mendapat tambahan 10% dari nilai maks. SKB (+50, batas maks. 500).</li>
+            <li><strong>Update CAT BKN 2026 &amp; Status Non-CAT:</strong> Ujian memakai verifikasi <strong>Face Recognition &amp; Liveness</strong> serta <strong>Live Score</strong> real-time. Untuk Instansi Pusat, PermenPAN-RB 18/2026 membolehkan tes tambahan maks. 50% (wawancara maks. 10%), namun per 28 Des 2026 Kementan <strong>belum merinci</strong> ada/tidaknya SKB non-CAT khusus Pranata Komputer (slot nasional: 3–12 Apr 2027).</li>
             <li><strong>6 Klaster Materi Pokok SKB Prakom Ahli Pertama:</strong> (1) IT Enterprise (SPBE Perpres 95/2018 &amp; 132/2022, TOGAF, COBIT 2019); (2) Manajemen Layanan TI (ITIL 4, Incident vs Problem, SLA/OLA/UC, CMDB); (3) Pengelolaan Data (Normalisasi 1NF–BCNF, SQL, ACID, Star Schema, Satu Data Perpres 39/2019, Geospasial CRS/PostGIS); (4) Manajemen Risiko &amp; Keamanan (ISO 27001, UU PDP 27/2022, OWASP Top 10, DRP RTO/RPO); (5) Infrastruktur TI (Subnetting IPv4/IPv6, VLAN, DMZ, Linux, RAID, Docker/K8s, Cloud); (6) Sistem Informasi &amp; Multimedia (SDLC, Agile/Scrum, UML, REST API, Struktur Data, SVG/WebP).</li>
-            <li><strong>Konteks Teknis BPLIP Kelas I Bandung:</strong> Digitalisasi pengelolaan &amp; pengembangan lahan serta irigasi tersier, data geospasial jaringan irigasi, SID (Survei Investigasi Desain), konservasi sumber air, aplikasi survei offline-first, dan monev BI Kementan.</li>
-            <li><strong>Praktik Kerja &amp; Wawancara Khusus Kementan (Tambahan 30 Soal):</strong> Skenario praktis SQL/PostgreSQL lanjutan (CTE, Window Functions, Index/EXPLAIN ANALYZE, UPSERT, PostGIS, JSONB), keamanan backend/API (Parameterized Query, IDOR, Backoff), serta simulasi wawancara user BPLIP Kelas I Bandung (tekanan deadline, UU PDP, rekonsiliasi Satu Data, manajemen krisis, dan Smart Farming berkelanjutan).</li>
+            <li><strong>Konteks Teknis BPLIP Kelas I Bandung &amp; Modul Praktik/Wawancara (30 Soal):</strong> Digitalisasi pengelolaan lahan &amp; irigasi tersier, SQL/PostgreSQL lanjutan (CTE, Window Functions, Index/EXPLAIN, UPSERT, PostGIS, JSONB), keamanan API (Parameterized Query, IDOR, Backoff), serta studi kasus wawancara user BPLIP (deadline, UU PDP, Satu Data, CSIRT, Smart Farming).</li>
             <li><strong>Rumus Integrasi Nilai Akhir (PermenPAN-RB 18/2026 &amp; KepmenPAN-RB 674/2026):</strong> Nilai Akhir = <strong>40% &times; (Skor SKD / 550 &times; 100)</strong> + <strong>60% &times; (Nilai SKB skala 100)</strong>.</li>
           </ul>
         </div>
@@ -1984,6 +2107,6 @@
   </script>
 
   <!-- Application Engine (questions.js lazy-loaded only if SQLite fallback needed) -->
-  <script src="js/app.js?v=20261207a"></script>
+  <script src="js/app.js?v=20261228a"></script>
 </body>
 </html>

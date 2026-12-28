@@ -1,6 +1,6 @@
 /**
  * BANK SOAL RESMI SKD & SKB CASN / CPNS (TWK, TIU, TKP, SKB)
- * Standar Simulasi CAT BKN, KepmenPAN-RB No. 674/2026 & PermenPAN-RB No. 32/2020
+ * Standar Simulasi CAT BKN, KepmenPAN-RB No. 674/2026, PermenPAN-RB No. 32/2020 & Permentan No. 01/2026
  * SKD: 240 Soal (ID 1-240) | SKB Pranata Komputer Ahli Pertama + Praktik/Wawancara Kementan: 130 Soal (ID 241-370)
  * Total: 370 Soal
  */
@@ -10067,7 +10067,7 @@ window.SKD_QUESTIONS = [
     "no": 268,
     "kategori": "SKB",
     "subkategori": "Pengelolaan Data - Normalisasi Basis Data (2NF & 3NF)",
-    "soal": "Sebuah tabel `DetilIrigasi(id_proyek, id_saluran, nama_saluran, id_desa, nama_desa)` memiliki Primary Key komposit `(id_proyek, id_saluran)`. Diketahui `nama_saluran` hanya bergantung pada `id_saluran`, sedangkan `nama_desa` bergantung pada `id_desa` (bukan langsung pada Primary Key). Pelanggaran bentuk normal yang terjadi secara berturut-turut adalah...",
+    "soal": "Sebuah tabel <code>DetilIrigasi(id_proyek, id_saluran, nama_saluran, id_desa, nama_desa)</code> memiliki Primary Key komposit <code>(id_proyek, id_saluran)</code>. Diketahui <code>nama_saluran</code> hanya bergantung pada <code>id_saluran</code>, sedangkan <code>nama_desa</code> bergantung pada <code>id_desa</code> (bukan langsung pada Primary Key). Pelanggaran bentuk normal yang terjadi secara berturut-turut adalah...",
     "opsi": {
       "A": "Pelanggaran 1NF karena atribut tidak atomik, dan 4NF karena ketergantungan bernilai ganda",
       "B": "Pelanggaran 3NF saja karena seluruh kolom sudah bergantung pada kunci komposit",
@@ -10084,7 +10084,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "1) 1NF syaratnya nilai kolom atomik. 2) 2NF mensyaratkan tidak ada Partial Dependency (atribut non-kunci bergantung pada SEBAGIAN dari Composite Primary Key — disini `nama_saluran` hanya bergantung pada `id_saluran`). 3) 3NF mensyaratkan tidak ada Transitive Dependency (atribut non-kunci bergantung pada atribut non-kunci lain — di sini `nama_desa` bergantung pada `id_desa`).",
+    "pembahasan": "1) 1NF syaratnya nilai kolom atomik. 2) 2NF mensyaratkan tidak ada Partial Dependency (atribut non-kunci bergantung pada SEBAGIAN dari Composite Primary Key — disini <code>nama_saluran</code> hanya bergantung pada <code>id_saluran</code>). 3) 3NF mensyaratkan tidak ada Transitive Dependency (atribut non-kunci bergantung pada atribut non-kunci lain — di sini <code>nama_desa</code> bergantung pada <code>id_desa</code>).",
     "analisis_opsi": {
       "A": "Seluruh nilai atribut bersifat tunggal (atomik) dan tidak ada multi-valued dependency 4NF.",
       "B": "Keliru, `nama_saluran` tidak bergantung penuh pada `(id_proyek, id_saluran)`.",
@@ -10103,7 +10103,7 @@ window.SKD_QUESTIONS = [
     "no": 269,
     "kategori": "SKB",
     "subkategori": "Pengelolaan Data - SQL SELECT, GROUP BY, & HAVING",
-    "soal": "Pada PostgreSQL/MySQL terdapat tabel `monitoring_irigasi(id, kabupaten, kondisi, debit_liter)`. Query mana yang paling tepat untuk menampilkan nama kabupaten yang memiliki rata-rata debit lebih dari 50 liter/detik hanya untuk saluran berkondisi 'BAIK'?",
+    "soal": "Pada PostgreSQL/MySQL terdapat tabel <code>monitoring_irigasi(id, kabupaten, kondisi, debit_liter)</code>. Query mana yang paling tepat untuk menampilkan nama kabupaten yang memiliki rata-rata debit lebih dari 50 liter/detik hanya untuk saluran berkondisi 'BAIK'?",
     "opsi": {
       "A": "SELECT kabupaten, AVG(debit_liter) FROM monitoring_irigasi WHERE kondisi = 'BAIK' GROUP BY kabupaten HAVING AVG(debit_liter) > 50;",
       "B": "SELECT kabupaten, AVG(debit_liter) FROM monitoring_irigasi GROUP BY kabupaten WHERE kondisi = 'BAIK' HAVING AVG(debit_liter) > 50;",
@@ -10120,7 +10120,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Urutan sintaks dan eksekusi logis SQL: `FROM` -> `WHERE` (filter baris mentah sebelum pengelompokan, tidak boleh memakai fungsi agregat `AVG`) -> `GROUP BY` -> `HAVING` (filter hasil agregasi per kelompok) -> `SELECT` -> `ORDER BY`.",
+    "pembahasan": "Urutan sintaks dan eksekusi logis SQL: <code>FROM</code> -> <code>WHERE</code> (filter baris mentah sebelum pengelompokan, tidak boleh memakai fungsi agregat <code>AVG</code>) -> <code>GROUP BY</code> -> <code>HAVING</code> (filter hasil agregasi per kelompok) -> <code>SELECT</code> -> <code>ORDER BY</code>.",
     "analisis_opsi": {
       "A": "Tepat! `WHERE` menyaring baris `kondisi = 'BAIK'` dahulu, baru `GROUP BY kabupaten` dan disaring agregatnya lewat `HAVING AVG(debit_liter) > 50`.",
       "B": "Salah urutan sintaks: `WHERE` harus selalu diletakkan sebelum `GROUP BY`.",
@@ -10139,7 +10139,7 @@ window.SKD_QUESTIONS = [
     "no": 270,
     "kategori": "SKB",
     "subkategori": "Pengelolaan Data - SQL JOIN Types",
-    "soal": "Sebuah tabel `balai_wilayah` berisi daftar seluruh wilayah kerja di Jawa Barat, dan tabel `kegiatan_sid` berisi daftar proyek SID tahun 2026 (tidak semua wilayah memiliki kegiatan). Untuk menampilkan SELURUH baris `balai_wilayah` beserta proyek SID jika ada (dan NULL jika belum ada proyek), jenis join yang digunakan adalah...",
+    "soal": "Sebuah tabel <code>balai_wilayah</code> berisi daftar seluruh wilayah kerja di Jawa Barat, dan tabel <code>kegiatan_sid</code> berisi daftar proyek SID tahun 2026 (tidak semua wilayah memiliki kegiatan). Untuk menampilkan SELURUH baris <code>balai_wilayah</code> beserta proyek SID jika ada (dan NULL jika belum ada proyek), jenis join yang digunakan adalah...",
     "opsi": {
       "A": "INNER JOIN",
       "B": "RIGHT JOIN (dari balai_wilayah ke kegiatan_sid)",
@@ -10156,7 +10156,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "`LEFT JOIN` (Left Outer Join) mempertahankan seluruh baris dari tabel kiri (`balai_wilayah`) beserta baris yang cocok di tabel kanan (`kegiatan_sid`); bila tidak ada padanan di kanan, kolom tabel kanan diisi `NULL`.",
+    "pembahasan": "<code>LEFT JOIN</code> (Left Outer Join) mempertahankan seluruh baris dari tabel kiri (<code>balai_wilayah</code>) beserta baris yang cocok di tabel kanan (<code>kegiatan_sid</code>); bila tidak ada padanan di kanan, kolom tabel kanan diisi <code>NULL</code>.",
     "analisis_opsi": {
       "A": "`INNER JOIN` hanya menampilkan wilayah yang sudah memiliki pasangan di `kegiatan_sid` (wilayah kosong hilang).",
       "B": "`RIGHT JOIN` dari `balai_wilayah` ke `kegiatan_sid` akan mempertahankan tabel kanan, bukan seluruh wilayah.",
@@ -10336,7 +10336,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "PostGIS menggunakan indeks spasial GiST (Generalized Search Tree, berbasis R-Tree bounding box) untuk mempercepat operasi geometri seperti `ST_Intersects`. Untuk menyajikan data VEKTOR mentah (titik, garis, poligon + atribut) melalui HTTP dipakai OGC WFS (Web Feature Service), sedangkan WMS menyajikan gambar raster ter-render.",
+    "pembahasan": "PostGIS menggunakan indeks spasial GiST (Generalized Search Tree, berbasis R-Tree bounding box) untuk mempercepat operasi geometri seperti <code>ST_Intersects</code>. Untuk menyajikan data VEKTOR mentah (titik, garis, poligon + atribut) melalui HTTP dipakai OGC WFS (Web Feature Service), sedangkan WMS menyajikan gambar raster ter-render.",
     "analisis_opsi": {
       "A": "Hash index hanya mendukung kesamaan nilai tepat (`=`), bukan interseksi geometri.",
       "B": "SMTP adalah protokol pengiriman email.",
@@ -10444,7 +10444,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "`TRUNCATE TABLE` menghapus seluruh isi baris tabel dengan mendekonsolidasikan/deallocating halaman data secara massal (sangat cepat dan minim log dibanding `DELETE`), sambil mempertahankan definisi struktur, indeks, dan kolom tabel (berbeda dengan `DROP TABLE` yang menghapus tabel seutuhnya).",
+    "pembahasan": "<code>TRUNCATE TABLE</code> menghapus seluruh isi baris tabel dengan mendekonsolidasikan/deallocating halaman data secara massal (sangat cepat dan minim log dibanding <code>DELETE</code>), sambil mempertahankan definisi struktur, indeks, dan kolom tabel (berbeda dengan <code>DROP TABLE</code> yang menghapus tabel seutuhnya).",
     "analisis_opsi": {
       "A": "`DELETE` menghapus baris satu per satu dan mencatat setiap baris di transaction log sehingga lebih lambat untuk jutaan baris.",
       "B": "Tepat! `TRUNCATE` mengosongkan isi baris secara cepat sekaligus mempertahankan struktur tabel.",
@@ -10535,7 +10535,7 @@ window.SKD_QUESTIONS = [
     "no": 281,
     "kategori": "SKB",
     "subkategori": "Pengelolaan Data - SQL Window Function (RANK vs DENSE_RANK)",
-    "soal": "Terdapat skor kinerja lima wilayah irigasi: 95, 95, 90, 88, 85. Bila Pranata Komputer menjalankan SQL Window Function `DENSE_RANK() OVER (ORDER BY skor DESC)`, urutan peringkat yang dihasilkan untuk kelima nilai tersebut secara berurutan adalah...",
+    "soal": "Terdapat skor kinerja lima wilayah irigasi: 95, 95, 90, 88, 85. Bila Pranata Komputer menjalankan SQL Window Function <code>DENSE_RANK() OVER (ORDER BY skor DESC)</code>, urutan peringkat yang dihasilkan untuk kelima nilai tersebut secara berurutan adalah...",
     "opsi": {
       "A": "1, 2, 3, 4, 5",
       "B": "1, 1, 3, 4, 5",
@@ -10552,7 +10552,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Pada SQL Window Functions: `ROW_NUMBER()` memberi nomor unik 1,2,3,4,5; `RANK()` memberi nilai sama untuk skor kembar namun melompati nomor berikutnya (1,1,3,4,5); `DENSE_RANK()` memberi nomor sama tanpa melompati angka peringkat berikutnya (1,1,2,3,4).",
+    "pembahasan": "Pada SQL Window Functions: <code>ROW_NUMBER()</code> memberi nomor unik 1,2,3,4,5; <code>RANK()</code> memberi nilai sama untuk skor kembar namun melompati nomor berikutnya (1,1,3,4,5); <code>DENSE_RANK()</code> memberi nomor sama tanpa melompati angka peringkat berikutnya (1,1,2,3,4).",
     "analisis_opsi": {
       "A": "Itu adalah hasil dari `ROW_NUMBER()`.",
       "B": "Itu adalah hasil dari `RANK()` karena melompat dari 1 langsung ke 3.",
@@ -10571,7 +10571,7 @@ window.SKD_QUESTIONS = [
     "no": 282,
     "kategori": "SKB",
     "subkategori": "Pengelolaan Data - B-Tree Index & Performa Kueri",
-    "soal": "Sebuah tabel `sensor_tinggi_air` memiliki 20 juta baris dengan kueri pencarian dominan berupa rentang waktu `WHERE waktu_catat BETWEEN '2026-10-01' AND '2026-10-31'`. Struktur indeks yang paling tepat diterapkan pada kolom `waktu_catat` adalah...",
+    "soal": "Sebuah tabel <code>sensor_tinggi_air</code> memiliki 20 juta baris dengan kueri pencarian dominan berupa rentang waktu <code>WHERE waktu_catat BETWEEN '2026-10-01' AND '2026-10-31'</code>. Struktur indeks yang paling tepat diterapkan pada kolom <code>waktu_catat</code> adalah...",
     "opsi": {
       "A": "B-Tree Index",
       "B": "Hash Index",
@@ -10588,7 +10588,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "B-Tree Index adalah struktur indeks serbaguna berbasis pohon seimbang yang sangat efisien untuk perbandingan kesamaan (`=`) sekaligus perbandingan rentang (`<`, `<=`, `>`, `>=`, `BETWEEN`, `ORDER BY`). Hash index tidak mendukung pencarian rentang.",
+    "pembahasan": "B-Tree Index adalah struktur indeks serbaguna berbasis pohon seimbang yang sangat efisien untuk perbandingan kesamaan (<code>=</code>) sekaligus perbandingan rentang (<code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code>, <code>BETWEEN</code>, <code>ORDER BY</code>). Hash index tidak mendukung pencarian rentang.",
     "analisis_opsi": {
       "A": "Tepat! B-Tree Index menjaga kunci terurut sehingga optimal untuk `BETWEEN` dan sorting.",
       "B": "Hash Index hanya mendukung kesamaan persis (`=`), bukan kueri rentang `BETWEEN`.",
@@ -10715,7 +10715,7 @@ window.SKD_QUESTIONS = [
     "no": 286,
     "kategori": "SKB",
     "subkategori": "Pengelolaan Data - Referential Integrity (ON DELETE CASCADE vs RESTRICT)",
-    "soal": "Tabel `saluran_primer` berelasi One-to-Many dengan tabel `saluran_tersier` melalui Foreign Key. Untuk mencegah terhapusnya catatan `saluran_primer` secara tidak sengaja apabila masih memiliki data anak pada `saluran_tersier`, opsi Foreign Key constraint yang paling aman ditetapkan adalah...",
+    "soal": "Tabel <code>saluran_primer</code> berelasi One-to-Many dengan tabel <code>saluran_tersier</code> melalui Foreign Key. Untuk mencegah terhapusnya catatan <code>saluran_primer</code> secara tidak sengaja apabila masih memiliki data anak pada <code>saluran_tersier</code>, opsi Foreign Key constraint yang paling aman ditetapkan adalah...",
     "opsi": {
       "A": "ON DELETE CASCADE",
       "B": "ON DELETE SET ALL NULL",
@@ -10732,7 +10732,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "`ON DELETE RESTRICT` (atau `NO ACTION`) menolak operasi penghapusan baris induk selama masih ada baris anak yang merujuk kepadanya, sehingga melindungi data anak dari penghapusan tak disengaja (tidak seperti `CASCADE` yang langsung ikut menghapus seluruh anak).",
+    "pembahasan": "<code>ON DELETE RESTRICT</code> (atau <code>NO ACTION</code>) menolak operasi penghapusan baris induk selama masih ada baris anak yang merujuk kepadanya, sehingga melindungi data anak dari penghapusan tak disengaja (tidak seperti <code>CASCADE</code> yang langsung ikut menghapus seluruh anak).",
     "analisis_opsi": {
       "A": "`CASCADE` justru otomatis menghapus semua baris `saluran_tersier` terkait jika induknya dihapus — berisiko kehilangan data masif.",
       "B": "`SET ALL NULL` bukan sintaks standar dan meninggalkan data anak yatim tanpa induk.",
@@ -10751,7 +10751,7 @@ window.SKD_QUESTIONS = [
     "no": 287,
     "kategori": "SKB",
     "subkategori": "Pengelolaan Data - Backup & Point-in-Time Recovery (WAL)",
-    "soal": "Seorang operator basis data tidak sengaja menjalankan perintah `DELETE FROM kelompok_tani;` tanpa klausa `WHERE` pada pukul 14.15 WIB, padahal full backup harian terakhir diambil pukul 00.00 WIB. Fitur DBMS relasional yang memungkinkan pemulihan tepat ke kondisi pukul 14.14 WIB tepat sebelum kesalahan terjadi adalah...",
+    "soal": "Seorang operator basis data tidak sengaja menjalankan perintah <code>DELETE FROM kelompok_tani;</code> tanpa klausa <code>WHERE</code> pada pukul 14.15 WIB, padahal full backup harian terakhir diambil pukul 00.00 WIB. Fitur DBMS relasional yang memungkinkan pemulihan tepat ke kondisi pukul 14.14 WIB tepat sebelum kesalahan terjadi adalah...",
     "opsi": {
       "A": "View Materialization Refresh",
       "B": "Vacuum Analyze Garbage Collection",
@@ -10823,7 +10823,7 @@ window.SKD_QUESTIONS = [
     "no": 289,
     "kategori": "SKB",
     "subkategori": "Keamanan Informasi - Hashing Password yang Aman",
-    "soal": "Saat merancang modul autentikasi aplikasi internal balai agar tetap aman meskipun tabel `users` bocor, cara penyimpanan password yang paling sesuai standar keamanan modern adalah...",
+    "soal": "Saat merancang modul autentikasi aplikasi internal balai agar tetap aman meskipun tabel <code>users</code> bocor, cara penyimpanan password yang paling sesuai standar keamanan modern adalah...",
     "opsi": {
       "A": "Menggunakan fungsi hash adaptif lambat khusus password seperti Argon2id atau bcrypt dengan unique salt per pengguna",
       "B": "Menyimpan hash MD5 mentah tanpa salt karena cepat dihitung",
@@ -10967,7 +10967,7 @@ window.SKD_QUESTIONS = [
     "no": 293,
     "kategori": "SKB",
     "subkategori": "Keamanan Informasi - OWASP Top 10 (XSS & IDOR)",
-    "soal": "Seorang pengguna yang sudah login dengan akun petani A dapat mengubah parameter URL `/api/proposal?id=101` menjadi `?id=102` dan langsung melihat berkas teknis milik petani B tanpa pesan penolakan. Celah keamanan OWASP ini disebut...",
+    "soal": "Seorang pengguna yang sudah login dengan akun petani A dapat mengubah parameter URL <code>/api/proposal?id=101</code> menjadi <code>?id=102</code> dan langsung melihat berkas teknis milik petani B tanpa pesan penolakan. Celah keamanan OWASP ini disebut...",
     "opsi": {
       "A": "Cross-Site Scripting (Stored XSS)",
       "B": "Broken Access Control / IDOR (Insecure Direct Object Reference)",
@@ -10984,7 +10984,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "IDOR (bagian dari Broken Access Control — peringkat #1 OWASP Top 10) terjadi ketika aplikasi mempercayai identifier objek dari pengguna (seperti `?id=102`) tanpa memverifikasi otorisasi kepemilikan di sisi server.",
+    "pembahasan": "IDOR (bagian dari Broken Access Control — peringkat #1 OWASP Top 10) terjadi ketika aplikasi mempercayai identifier objek dari pengguna (seperti <code>?id=102</code>) tanpa memverifikasi otorisasi kepemilikan di sisi server.",
     "analisis_opsi": {
       "A": "XSS terjadi akibat skrip JavaScript berbahaya disisipkan dan dieksekusi di browser korban.",
       "B": "Tepat! Celah perubahan ID objek milik pengguna lain tanpa cek otorisasi server disebut IDOR (Broken Access Control).",
@@ -11219,7 +11219,7 @@ window.SKD_QUESTIONS = [
     "no": 300,
     "kategori": "SKB",
     "subkategori": "Keamanan Informasi - Prinsip Least Privilege & Defense in Depth",
-    "soal": "Dalam konfigurasi akun service aplikasi web balai yang terhubung ke basis data PostgreSQL, akun koneksi aplikasi hanya diberi hak akses `SELECT, INSERT, UPDATE` pada tabel aplikasi yang diperlukan, tanpa hak `DROP`, `SUPERUSER`, maupun akses ke database sistem lain. Kebijakan ini menerapkan prinsip...",
+    "soal": "Dalam konfigurasi akun service aplikasi web balai yang terhubung ke basis data PostgreSQL, akun koneksi aplikasi hanya diberi hak akses <code>SELECT, INSERT, UPDATE</code> pada tabel aplikasi yang diperlukan, tanpa hak <code>DROP</code>, <code>SUPERUSER</code>, maupun akses ke database sistem lain. Kebijakan ini menerapkan prinsip...",
     "opsi": {
       "A": "Security Through Obscurity",
       "B": "Open Default Trust",
@@ -11308,7 +11308,7 @@ window.SKD_QUESTIONS = [
       "E": 5
     },
     "has_image": 0,
-    "pembahasan": "HTTP Strict-Transport-Security (HSTS) memerintahkan browser untuk selalu mengakses domain tersebut secara eksklusif melalui HTTPS dan menolak koneksi HTTP tidak terenkripsi maupun sertifikat invalid selama durasi `max-age`.",
+    "pembahasan": "HTTP Strict-Transport-Security (HSTS) memerintahkan browser untuk selalu mengakses domain tersebut secara eksklusif melalui HTTPS dan menolak koneksi HTTP tidak terenkripsi maupun sertifikat invalid selama durasi <code>max-age</code>.",
     "analisis_opsi": {
       "A": "`Access-Control-Allow-Origin` mengatur kebijakan CORS lintas domain, bukan kewajiban HTTPS.",
       "B": "`Content-Disposition` mengatur apakah konten diunduh sebagai lampiran.",
@@ -11327,7 +11327,7 @@ window.SKD_QUESTIONS = [
     "no": 303,
     "kategori": "SKB",
     "subkategori": "Infrastruktur TI - Subnetting IPv4 CIDR /27",
-    "soal": "Sebuah subnet jaringan di ruangan tim teknis BPLIP Bandung dialokasikan blok alamat IP `192.168.40.64/27`. Subnet mask, alamat broadcast, dan jumlah alamat host yang valid dapat dipakai pada jaringan tersebut berturut-turut adalah...",
+    "soal": "Sebuah subnet jaringan di ruangan tim teknis BPLIP Bandung dialokasikan blok alamat IP <code>192.168.40.64/27</code>. Subnet mask, alamat broadcast, dan jumlah alamat host yang valid dapat dipakai pada jaringan tersebut berturut-turut adalah...",
     "opsi": {
       "A": "255.255.255.192, 192.168.40.127, 62 host",
       "B": "255.255.255.224, 192.168.40.95, 30 host",
@@ -11344,7 +11344,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Pada `/27`: bit jaringan = 27, sisa bit host = `32 - 27 = 5`. Jumlah blok IP per subnet = `2^5 = 32` alamat. Subnet mask oktet ke-4 = `256 - 32 = 224` (`255.255.255.224`). Dimulai dari Network ID `192.168.40.64`, rentangnya `.64` s.d. `.95` (Broadcast = `192.168.40.95`). Jumlah host valid = `32 - 2 = 30` host (`.65` s.d. `.94`).",
+    "pembahasan": "Pada <code>/27</code>: bit jaringan = 27, sisa bit host = <code>32 - 27 = 5</code>. Jumlah blok IP per subnet = <code>2^5 = 32</code> alamat. Subnet mask oktet ke-4 = <code>256 - 32 = 224</code> (<code>255.255.255.224</code>). Dimulai dari Network ID <code>192.168.40.64</code>, rentangnya <code>.64</code> s.d. <code>.95</code> (Broadcast = <code>192.168.40.95</code>). Jumlah host valid = <code>32 - 2 = 30</code> host (<code>.65</code> s.d. <code>.94</code>).",
     "analisis_opsi": {
       "A": "Itu adalah karakteristik prefix `/26` (64 alamat, mask .192, 62 host).",
       "B": "Tepat! `/27` memiliki block size 32 (`.64`–`.95`), mask `255.255.255.224`, broadcast `.95`, dan `32 - 2 = 30` host valid.",
@@ -11380,7 +11380,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Pada `/30`: sisa bit host = `32 - 30 = 2`, total IP = `2^2 = 4` (1 Network ID, 2 Host IP valid, 1 Broadcast). Ini adalah ukuran standar paling efisien untuk tautan point-to-point antar-router (atau `/31` khusus RFC 3021 di perangkat tertentu, sedangkan di pilihan tersedia `/30`). Prefix `/32` hanya berisi 1 host tunggal.",
+    "pembahasan": "Pada <code>/30</code>: sisa bit host = <code>32 - 30 = 2</code>, total IP = <code>2^2 = 4</code> (1 Network ID, 2 Host IP valid, 1 Broadcast). Ini adalah ukuran standar paling efisien untuk tautan point-to-point antar-router (atau <code>/31</code> khusus RFC 3021 di perangkat tertentu, sedangkan di pilihan tersedia <code>/30</code>). Prefix <code>/32</code> hanya berisi 1 host tunggal.",
     "analisis_opsi": {
       "A": "Tepat! `/30` (255.255.255.252) menyediakan tepat `2^2 - 2 = 2` alamat host valid.",
       "B": "`/28` menyediakan 14 host.",
@@ -11399,7 +11399,7 @@ window.SKD_QUESTIONS = [
     "no": 305,
     "kategori": "SKB",
     "subkategori": "Infrastruktur TI - Arsitektur Zona Jaringan DMZ (Dengan Diagram)",
-    "soal": "Perhatikan topologi segmentasi jaringan kantor berikut. Layanan Portal Publik dan WebGIS balai diletakkan pada **Zona [ X ]** agar dapat diakses masyarakat dari Internet tanpa memberi jalur langsung menuju Database Server internal di LAN. Zona [ X ] tersebut dikenal sebagai...",
+    "soal": "Perhatikan topologi segmentasi jaringan kantor berikut. Layanan Portal Publik dan WebGIS balai diletakkan pada <strong>Zona [ X ]</strong> agar dapat diakses masyarakat dari Internet tanpa memberi jalur langsung menuju Database Server internal di LAN. Zona [ X ] tersebut dikenal sebagai...",
     "opsi": {
       "A": "Loopback Interface",
       "B": "Spanning Tree Root Zone",
@@ -11544,7 +11544,7 @@ window.SKD_QUESTIONS = [
     "no": 309,
     "kategori": "SKB",
     "subkategori": "Infrastruktur TI - DNS Records (A, AAAA, MX, CNAME)",
-    "soal": "Administrator domain `bplipbandung.pertanian.go.id` ingin mengarahkan subdomain `gis.bplipbandung.pertanian.go.id` langsung ke alamat IPv4 publik server `103.21.45.10`, serta menunjuk alamat server email penerima untuk domain tersebut. Jenis DNS Record yang harus ditambahkan berturut-turut adalah...",
+    "soal": "Administrator domain <code>bplipbandung.pertanian.go.id</code> ingin mengarahkan subdomain <code>gis.bplipbandung.pertanian.go.id</code> langsung ke alamat IPv4 publik server <code>103.21.45.10</code>, serta menunjuk alamat server email penerima untuk domain tersebut. Jenis DNS Record yang harus ditambahkan berturut-turut adalah...",
     "opsi": {
       "A": "A Record dan MX Record",
       "B": "CNAME Record dan TXT Record",
@@ -11561,7 +11561,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Jenis DNS Record utama: `A` memetakan nama domain ke alamat IPv4 (32-bit); `AAAA` memetakan ke IPv6 (128-bit); `CNAME` memetakan alias nama domain ke nama domain kanonik lain; `MX` (Mail Exchanger) menunjuk server penerima surat elektronik; `PTR` untuk reverse DNS (IP -> nama); `TXT` untuk catatan teks seperti SPF/DKIM.",
+    "pembahasan": "Jenis DNS Record utama: <code>A</code> memetakan nama domain ke alamat IPv4 (32-bit); <code>AAAA</code> memetakan ke IPv6 (128-bit); <code>CNAME</code> memetakan alias nama domain ke nama domain kanonik lain; <code>MX</code> (Mail Exchanger) menunjuk server penerima surat elektronik; <code>PTR</code> untuk reverse DNS (IP -> nama); <code>TXT</code> untuk catatan teks seperti SPF/DKIM.",
     "analisis_opsi": {
       "A": "Tepat! `A Record` memetakan subdomain ke IPv4 `103.21.45.10`, dan `MX Record` menunjuk server email.",
       "B": "`CNAME` merujuk nama host ke nama host lain (bukan angka IP langsung), sedangkan `TXT` bukan penunjuk server penerima email.",
@@ -11580,7 +11580,7 @@ window.SKD_QUESTIONS = [
     "no": 310,
     "kategori": "SKB",
     "subkategori": "Infrastruktur TI - Linux Permissions (`chmod` Oktal)",
-    "soal": "Pada server Linux yang menjalankan layanan aplikasi balai, Pranata Komputer menjalankan perintah `chmod 750 /opt/app/sync.sh` yang dimiliki oleh user `root` dan group `prakom`. Hak akses yang dimiliki berkas tersebut secara tepat adalah...",
+    "soal": "Pada server Linux yang menjalankan layanan aplikasi balai, Pranata Komputer menjalankan perintah <code>chmod 750 /opt/app/sync.sh</code> yang dimiliki oleh user <code>root</code> dan group <code>prakom</code>. Hak akses yang dimiliki berkas tersebut secara tepat adalah...",
     "opsi": {
       "A": "Pemilik (root) hanya boleh membaca; grup (prakom) boleh mengubah dan menghapus; publik boleh mengeksekusi",
       "B": "Pemilik (root) memiliki hak baca, tulis, dan eksekusi (rwx); grup (prakom) memiliki hak baca dan eksekusi (r-x); pengguna lain (others) tidak diberi akses sama sekali (---)",
@@ -11597,7 +11597,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Notasi oktal Linux: Read (`r`) = 4, Write (`w`) = 2, Execute (`x`) = 1. Jadi `7` (`4+2+1` = `rwx`) untuk Owner (`root`), `5` (`4+0+1` = `r-x`) untuk Group (`prakom`), dan `0` (`---`) untuk Others/lainnya.",
+    "pembahasan": "Notasi oktal Linux: Read (<code>r</code>) = 4, Write (<code>w</code>) = 2, Execute (<code>x</code>) = 1. Jadi <code>7</code> (<code>4+2+1</code> = <code>rwx</code>) untuk Owner (<code>root</code>), <code>5</code> (<code>4+0+1</code> = <code>r-x</code>) untuk Group (<code>prakom</code>), dan <code>0</code> (<code>---</code>) untuk Others/lainnya.",
     "analisis_opsi": {
       "A": "Nilai 7 memberikan izin penuh `rwx`, bukan hanya membaca.",
       "B": "Tepat! 7 = rwx (Owner), 5 = r-x (Group), 0 = --- (Others).",
@@ -11616,7 +11616,7 @@ window.SKD_QUESTIONS = [
     "no": 311,
     "kategori": "SKB",
     "subkategori": "Infrastruktur TI - Administrasi Layanan Linux (`systemctl` & Sinyal `kill`)",
-    "soal": "Seorang administrator server Linux ingin mematikan suatu proses daemon yang macet secara elegan terlebih dahulu (memberi kesempatan proses menutup berkas terbuka & melepaskan lock database dengan bersih) sebelum memaksa penghentian. Perintah sinyal `kill` yang tepat dikirim terlebih dahulu adalah...",
+    "soal": "Seorang administrator server Linux ingin mematikan suatu proses daemon yang macet secara elegan terlebih dahulu (memberi kesempatan proses menutup berkas terbuka & melepaskan lock database dengan bersih) sebelum memaksa penghentian. Perintah sinyal <code>kill</code> yang tepat dikirim terlebih dahulu adalah...",
     "opsi": {
       "A": "kill -9 (SIGKILL) langsung sebagai langkah pertama",
       "B": "kill -1 (SIGHUP) untuk mematikan motherboard",
@@ -11633,7 +11633,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "`SIGTERM` (sinyal nomor 15, atau default perintah `kill <PID>`) meminta proses berhenti secara graceful agar aplikasi sempat menyimpan state dan menutup koneksi database dengan aman. Hanya jika `SIGTERM` gagal baru gunakan `SIGKILL` (`kill -9`) yang menghentikan proses paksa dari level kernel tanpa cleanup.",
+    "pembahasan": "<code>SIGTERM</code> (sinyal nomor 15, atau default perintah <code>kill &lt;PID&gt;</code>) meminta proses berhenti secara graceful agar aplikasi sempat menyimpan state dan menutup koneksi database dengan aman. Hanya jika <code>SIGTERM</code> gagal baru gunakan <code>SIGKILL</code> (<code>kill -9</code>) yang menghentikan proses paksa dari level kernel tanpa cleanup.",
     "analisis_opsi": {
       "A": "`SIGKILL (-9)` memutus paksa proses di level kernel tanpa memberi kesempatan cleanup DB/file.",
       "B": "`SIGHUP (-1)` lazim dipakai untuk me-reload konfigurasi daemon.",
@@ -11669,7 +11669,7 @@ window.SKD_QUESTIONS = [
       "E": 5
     },
     "has_image": 0,
-    "pembahasan": "RAID 10 (kombinasi mirroring RAID 1 dan striping RAID 0) membutuhkan minimal 4 disk dengan efisiensi kapasitas 50% (`4 × 2 TB / 2 = 4 TB usable`), menawarkan kinerja tulis lebih cepat daripada RAID 5/6 tanpa penalti kalkulasi parity serta tahan terhadap kerusakan minimal 1 disk pada tiap mirror pair.",
+    "pembahasan": "RAID 10 (kombinasi mirroring RAID 1 dan striping RAID 0) membutuhkan minimal 4 disk dengan efisiensi kapasitas 50% (<code>4 × 2 TB / 2 = 4 TB usable</code>), menawarkan kinerja tulis lebih cepat daripada RAID 5/6 tanpa penalti kalkulasi parity serta tahan terhadap kerusakan minimal 1 disk pada tiap mirror pair.",
     "analisis_opsi": {
       "A": "RAID 0 (striping murni) memiliki kapasitas 8 TB namun NOL toleransi kerusakan (1 disk rusak = semua data hilang).",
       "B": "JBOD tidak memiliki parity maupun striping RAID.",
@@ -11796,7 +11796,7 @@ window.SKD_QUESTIONS = [
     "no": 316,
     "kategori": "SKB",
     "subkategori": "Infrastruktur TI - Identifikasi Alamat IPv6",
-    "soal": "Dalam migrasi jaringan pemerintahan ke IPv6 (128-bit), berikut ini yang merupakan alamat **loopback** IPv6 (padanan `127.0.0.1` pada IPv4) dan alamat **Link-Local** IPv6 secara berurutan adalah...",
+    "soal": "Dalam migrasi jaringan pemerintahan ke IPv6 (128-bit), berikut ini yang merupakan alamat <strong>loopback</strong> IPv6 (padanan <code>127.0.0.1</code> pada IPv4) dan alamat <strong>Link-Local</strong> IPv6 secara berurutan adalah...",
     "opsi": {
       "A": "`127.0.0.1` dan `169.254.0.0/16`",
       "B": "`ff02::1` dan `fc00::/7`",
@@ -11813,7 +11813,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Standar pengalamatan IPv6 (RFC 4291): Loopback = `::1/128`; Unspecified = `::/128`; Link-Local (hanya di satu segmen lokal, padanan 169.254.x.x) = `fe80::/10`; Unique Local Address (padanan private IPv4) = `fc00::/7` (`fd00::/8`); Multicast = `ff00::/8`; Dokumentasi = `2001:db8::/32`.",
+    "pembahasan": "Standar pengalamatan IPv6 (RFC 4291): Loopback = <code>::1/128</code>; Unspecified = <code>::/128</code>; Link-Local (hanya di satu segmen lokal, padanan 169.254.x.x) = <code>fe80::/10</code>; Unique Local Address (padanan private IPv4) = <code>fc00::/7</code> (<code>fd00::/8</code>); Multicast = <code>ff00::/8</code>; Dokumentasi = <code>2001:db8::/32</code>.",
     "analisis_opsi": {
       "A": "Keduanya adalah alamat IPv4 (32-bit).",
       "B": "`ff02::1` adalah multicast semua node lokal, dan `fc00::/7` adalah Unique Local (ULA).",
@@ -11976,7 +11976,7 @@ window.SKD_QUESTIONS = [
     "no": 321,
     "kategori": "SKB",
     "subkategori": "Sistem Informasi - Pemodelan UML Class Diagram (Dengan Diagram)",
-    "soal": "Perhatikan cuplikan UML Class Diagram sistem pencatatan kondisi irigasi berikut. Notasi wajik penuh berwarna hitam (`◆`) pada sisi class `PesananIrigasi` menuju `DetailSaluran` dengan multiplisitas `1 .. *` menyatakan hubungan...",
+    "soal": "Perhatikan cuplikan UML Class Diagram sistem pencatatan kondisi irigasi berikut. Notasi wajik penuh berwarna hitam (<code>◆</code>) pada sisi class <code>PesananIrigasi</code> menuju <code>DetailSaluran</code> dengan multiplisitas <code>1 .. *</code> menyatakan hubungan...",
     "opsi": {
       "A": "Composition (Komposisi kuat — siklus hidup DetailSaluran bergantung mutlak pada PesananIrigasi)",
       "B": "Aggregation (Agregasi lemah — anak tetap bisa hidup mandiri tanpa induk)",
@@ -11993,7 +11993,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 1,
-    "pembahasan": "Pada UML Class Diagram: wajik kosong (`◇`) melambangkan Aggregation (hubungan 'has-a' lemah di mana objek bagian tetap eksis meski objek induk dihapus); sedangkan wajik penuh hitam (`◆`) melambangkan Composition (hubungan 'owns-a' kuat: bila induk dihapus, seluruh objek bagian `DetailSaluran` ikut lenyap).",
+    "pembahasan": "Pada UML Class Diagram: wajik kosong (<code>◇</code>) melambangkan Aggregation (hubungan 'has-a' lemah di mana objek bagian tetap eksis meski objek induk dihapus); sedangkan wajik penuh hitam (<code>◆</code>) melambangkan Composition (hubungan 'owns-a' kuat: bila induk dihapus, seluruh objek bagian <code>DetailSaluran</code> ikut lenyap).",
     "analisis_opsi": {
       "A": "Tepat! Wajik hitam penuh (`◆`) adalah Composition, menandakan kepemilikan siklus hidup yang erat.",
       "B": "Aggregation dilambangkan oleh wajik KOSONG putih (`◇`), bukan wajik penuh hitam.",
@@ -12030,7 +12030,7 @@ window.SKD_QUESTIONS = [
       "E": 5
     },
     "has_image": 0,
-    "pembahasan": "Perbedaan dua agenda akhir Sprint: `Sprint Review` berfokus pada INSPEKSI PRODUK (mendemonstrasikan Increment aplikasi kepada pemangku kepentingan/stakeholder); sedangkan `Sprint Retrospective` berfokus pada INSPEKSI PROSES & TIM internal agar cara kerja di Sprint berikutnya lebih baik.",
+    "pembahasan": "Perbedaan dua agenda akhir Sprint: <code>Sprint Review</code> berfokus pada INSPEKSI PRODUK (mendemonstrasikan Increment aplikasi kepada pemangku kepentingan/stakeholder); sedangkan <code>Sprint Retrospective</code> berfokus pada INSPEKSI PROSES & TIM internal agar cara kerja di Sprint berikutnya lebih baik.",
     "analisis_opsi": {
       "A": "Daily Standup adalah sinkronisasi harian 15 menit membahas progres dan blocker.",
       "B": "Sprint Planning dilakukan di AWAL Sprint untuk menentukan target pekerjaan Sprint.",
@@ -12049,7 +12049,7 @@ window.SKD_QUESTIONS = [
     "no": 323,
     "kategori": "SKB",
     "subkategori": "Sistem Informasi - Model SDLC (Spiral vs Waterfall vs Prototyping)",
-    "soal": "Sebuah proyek sistem kendali irigasi otomatis berskala besar memiliki tingkat ketidakpastian teknologi tinggi dan risiko kegagalan fatal apabila salah spesifikasi di awal. Model SDLC yang memadukan pendekatan iteratif sekaligus mewajibkan tahapan **Analisis Risiko (Risk Analysis)** di setiap putaran siklusnya adalah...",
+    "soal": "Sebuah proyek sistem kendali irigasi otomatis berskala besar memiliki tingkat ketidakpastian teknologi tinggi dan risiko kegagalan fatal apabila salah spesifikasi di awal. Model SDLC yang memadukan pendekatan iteratif sekaligus mewajibkan tahapan <strong>Analisis Risiko (Risk Analysis)</strong> di setiap putaran siklusnya adalah...",
     "opsi": {
       "A": "Model Waterfall Klasik",
       "B": "Code and Fix",
@@ -12066,7 +12066,7 @@ window.SKD_QUESTIONS = [
       "E": 5
     },
     "has_image": 0,
-    "pembahasan": "Model Spiral (Barry Boehm) merupakan model SDLC evolusioner berisiko rendah yang setiap putarannya terdiri dari 4 kuadran: (1) Penetapan tujuan & batasan, (2) Evaluasi alternatif dan **Analisis Risiko** (plus prototipe), (3) Pengembangan & pengujian, (4) Perencanaan fase berikutnya.",
+    "pembahasan": "Model Spiral (Barry Boehm) merupakan model SDLC evolusioner berisiko rendah yang setiap putarannya terdiri dari 4 kuadran: (1) Penetapan tujuan & batasan, (2) Evaluasi alternatif dan <strong>Analisis Risiko</strong> (plus prototipe), (3) Pengembangan & pengujian, (4) Perencanaan fase berikutnya.",
     "analisis_opsi": {
       "A": "Waterfall bersifat linier kaku sehingga tidak iteratif dan kurang adaptif terhadap risiko ketidakpastian tinggi.",
       "B": "Code and Fix dilakukan tanpa desain maupun analisis risiko.",
@@ -12085,7 +12085,7 @@ window.SKD_QUESTIONS = [
     "no": 324,
     "kategori": "SKB",
     "subkategori": "Sistem Informasi - RESTful API Methods & Idempotency",
-    "soal": "Dalam desain arsitektur REST API modern untuk pembaruan data jaringan irigasi, metode HTTP manakah yang **TIDAK bersifat idempotent** secara semantik (artinya memanggil endpoint yang sama berulang kali berpotensi menciptakan sumber daya baru setiap pemanggilan)?",
+    "soal": "Dalam desain arsitektur REST API modern untuk pembaruan data jaringan irigasi, metode HTTP manakah yang <strong>TIDAK bersifat idempotent</strong> secara semantik (artinya memanggil endpoint yang sama berulang kali berpotensi menciptakan sumber daya baru setiap pemanggilan)?",
     "opsi": {
       "A": "POST",
       "B": "PUT",
@@ -12102,7 +12102,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Suatu operasi disebut *idempotent* jika eksekusi identik berulang menghasilkan keadaan akhir server yang sama seperti eksekusi satu kali. `GET`, `HEAD`, `PUT` (timpa penuh di URI yang sama), dan `DELETE` bersifat idempotent. Sebaliknya, `POST` tidak idempotent karena tiap request menciptakan entitas baru.",
+    "pembahasan": "Suatu operasi disebut *idempotent* jika eksekusi identik berulang menghasilkan keadaan akhir server yang sama seperti eksekusi satu kali. <code>GET</code>, <code>HEAD</code>, <code>PUT</code> (timpa penuh di URI yang sama), dan <code>DELETE</code> bersifat idempotent. Sebaliknya, <code>POST</code> tidak idempotent karena tiap request menciptakan entitas baru.",
     "analisis_opsi": {
       "A": "Tepat! `POST` umumnya membuat resource baru tiap panggilan sehingga tidak bersifat idempotent.",
       "B": "`PUT` mengganti sumber daya pada URI target secara penuh sehingga eksekusi berulang memberi hasil akhir identik.",
@@ -12138,7 +12138,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Perbedaan kritis autentikasi vs otorisasi di HTTP: `401 Unauthorized` berarti belum terautentikasi (token tidak ada/salah/kedaluwarsa -> gagal login); `403 Forbidden` berarti identitas user SUDAH terautentikasi valid, namun ia tidak diizinkan mengakses sumber daya/aksi tersebut.",
+    "pembahasan": "Perbedaan kritis autentikasi vs otorisasi di HTTP: <code>401 Unauthorized</code> berarti belum terautentikasi (token tidak ada/salah/kedaluwarsa -> gagal login); <code>403 Forbidden</code> berarti identitas user SUDAH terautentikasi valid, namun ia tidak diizinkan mengakses sumber daya/aksi tersebut.",
     "analisis_opsi": {
       "A": "`200 OK` menyatakan permintaan berhasil dieksekusi.",
       "B": "`401` digunakan ketika klien belum login atau token autentikasinya invalid/kedaluwarsa.",
@@ -12157,7 +12157,7 @@ window.SKD_QUESTIONS = [
     "no": 326,
     "kategori": "SKB",
     "subkategori": "Sistem Informasi - Pemrograman Berorientasi Objek (Polymorphism)",
-    "soal": "Dalam perancangan OOP perangkat lunak perhitungan hidraulika, dibuat kelas abstrak `BangunanAir` dengan metode `hitungDebit()`. Subclass `PintuUkurRomijn` dan `BendungAmbangLebar` masing-masing mengimplementasikan rumus perhitungan berbeda dengan nama metode `hitungDebit()` yang sama saat dipanggil secara seragam melalui antarmuka induk. Konsep OOP yang diterapkan tersebut adalah...",
+    "soal": "Dalam perancangan OOP perangkat lunak perhitungan hidraulika, dibuat kelas abstrak <code>BangunanAir</code> dengan metode <code>hitungDebit()</code>. Subclass <code>PintuUkurRomijn</code> dan <code>BendungAmbangLebar</code> masing-masing mengimplementasikan rumus perhitungan berbeda dengan nama metode <code>hitungDebit()</code> yang sama saat dipanggil secara seragam melalui antarmuka induk. Konsep OOP yang diterapkan tersebut adalah...",
     "opsi": {
       "A": "Encapsulation",
       "B": "Singleton Instantiation",
@@ -12193,7 +12193,7 @@ window.SKD_QUESTIONS = [
     "no": 327,
     "kategori": "SKB",
     "subkategori": "Sistem Informasi - Pengujian Perangkat Lunak (Black-Box BVA)",
-    "soal": "Sebuah kolom input persentase tingkat efisiensi irigasi menerima angka bilangan bulat valid dari `1` hingga `100`. Jika QA menerapkan teknik Black-Box **Boundary Value Analysis (BVA)** untuk menguji batas minimum dan maksimum dengan meminimalkan jumlah kasus uji, kumpulan nilai batas kritis yang wajib diuji adalah...",
+    "soal": "Sebuah kolom input persentase tingkat efisiensi irigasi menerima angka bilangan bulat valid dari <code>1</code> hingga <code>100</code>. Jika QA menerapkan teknik Black-Box <strong>Boundary Value Analysis (BVA)</strong> untuk menguji batas minimum dan maksimum dengan meminimalkan jumlah kasus uji, kumpulan nilai batas kritis yang wajib diuji adalah...",
     "opsi": {
       "A": "Hanya angka 50 saja sebagai nilai tengah",
       "B": "10, 20, 30, 40, 50",
@@ -12210,7 +12210,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Boundary Value Analysis (BVA) merupakan teknik Black-Box testing yang menguji nilai tepat di tepi batas, tepat di dalam batas, dan tepat di luar batas valid (untuk rentang 1..100: batas bawah `0, 1, 2` serta batas atas `99, 100, 101`) karena bug paling kerap muncul di kondisi batas (`<` vs `<=`).",
+    "pembahasan": "Boundary Value Analysis (BVA) merupakan teknik Black-Box testing yang menguji nilai tepat di tepi batas, tepat di dalam batas, dan tepat di luar batas valid (untuk rentang 1..100: batas bawah <code>0, 1, 2</code> serta batas atas <code>99, 100, 101</code>) karena bug paling kerap muncul di kondisi batas (<code>&lt;</code> vs <code>&lt;=</code>).",
     "analisis_opsi": {
       "A": "Menguji nilai tengah saja melewatkan kesalahan di tepi batas.",
       "B": "Angka kelipatan 10 di tengah tidak menguji celah batas `1` dan `100`.",
@@ -12246,7 +12246,7 @@ window.SKD_QUESTIONS = [
       "E": 5
     },
     "has_image": 0,
-    "pembahasan": "Hash Table / HashSet memetakan kunci memakai fungsi hash ke alamat bucket sehingga operasi pencarian (`lookup`), penyisipan, dan penghapusan memiliki kompleksitas rata-rata $O(1)$ (waktu konstan), jauh lebih cepat daripada Linked List/Array tak terurut $O(n)$ maupun Binary Search $O(\\log n)$.",
+    "pembahasan": "Hash Table / HashSet memetakan kunci memakai fungsi hash ke alamat bucket sehingga operasi pencarian (<code>lookup</code>), penyisipan, dan penghapusan memiliki kompleksitas rata-rata $O(1)$ (waktu konstan), jauh lebih cepat daripada Linked List/Array tak terurut $O(n)$ maupun Binary Search $O(\\log n)$.",
     "analisis_opsi": {
       "A": "Linked List membutuhkan iterasi berurutan dengan kompleksitas waktu $O(n)$.",
       "B": "Queue bersifat FIFO untuk antrean tugas, lookup tetap $O(n)$.",
@@ -12282,7 +12282,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Antrean job berurutan berdasarkan kedatangan memakai **Queue** yang berprinsip **FIFO (First In, First Out)**. Fitur pembatalan langkah terakhir (Undo/Backtracking/Call Stack) memakai **Stack** yang berprinsip **LIFO (Last In, First Out)**.",
+    "pembahasan": "Antrean job berurutan berdasarkan kedatangan memakai <strong>Queue</strong> yang berprinsip <strong>FIFO (First In, First Out)</strong>. Fitur pembatalan langkah terakhir (Undo/Backtracking/Call Stack) memakai <strong>Stack</strong> yang berprinsip <strong>LIFO (Last In, First Out)</strong>.",
     "analisis_opsi": {
       "A": "Terbalik antara manajemen antrean job dan riwayat undo.",
       "B": "Tree dan Graph dipakai untuk hierarki atau relasi jaringan simpul.",
@@ -12354,7 +12354,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Grafis Vektor (seperti SVG) tersusun dari persamaan matematis kurva/titik sehingga dapat diperbesar tak terbatas tanpa pecah dan berukuran sangat kecil untuk skema garis/ikon. Sementara foto alami/foto udara memiliki gradasi jutaan warna yang efisien dikompresi lossy modern memakai format **WebP** atau **JPEG**.",
+    "pembahasan": "Grafis Vektor (seperti SVG) tersusun dari persamaan matematis kurva/titik sehingga dapat diperbesar tak terbatas tanpa pecah dan berukuran sangat kecil untuk skema garis/ikon. Sementara foto alami/foto udara memiliki gradasi jutaan warna yang efisien dikompresi lossy modern memakai format <strong>WebP</strong> atau <strong>JPEG</strong>.",
     "analisis_opsi": {
       "A": "BMP dan TIFF tak terkompresi berukuran raksasa dan sangat lambat dimuat melalui web.",
       "B": "Resolusi raster 100px akan pecah di poster dan MIDI adalah protokol musik digital.",
@@ -12390,7 +12390,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "JWT (khususnya JWS — JSON Web Signature) terdiri dari tiga bagian dipisah titik: `Header.Payload.Signature`. Header dan Payload di-encode memakai Base64Url (BUKAN enkripsi!). Signature mencegah manipulasi isi payload, namun siapa pun yang memiliki token dapat mendecode dan membaca isi payload secara langsung.",
+    "pembahasan": "JWT (khususnya JWS — JSON Web Signature) terdiri dari tiga bagian dipisah titik: <code>Header.Payload.Signature</code>. Header dan Payload di-encode memakai Base64Url (BUKAN enkripsi!). Signature mencegah manipulasi isi payload, namun siapa pun yang memiliki token dapat mendecode dan membaca isi payload secara langsung.",
     "analisis_opsi": {
       "A": "Masa kedaluwarsa JWT diatur fleksibel melalui klaim `exp`.",
       "B": "Token diteruskan utuh melalui header HTTP `Authorization: Bearer <token>`.",
@@ -12409,7 +12409,7 @@ window.SKD_QUESTIONS = [
     "no": 333,
     "kategori": "SKB",
     "subkategori": "Tusi Kementan & BPLIP - Tugas Pokok BPLIP (Ditjen LIP)",
-    "soal": "Sesuai struktur organisasi Kementerian Pertanian Republik Indonesia di bawah Direktorat Jenderal Lahan dan Irigasi Pertanian (Ditjen LIP), unit pelaksana teknis seperti **Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) Kelas I Bandung** memiliki tugas pokok menyelenggarakan...",
+    "soal": "Sesuai struktur organisasi Kementerian Pertanian Republik Indonesia di bawah Direktorat Jenderal Lahan dan Irigasi Pertanian (Ditjen LIP), unit pelaksana teknis seperti <strong>Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) Kelas I Bandung</strong> memiliki tugas pokok menyelenggarakan...",
     "opsi": {
       "A": "Pengelolaan dan pengembangan lahan serta irigasi tersier pertanian",
       "B": "Penerbitan paspor dan perizinan impor daging beku di pelabuhan internasional",
@@ -12426,7 +12426,7 @@ window.SKD_QUESTIONS = [
       "E": 0
     },
     "has_image": 0,
-    "pembahasan": "Direktorat Jenderal Lahan dan Irigasi Pertanian (Ditjen LIP) Kementerian Pertanian bertugas merumuskan dan melaksanakan kebijakan di bidang lahan dan irigasi pertanian, dan unit pelaksana teknis operasionalnya yaitu Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) bertugas melaksanakan pengelolaan dan pengembangan lahan serta irigasi tersier pertanian.",
+    "pembahasan": "Direktorat Jenderal Lahan dan Irigasi Pertanian (Ditjen LIP) Kementerian Pertanian bertugas merumuskan dan melaksanakan kebijakan di bidang lahan dan irigasi pertanian, dan unit pelaksana teknis operasionalnya yaitu Balai Pengelolaan Lahan dan Irigasi Pertanian (BPLIP) bertugas melaksanakan pengelolaan dan pengembangan lahan serta irigasi tersier pertanian. Dasar hukum resmi organisasi dan tata kerja UPT BPLIP Kelas I/II diatur dalam <strong>Permentan Nomor 01 Tahun 2026</strong> (ditetapkan 21 Januari 2026).",
     "analisis_opsi": {
       "A": "Tepat! Sesuai tugas pokok BPLIP di bawah Ditjen Lahan dan Irigasi Pertanian Kementan.",
       "B": "Tugas imigrasi/karantina perdagangan lintas batas berada pada instansi berwenang terkait.",
@@ -12435,7 +12435,7 @@ window.SKD_QUESTIONS = [
       "E": "Pendidikan madrasah dan perguruan tinggi merupakan ranah Kemenag dan Kemendiktisaintek."
     },
     "tips": "Ingat fokus utama Ditjen LIP & BPLIP Kementan: pengelolaan & pengembangan LAHAN serta IRIGASI TERSIER pertanian.",
-    "sumber_nama": "Peraturan Menteri Pertanian tentang OTK Ditjen LIP & BPLIP",
+    "sumber_nama": "Permentan No. 01/2026 tentang OTK UPT Ditjen Lahan & Irigasi Pertanian (BPLIP)",
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-093"
@@ -12471,7 +12471,7 @@ window.SKD_QUESTIONS = [
       "E": "Menggabung koordinat dengan teks pemilik melanggar atomisitas 1NF sekaligus menyulitkan pemrosesan spasial."
     },
     "tips": "Data GIS instansi harus berkoordinat resmi (CRS jelas) + kode wilayah baku + metadata BIG sesuai Satu Data.",
-    "sumber_nama": "Fungsi BPLIP Ditjen LIP Kementan & Perpres No. 39/2019",
+    "sumber_nama": "Permentan No. 01/2026 (BPLIP Ditjen LIP) & Perpres No. 39/2019 (Satu Data)",
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-094"
@@ -12507,7 +12507,7 @@ window.SKD_QUESTIONS = [
       "E": "Digitalisasi cepat mengurangi kesalahan input dan mempercepat pelaporan Ditjen LIP."
     },
     "tips": "Fokus peran Prakom di instansi teknis = digitalisasi alur kerja tusi balai (survey mobile/offline GIS -> validasi data -> dashboard).",
-    "sumber_nama": "PermenPAN-RB 32/2020 & Fungsi SID BPLIP Kementan",
+    "sumber_nama": "PermenPAN-RB No. 32/2020 & Permentan No. 01/2026 (Fungsi SID BPLIP)",
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-095"
@@ -12543,7 +12543,7 @@ window.SKD_QUESTIONS = [
       "E": "Koordinasi dan kerja sama antar instansi justru merupakan salah satu fungsi wajib BPLIP."
     },
     "tips": "Integrasi lintas kementerian (Kementan x PU x Pemda) kuncinya: Master Data + Kode Referensi Tunggal + Standar Satuan Baku.",
-    "sumber_nama": "Fungsi BPLIP Kementan & Perpres 39/2019 (Standar Data)",
+    "sumber_nama": "Permentan No. 01/2026 (BPLIP) & Perpres No. 39/2019 (Standar Data)",
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-096"
@@ -12579,7 +12579,7 @@ window.SKD_QUESTIONS = [
       "E": "Grafik tanpa label dan tanpa dimensi wilayah melanggar prinsip visualisasi data BI."
     },
     "tips": "Dashboard BI Pimpinan = KPI agregat jelas + peta tematik kondisi per wilayah + filter interaktif, bukan log mentah atau SQL dump.",
-    "sumber_nama": "PermenPAN-RB 32/2020 (Business Intelligence) & Fungsi Monev BPLIP",
+    "sumber_nama": "PermenPAN-RB No. 32/2020 (BI) & Permentan No. 01/2026 (Monev BPLIP)",
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-097"
@@ -12615,7 +12615,7 @@ window.SKD_QUESTIONS = [
       "E": "Menutup portal informasi mengabaikan kewajiban pelayanan publik digital."
     },
     "tips": "Publik = informasi layanan & statistik agregat. NIK/kontak pribadi = wajib terproteksi RBAC & masking sesuai UU PDP!",
-    "sumber_nama": "UU PDP No. 27/2022 & Tata Kelola Layanan BPLIP Kementan",
+    "sumber_nama": "UU PDP No. 27/2022 & Permentan No. 01/2026 (Layanan BPLIP)",
     "sumber_url": "https://peraturan.bpk.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-098"
@@ -12687,7 +12687,7 @@ window.SKD_QUESTIONS = [
       "E": "Tepat! Memakai Aplikasi Umum (SRIKANDI) untuk persuratan dan hanya membuat/mengintegrasikan modul khusus untuk kebutuhan unik balai."
     },
     "tips": "Ingat aturan emas TIK Instansi: Urusan generik (surat/arsip) -> pakai Aplikasi Umum (SRIKANDI). Urusan teknis unik balai -> Aplikasi Khusus terintegrasi!",
-    "sumber_nama": "Perpres No. 95/2018 (SRIKANDI) & OTK BPLIP Kementerian Pertanian",
+    "sumber_nama": "Perpres No. 95/2018 (SRIKANDI) & Permentan No. 01/2026 (OTK BPLIP)",
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Kisi-Kisi SKB Prakom Ahli Pertama",
     "sumber_no_soal": "SKB-100"
@@ -13443,7 +13443,7 @@ window.SKD_QUESTIONS = [
       "E": "Menunjukkan ketidakseriusan dan kurangnya riset terhadap formasi yang dilamar."
     },
     "tips": "Sebelum wawancara BPLIP Kelas I Bandung, kuasai Tusi Ditjen LIP & BPLIP lalu hubungkan setiap skill TI Anda (SQL, GIS, integrasi API, keamanan, SPBE) ke output nyata balai!",
-    "sumber_nama": "OTK Ditjen Lahan & Irigasi Pertanian (Kementan) & PermenPAN-RB 32/2020",
+    "sumber_nama": "Permentan No. 01/2026 (OTK UPT Ditjen LIP/BPLIP) & PermenPAN-RB No. 32/2020",
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
     "sumber_no_soal": "SKB-121"

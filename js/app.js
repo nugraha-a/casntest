@@ -198,6 +198,14 @@
     calcOutSkdContrib: document.getElementById('calc-out-skd-contrib'),
     calcOutSkbContrib: document.getElementById('calc-out-skb-contrib'),
     calcOutFinal: document.getElementById('calc-out-final'),
+    kementanAsOfDate: document.getElementById('kementan-as-of-date'),
+    kementanActiveStage: document.getElementById('kementan-active-stage'),
+    kementanActiveDates: document.getElementById('kementan-active-dates'),
+    cdAdminVal: document.getElementById('cd-admin-val'),
+    cdSkdVal: document.getElementById('cd-skd-val'),
+    cdSkbVal: document.getElementById('cd-skb-val'),
+    kementanScheduleTbody: document.getElementById('kementan-schedule-tbody'),
+    btnToggleFullSchedule: document.getElementById('btn-toggle-full-schedule'),
     btnFontDec: document.getElementById('btn-font-dec'),
     btnFontReset: document.getElementById('btn-font-reset'),
     btnFontInc: document.getElementById('btn-font-inc'),
@@ -2223,7 +2231,7 @@
         return;
       }
       const script = document.createElement('script');
-      script.src = 'data/questions.js?v=20261207a';
+      script.src = 'data/questions.js?v=20261228a';
       script.onload = () => resolve();
       script.onerror = () => resolve();
       document.head.appendChild(script);
@@ -2346,7 +2354,7 @@
       });
 
       // 1. Cek versi data dan IndexedDB
-      const DATA_VERSION = 'v12_skb_praktik_wawancara_2026';
+      const DATA_VERSION = 'v13_kementan_20261228';
       const storedVer = localStorage.getItem('CAT_DB_DATA_VERSION');
       let binary = null;
       let previousSessionsBackup = [];
@@ -3718,6 +3726,121 @@
     if (DOM.calcOutFinal) DOM.calcOutFinal.textContent = totalIntegrasi.toFixed(2);
   }
 
+  // Official 27-Stage CPNS 2026 Schedule (Lampiran Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026, 21 Des 2026)
+  const KEMENTAN_SCHEDULE_2026 = [
+    { no: 1, title: 'Pengumuman Seleksi', range: '25 Nov – 09 Des 2026', start: '2026-11-25T00:00:00+07:00', end: '2026-12-09T23:59:59+07:00', key: false },
+    { no: 2, title: 'Pendaftaran Seleksi (diperpanjang dari 21 Des)', range: '27 Nov – 27 Des 2026', start: '2026-11-27T00:00:00+07:00', end: '2026-12-27T23:59:59+07:00', key: true },
+    { no: 3, title: 'Seleksi Administrasi', range: '27 Nov 2026 – 04 Jan 2027', start: '2026-11-27T00:00:00+07:00', end: '2027-01-04T23:59:59+07:00', key: true },
+    { no: 4, title: 'Pengumuman Hasil Seleksi Administrasi', range: '05 – 08 Jan 2027', start: '2027-01-05T00:00:00+07:00', end: '2027-01-08T23:59:59+07:00', key: true },
+    { no: 5, title: 'Masa Sanggah Administrasi', range: '09 – 11 Jan 2027', start: '2027-01-09T00:00:00+07:00', end: '2027-01-11T23:59:59+07:00', key: false },
+    { no: 6, title: 'Jawab Sanggah Administrasi', range: '09 – 13 Jan 2027', start: '2027-01-09T00:00:00+07:00', end: '2027-01-13T23:59:59+07:00', key: false },
+    { no: 7, title: 'Pengumuman Pasca Masa Sanggah', range: '14 – 16 Jan 2027', start: '2027-01-14T00:00:00+07:00', end: '2027-01-16T23:59:59+07:00', key: false },
+    { no: 8, title: 'Pemetaan Lokasi SKD CPNS', range: '17 – 22 Jan 2027', start: '2027-01-17T00:00:00+07:00', end: '2027-01-22T23:59:59+07:00', key: false },
+    { no: 9, title: 'Penjadwalan SKD CPNS', range: '23 – 26 Jan 2027', start: '2027-01-23T00:00:00+07:00', end: '2027-01-26T23:59:59+07:00', key: false },
+    { no: 10, title: 'Pengumuman Peserta, Waktu & Tempat SKD', range: '27 Jan – 01 Feb 2027', start: '2027-01-27T00:00:00+07:00', end: '2027-02-01T23:59:59+07:00', key: true },
+    { no: 11, title: 'Pelaksanaan SKD CPNS (CAT BKN)', range: '02 – 21 Feb 2027', start: '2027-02-02T00:00:00+07:00', end: '2027-02-21T23:59:59+07:00', key: true },
+    { no: 12, title: 'Pengolahan Nilai SKD CPNS', range: '17 – 28 Feb 2027', start: '2027-02-17T00:00:00+07:00', end: '2027-02-28T23:59:59+07:00', key: false },
+    { no: 13, title: 'Pengumuman Hasil SKD CPNS', range: '01 – 07 Mar 2027', start: '2027-03-01T00:00:00+07:00', end: '2027-03-07T23:59:59+07:00', key: true },
+    { no: 14, title: 'Pemetaan Titik Lokasi SKB CAT', range: '16 – 17 Mar 2027', start: '2027-03-16T00:00:00+07:00', end: '2027-03-17T23:59:59+07:00', key: false },
+    { no: 15, title: 'Pemilihan Titik Lokasi SKB CAT oleh Peserta', range: '18 – 20 Mar 2027', start: '2027-03-18T00:00:00+07:00', end: '2027-03-20T23:59:59+07:00', key: false },
+    { no: 16, title: 'Penjadwalan SKB CPNS dengan CAT', range: '21 – 23 Mar 2027', start: '2027-03-21T00:00:00+07:00', end: '2027-03-23T23:59:59+07:00', key: false },
+    { no: 17, title: 'Pengumuman Peserta, Waktu & Tempat SKB CAT', range: '24 – 29 Mar 2027', start: '2027-03-24T00:00:00+07:00', end: '2027-03-29T23:59:59+07:00', key: false },
+    { no: 18, title: 'Pelaksanaan SKB CPNS (CAT BKN)', range: '30 Mar – 06 Apr 2027', start: '2027-03-30T00:00:00+07:00', end: '2027-04-06T23:59:59+07:00', key: true },
+    { no: 19, title: 'Pelaksanaan SKB CPNS Non-CAT (slot nasional)', range: '03 – 12 Apr 2027', start: '2027-04-03T00:00:00+07:00', end: '2027-04-12T23:59:59+07:00', key: false },
+    { no: 20, title: 'Integrasi Nilai SKD dan SKB CPNS', range: '13 – 17 Apr 2027', start: '2027-04-13T00:00:00+07:00', end: '2027-04-17T23:59:59+07:00', key: false },
+    { no: 21, title: 'Pengumuman Hasil CPNS', range: '15 – 20 Apr 2027', start: '2027-04-15T00:00:00+07:00', end: '2027-04-20T23:59:59+07:00', key: true },
+    { no: 22, title: 'Masa Sanggah Hasil Akhir', range: '21 – 23 Apr 2027', start: '2027-04-21T00:00:00+07:00', end: '2027-04-23T23:59:59+07:00', key: false },
+    { no: 23, title: 'Jawab Sanggah Hasil Akhir', range: '21 – 24 Apr 2027', start: '2027-04-21T00:00:00+07:00', end: '2027-04-24T23:59:59+07:00', key: false },
+    { no: 24, title: 'Pengolahan Seleksi Hasil Sanggah', range: '25 – 28 Apr 2027', start: '2027-04-25T00:00:00+07:00', end: '2027-04-28T23:59:59+07:00', key: false },
+    { no: 25, title: 'Pengumuman Pasca Masa Sanggah Akhir', range: '29 Apr – 02 Mei 2027', start: '2027-04-29T00:00:00+07:00', end: '2027-05-02T23:59:59+07:00', key: false },
+    { no: 26, title: 'Pengisian DRH NIP CPNS', range: '03 – 17 Mei 2027', start: '2027-05-03T00:00:00+07:00', end: '2027-05-17T23:59:59+07:00', key: false },
+    { no: 27, title: 'Usul Penetapan NIP CPNS', range: '08 – 22 Mei 2027', start: '2027-05-08T00:00:00+07:00', end: '2027-05-22T23:59:59+07:00', key: false }
+  ];
+
+  let showAllKementanSchedule = false;
+
+  function formatDaysRemaining(nowMs, startIso, endIso) {
+    const startMs = Date.parse(startIso);
+    const endMs = Date.parse(endIso);
+    const dayMs = 86400000;
+    if (nowMs > endMs) return 'Selesai';
+    if (nowMs >= startMs) return 'Sedang Berjalan';
+    const days = Math.ceil((startMs - nowMs) / dayMs);
+    return `${days} hari lagi`;
+  }
+
+  function renderKementanScheduleTable(nowMs) {
+    if (!DOM.kementanScheduleTbody) return;
+    const rows = showAllKementanSchedule
+      ? KEMENTAN_SCHEDULE_2026
+      : KEMENTAN_SCHEDULE_2026.filter(item => item.key);
+    DOM.kementanScheduleTbody.innerHTML = rows.map(item => {
+      const startMs = Date.parse(item.start);
+      const endMs = Date.parse(item.end);
+      let statusCls = 'upcoming';
+      let statusText = 'Akan datang';
+      let rowCls = item.key ? 'is-key-stage' : '';
+      if (nowMs > endMs) {
+        statusCls = 'done';
+        statusText = 'Selesai';
+      } else if (nowMs >= startMs) {
+        statusCls = 'active';
+        statusText = 'Berjalan';
+        rowCls = (rowCls + ' is-active-stage').trim();
+      }
+      return `
+        <tr class="${rowCls}">
+          <td>${item.no}</td>
+          <td>${escapeHTML(item.title)}</td>
+          <td>${escapeHTML(item.range)}</td>
+          <td><span class="kementan-status-pill ${statusCls}">${statusText}</span></td>
+        </tr>
+      `;
+    }).join('');
+
+    if (DOM.btnToggleFullSchedule) {
+      DOM.btnToggleFullSchedule.textContent = showAllKementanSchedule
+        ? 'Tampilkan Tahap Utama (8)'
+        : 'Lihat Semua 27 Tahapan';
+      DOM.btnToggleFullSchedule.setAttribute('aria-expanded', showAllKementanSchedule ? 'true' : 'false');
+    }
+  }
+
+  function updateKementanScheduleUI() {
+    const now = new Date();
+    const nowMs = now.getTime();
+    if (DOM.kementanAsOfDate) {
+      DOM.kementanAsOfDate.textContent = now.toLocaleDateString('id-ID', {
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric'
+      });
+    }
+
+    const activeItems = KEMENTAN_SCHEDULE_2026.filter(
+      item => nowMs >= Date.parse(item.start) && nowMs <= Date.parse(item.end)
+    );
+    const currentItem = activeItems.length > 0
+      ? activeItems[activeItems.length - 1]
+      : KEMENTAN_SCHEDULE_2026.find(item => nowMs < Date.parse(item.start));
+
+    if (DOM.kementanActiveStage && DOM.kementanActiveDates) {
+      if (currentItem) {
+        DOM.kementanActiveStage.textContent = currentItem.title;
+        DOM.kementanActiveDates.textContent = currentItem.range;
+      } else {
+        DOM.kementanActiveStage.textContent = 'Rangkaian Seleksi Selesai';
+        DOM.kementanActiveDates.textContent = 'Mei 2027';
+      }
+    }
+
+    if (DOM.cdAdminVal) DOM.cdAdminVal.textContent = formatDaysRemaining(nowMs, '2027-01-05T00:00:00+07:00', '2027-01-08T23:59:59+07:00');
+    if (DOM.cdSkdVal) DOM.cdSkdVal.textContent = formatDaysRemaining(nowMs, '2027-02-02T00:00:00+07:00', '2027-02-21T23:59:59+07:00');
+    if (DOM.cdSkbVal) DOM.cdSkbVal.textContent = formatDaysRemaining(nowMs, '2027-03-30T00:00:00+07:00', '2027-04-06T23:59:59+07:00');
+
+    renderKementanScheduleTable(nowMs);
+  }
+
   async function pullLatestScoresToCalculator() {
     const sessions = await fetchHistoryFromSQLite();
     if (!sessions || sessions.length === 0) {
@@ -4000,6 +4123,12 @@
     }
     if (DOM.btnPullLatestScores) {
       DOM.btnPullLatestScores.addEventListener('click', pullLatestScoresToCalculator);
+    }
+    if (DOM.btnToggleFullSchedule) {
+      DOM.btnToggleFullSchedule.addEventListener('click', () => {
+        showAllKementanSchedule = !showAllKementanSchedule;
+        renderKementanScheduleTable(Date.now());
+      });
     }
     [DOM.calcSkdRaw, DOM.calcSkbCat, DOM.calcSkbCatWeight, DOM.calcSkbExtra].forEach(inp => {
       if (inp) inp.addEventListener('input', updateIntegrationCalculator);
@@ -4833,6 +4962,7 @@
 
     updateLandingSimConfigUI();
     updateIntegrationCalculator();
+    updateKementanScheduleUI();
 
     // Resume exam if reload occurred during active simulation
     if (hasPrevious && state.mode === 'simulasi' && !state.isFinished && state.timeRemaining > 0) {
