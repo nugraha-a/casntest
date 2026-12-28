@@ -59,16 +59,22 @@
     PACKAGES: {
       standar_2026: { label: 'SKD Standar 674/2026 (110 Soal)', shortLabel: 'SKD Standar 674/2026', stage: 'skd' },
       standar_2026_random: { label: 'SKD Standar 674/2026 Acak (110 Soal)', shortLabel: 'SKD Standar 674/2026 Acak', stage: 'skd' },
-      standar_2026_pool: { label: 'SKD Pool Resmi 674/2026 (236 Soal)', shortLabel: 'SKD Pool 674/2026', stage: 'skd' },
+      standar_2026_pool: { label: 'SKD Pool Resmi 674/2026 (291 Soal)', shortLabel: 'SKD Pool 674/2026', stage: 'skd' },
       fokus_2026: { label: 'SKD Fokus Kisi-Kisi Baru 2026 (130 Soal)', shortLabel: 'SKD Fokus 2026 (1–130)', stage: 'skd' },
-      bkn_v2: { label: 'SKD Arsip Resmi CAT BKN v2.0 (110 Soal)', shortLabel: 'SKD Arsip CAT BKN v2.0', stage: 'skd' },
+      bkn_v2_2026: { label: 'Simulasi Resmi CAT BKN v2.0 — 28 Des 2026 (110 Soal)', shortLabel: 'SKD BKN v2.0 (28 Des 2026)', stage: 'skd' },
+      bkn_v2: { label: 'SKD Arsip Resmi CAT BKN v2.0 Lama (110 Soal)', shortLabel: 'SKD Arsip CAT BKN v2.0', stage: 'skd' },
       skb_prakom: { label: 'SKB CAT BKN Pranata Komputer (100 Soal)', shortLabel: 'SKB CAT BKN', stage: 'skb' },
       skb_prakom_random: { label: 'SKB CAT BKN Pranata Komputer Acak (100 Soal)', shortLabel: 'SKB CAT Acak', stage: 'skb' },
       skb_praktik_wawancara: { label: 'SKB Praktik Coding/SQL & Wawancara Kementan (30 Soal)', shortLabel: 'Praktik/Wawancara Kementan', stage: 'skb' },
       skb_lengkap: { label: 'SKB Lengkap: CAT BKN + Praktik/Wawancara (130 Soal)', shortLabel: 'SKB Lengkap (130)', stage: 'skb' },
       skd_skb_210: { label: 'Gabungan Lengkap SKD + SKB (210 Soal)', shortLabel: 'Gabungan SKD+SKB', stage: 'skd_skb' },
-      all: { label: 'Semua Bank Soal Aktif (370 Soal: SKD + SKB)', shortLabel: 'Marathon SKD+SKB', stage: 'skd_skb' }
+      all: { label: 'Semua Bank Soal Aktif (433 Soal: SKD + SKB)', shortLabel: 'Marathon SKD+SKB', stage: 'skd_skb' }
     },
+    BKN_V2_2026_IDS: [
+      371, 372, 373, 374, 375, 146, 157, 376, 377, 378, 379, 380, 381, 382, 164, 144, 135, 383, 163, 141, 156, 384, 139, 385, 132, 386, 134, 387, 388, 131,
+      389, 390, 391, 180, 392, 187, 393, 185, 394, 395, 396, 397, 177, 398, 399, 188, 400, 401, 402, 181, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 186, 179, 174, 413, 414,
+      415, 231, 203, 416, 417, 198, 210, 232, 418, 217, 237, 419, 197, 196, 420, 225, 421, 230, 233, 240, 422, 199, 214, 423, 202, 221, 424, 425, 426, 219, 427, 428, 429, 235, 430, 215, 228, 234, 227, 208, 431, 201, 200, 432, 433
+    ],
     PASSING_GRADES: {
       TWK: 65,  // Nilai Ambang Batas TWK
       TIU: 80,  // Nilai Ambang Batas TIU
@@ -844,6 +850,13 @@
       : state.allActiveQuestions;
 
     if (!pool || pool.length === 0) return [];
+
+    if (packageKey === 'bkn_v2_2026') {
+      const lookup = new Map();
+      pool.forEach(q => lookup.set(Number(q.id), q));
+      const seq = CONFIG.BKN_V2_2026_IDS.map(id => lookup.get(id)).filter(Boolean);
+      return seq.length > 0 ? seq : pool.filter(q => q.id >= 371 && q.id <= 433);
+    }
 
     if (packageKey === 'bkn_v2') {
       const bkn = pool.filter(q => q.id >= 131 && q.id <= 240);
@@ -2231,7 +2244,7 @@
         return;
       }
       const script = document.createElement('script');
-      script.src = 'data/questions.js?v=20261228a';
+      script.src = 'data/questions.js?v=20261228b';
       script.onload = () => resolve();
       script.onerror = () => resolve();
       document.head.appendChild(script);
@@ -2354,7 +2367,7 @@
       });
 
       // 1. Cek versi data dan IndexedDB
-      const DATA_VERSION = 'v13_kementan_20261228';
+      const DATA_VERSION = 'v14_bkn_v2_20261228';
       const storedVer = localStorage.getItem('CAT_DB_DATA_VERSION');
       let binary = null;
       let previousSessionsBackup = [];
@@ -3883,12 +3896,13 @@
       ? buildQuestionSet(pkgKey, state.allActiveQuestions)
       : [];
     const fallbackCounts = {
+      bkn_v2_2026: 110,
       skb_praktik_wawancara: 30,
       skb_lengkap: 130,
       skb_prakom: 100,
       skb_prakom_random: 100,
       skd_skb_210: 210,
-      all: 370
+      all: 433
     };
     const totalCount = previewSet.length > 0
       ? previewSet.length

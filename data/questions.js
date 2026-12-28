@@ -1,8 +1,8 @@
 /**
  * BANK SOAL RESMI SKD & SKB CASN / CPNS (TWK, TIU, TKP, SKB)
- * Standar Simulasi CAT BKN, KepmenPAN-RB No. 674/2026, PermenPAN-RB No. 32/2020 & Permentan No. 01/2026
- * SKD: 240 Soal (ID 1-240) | SKB Pranata Komputer Ahli Pertama + Praktik/Wawancara Kementan: 130 Soal (ID 241-370)
- * Total: 370 Soal
+ * Standar Simulasi CAT BKN v2.0 (28 Des 2026), KepmenPAN-RB No. 674/2026, PermenPAN-RB No. 32/2020 & Permentan No. 01/2026
+ * SKD: 303 Soal | SKB Pranata Komputer Ahli Pertama + Praktik/Wawancara Kementan: 130 Soal
+ * Total: 433 Soal
  */
 
 window.SKD_QUESTIONS = [
@@ -13771,5 +13771,2278 @@ window.SKD_QUESTIONS = [
     "sumber_url": "https://www.pertanian.go.id",
     "sumber_halaman": "Skenario Wawancara BPLIP Bandung",
     "sumber_no_soal": "SKB-130"
+  },
+  {
+    "id": 371,
+    "no": 371,
+    "kategori": "TWK",
+    "subkategori": "Nasionalisme & Sejarah Kebangsaan (Lagu Kebangsaan)",
+    "soal": "Siapa pencipta lagu Indonesia Raya?",
+    "opsi": {
+      "A": "WR Supratman",
+      "B": "Ismail Marzuki",
+      "C": "Hj Yetti",
+      "D": "Bambang Tri",
+      "E": "Husein Mutahar"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Lagu kebangsaan Indonesia Raya diciptakan oleh Wage Rudolf (W.R.) Supratman dan pertama kali diperdengarkan pada Kongres Pemuda II tanggal 28 Oktober 1928 di Jakarta.",
+    "analisis_opsi": {
+      "A": "Tepat, W.R. Supratman adalah pencipta lagu kebangsaan Indonesia Raya.",
+      "B": "Ismail Marzuki adalah komponis lagu perjuangan lain seperti Halo-Halo Bandung dan Gugur Bunga.",
+      "C": "Bukan pencipta lagu Indonesia Raya.",
+      "D": "Bukan pencipta lagu Indonesia Raya.",
+      "E": "Husein Mutahar dikenal sebagai pencipta lagu Hari Merdeka (17 Agustus 1945) dan Syukur."
+    },
+    "tips": "Hafalkan tokoh pencipta lagu kebangsaan (W.R. Supratman) serta simbol negara dalam UU No. 24/2009.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q01"
+  },
+  {
+    "id": 372,
+    "no": 372,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Demokrasi & Gotong Royong",
+    "soal": "Prinsip-prinsip dasar demokrasi telah tercermin dalam kehidupan masyarakat desa terutama pada saat mengatasi pekerjaan yang membutuhkan tenaga bersama yaitu denga cara seperti di bawah ini. Kecuali ?",
+    "opsi": {
+      "A": "Partisipasi",
+      "B": "Berdoa",
+      "C": "Sumbangan",
+      "D": "Gotong royong",
+      "E": "Kerja bakti"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Bentuk kerja sama bersama yang membutuhkan tenaga/sumber daya kolektif dalam masyarakat desa mencakup partisipasi, sumbangan, gotong royong, dan kerja bakti. Berdoa merupakan aktivitas spiritual pribadi/kolektif yang tidak termasuk kerja tenaga bersama.",
+    "analisis_opsi": {
+      "A": "Partisipasi merupakan wujud keterlibatan aktif warga.",
+      "B": "Tepat sebagai pengecualian ('Kecuali'): berdoa bukan aktivitas pengerahan tenaga bersama.",
+      "C": "Sumbangan merupakan bentuk kontribusi nyata kolektif.",
+      "D": "Gotong royong adalah ciri khas demokrasi desa.",
+      "E": "Kerja bakti merupakan pelaksanaan tenaga bersama."
+    },
+    "tips": "Perhatikan kata kunci negatif ('Kecuali') pada akhir kalimat soal agar tidak memilih opsi yang justru benar.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q02"
+  },
+  {
+    "id": 373,
+    "no": 373,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Demokrasi & Partisipasi Publik",
+    "soal": "Dalam pembangunan fasilitas publik, pemerintah membuka ruang konsultasi dan menerima masukan dari masyarakat. Berbagai kelompok masyarakat memberikan kritik dan saran secara santun berdasarkan data yang valid. Nilai kebangsaan yang paling tercermin dari kondisi tersebut adalah ...",
+    "opsi": {
+      "A": "Dominasi kelompok masyarakat terhadap pemerintah.",
+      "B": "Penghapusan kewenangan pemerintah dalam pengambilan keputusan.",
+      "C": "Kebebasan tanpa batas dalam menyampaikan pendapat.",
+      "D": "Penyerahan seluruh tanggung jawab pembangunan kepada masyarakat.",
+      "E": "Pelaksanaan demokrasi yang mendorong partisipasi warga negara dalam pembangunan."
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Ruang konsultasi publik serta kritik/saran santun berbasis data valid mencerminkan demokrasi partisipatif yang melibatkan warga negara dalam proses pembangunan.",
+    "analisis_opsi": {
+      "A": "Konsultasi publik bukan berarti dominasi sepihak masyarakat.",
+      "B": "Kewenangan keputusan tetap pada pemerintah sesuai aturan hukum.",
+      "C": "Kritik santun berbasis data justru menunjukkan kebebasan bertanggung jawab, bukan tanpa batas.",
+      "D": "Tanggung jawab pembangunan tidak seluruhnya dilepas ke masyarakat.",
+      "E": "Tepat! Partisipasi warga yang konstruktif adalah esensi demokrasi Pancasila."
+    },
+    "tips": "Pilih opsi yang seimbang antara hak partisipasi warga dan akuntabilitas pemerintah.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q03"
+  },
+  {
+    "id": 374,
+    "no": 374,
+    "kategori": "TWK",
+    "subkategori": "Bela Negara & Etika Digital (Adaptasi Teknologi)",
+    "soal": "Sisi negatif yang harus dihindari dalam menyongsong kemajuan teknologi dewasa ini adalah ...",
+    "opsi": {
+      "A": "Pro aktif",
+      "B": "Eksklusivisme",
+      "C": "Kuriositas",
+      "D": "Adaptif",
+      "E": "Profesionalisme"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Eksklusivisme (sikap tertutup, menolak perbedaan atau enggan berinteraksi lintas kelompok) adalah sisi negatif yang harus dihindari dalam menyongsong kemajuan teknologi; opsi lain justru sikap positif.",
+    "analisis_opsi": {
+      "A": "Pro aktif adalah sikap positif dalam memanfaatkan teknologi.",
+      "B": "Tepat! Eksklusivisme bersifat negatif dan bertentangan dengan semangat inklusi & Bhinneka Tunggal Ika.",
+      "C": "Kuriositas (rasa ingin tahu) mendorong inovasi.",
+      "D": "Adaptif adalah kunci bertahan di era perubahan teknologi.",
+      "E": "Profesionalisme adalah sikap kerja positif."
+    },
+    "tips": "Kenali dikotomi makna kata: proaktif, kuriositas, adaptif, profesional = positif; eksklusivisme = negatif.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q04"
+  },
+  {
+    "id": 375,
+    "no": 375,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Bhinneka Tunggal Ika (Toleransi)",
+    "soal": "Toleransi antar umat beragama yang diperbolehkan adalah dengan cara...",
+    "opsi": {
+      "A": "Menghadiri peribadatan di rumah ibadah yang berlainan agama",
+      "B": "Aktif dalam kegiatan ritual umat beragama lain",
+      "C": "Menghadiri kegiatan seremonial penganut agama lain",
+      "D": "Turut berdoa bersama-sama dalam satu rumah ibadah",
+      "E": "Mengatur tata cara beribadah secara bersama"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Catatan arsip BKN: batas toleransi antarumat beragama pada soal klasik ini merujuk pada menghormati/menghadiri kegiatan seremonial sosial (non-ritual ibadah) tanpa mencampuradukkan tata cara peribadatan maupun keyakinan teologis.",
+    "analisis_opsi": {
+      "A": "Turut dalam peribadatan di rumah ibadah agama lain sering dinilai melampaui batas toleransi keyakinan.",
+      "B": "Ikut aktif dalam ritual ibadah agama lain bertentangan dengan batas keyakinan masing-masing.",
+      "C": "Tepat dalam konteks soal klasik BKN: menghadiri acara seremonial/sosial kemasyarakatan.",
+      "D": "Berdoa bersama dalam ritual satu rumah ibadah dianggap sinkretisme pada soal baku.",
+      "E": "Tata cara ibadah bersifat otonom masing-masing agama."
+    },
+    "tips": "Bedakan dimensi sosial (seremonial, saling menghormati) vs dimensi akidah/ritual ibadah dalam soal toleransi.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q05"
+  },
+  {
+    "id": 376,
+    "no": 376,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Demokrasi & Tata Kelola Negara",
+    "soal": "Kebutuhan dan keinginan rakyat merupakan salah satu aspek terpenting di dalam menjalankan sistem demokrasi, karena berkaitan langsung dengan cita-cita dari ....",
+    "opsi": {
+      "A": "Trias Politica",
+      "B": "Aktifitas Yudikatif",
+      "C": "Aktifitas Eksekutif",
+      "D": "Model Pemilihan Umum",
+      "E": "Model Tata Kelola Negara"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam sistem demokrasi, perhatian terhadap kebutuhan dan keinginan rakyat berkaitan langsung dengan tujuan/cita-cita tata kelola negara (good governance) yang melayani kepentingan rakyat sebagai pemegang kedaulatan.",
+    "analisis_opsi": {
+      "A": "Trias Politica mengatur pemisahan kekuasaan, bukan langsung kebutuhan rakyat.",
+      "B": "Yudikatif berfokus pada kekuasaan kehakiman.",
+      "C": "Eksekutif hanya satu cabang pelaksana pemerintahan.",
+      "D": "Pemilu adalah mekanisme prosedural, bukan keseluruhan cita-cita tata kelola.",
+      "E": "Tepat! Cita-cita tata kelola negara demokratis berorientasi pada aspirasi dan kesejahteraan rakyat."
+    },
+    "tips": "Kaitkan 'kebutuhan dan keinginan rakyat' dengan konsep menyeluruh 'tata kelola negara'.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q08"
+  },
+  {
+    "id": 377,
+    "no": 377,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - UUD 1945 (Pasal 29 Ayat 2)",
+    "soal": "Pasal 29 UUD 1945 ayat (2) menyatakan negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan beribadat menurut agama dan kepercayaannya itu. Oleh karena itu kebebasan beragama diartikan sebagai?",
+    "opsi": {
+      "A": "Kebebasan yang bersumber pada martabat manusia sebagai mahluk ciptaan Tuhan",
+      "B": "Kebebasan untuk menentukan dan memilih agama yang dianut serta berpindah-pindah",
+      "C": "Kebebasan dalam menjalankan ibadah kapan saja dan dimana saja",
+      "D": "Kebebasan melakukan penyembahan dan membentuk aliran baru keagamaan",
+      "E": "Kebebasan memeluk atau tidak memeluk salah satu agama resmi"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Kebebasan beragama dalam Pancasila (Sila ke-1) dan Pasal 29 ayat (2) UUD 1945 dipahami sebagai hak asasi yang melekat dan bersumber pada martabat manusia sebagai makhluk ciptaan Tuhan Yang Maha Esa, bukan kebebasan mutlak tanpa tanggung jawab.",
+    "analisis_opsi": {
+      "A": "Tepat! Hak beragama bersumber pada martabat kemanusiaan ciptaan Tuhan.",
+      "B": "Konteks konstitusional Indonesia menekankan hak beragama beradab, bukan penekanan berpindah-pindah tanpa norma.",
+      "C": "Pelaksanaan ibadah tetap menghormati ketertiban umum dan hak orang lain.",
+      "D": "Pembentukan aliran baru tidak serta merta tanpa batas hukum/ketertiban.",
+      "E": "Pancasila berasaskan Ketuhanan Yang Maha Esa sehingga tidak mengakui ateisme sebagai dasar negara."
+    },
+    "tips": "Pahami Pasal 29 ayat (2) UUD 1945 dalam kerangka Sila ke-1 Pancasila dan hak kodrati manusia.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q09"
+  },
+  {
+    "id": 378,
+    "no": 378,
+    "kategori": "TWK",
+    "subkategori": "Bahasa Indonesia - Ide Pokok Paragraf",
+    "soal": "Perhatikan paragraf berikut! Membaca buku secara rutin dapat meningkatkan wawasan dan kemampuan berpikir kritis. Selain itu, membaca juga membantu seseorang memperkaya kosakata dan meningkatkan kemampuan komunikasi. Oleh karena itu, budaya membaca perlu ditanamkan sejak usia dini. Ide pokok paragraf tersebut adalah?",
+    "opsi": {
+      "A": "Membaca meningkatkan kosakata.",
+      "B": "Membaca meningkatkan kemampuan komunikasi.",
+      "C": "Pentingnya menanamkan budaya membaca sejak dini.",
+      "D": "Manfaat membaca bagi pengembangan diri.",
+      "E": "Cara meningkatkan kemampuan berpikir kritis."
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Paragraf tersebut menggunakan penanda simpulan 'Oleh karena itu' di kalimat terakhir (paragraf induktif), sehingga gagasan utama/simpulan pokoknya berada pada kalimat akhir: pentingnya menanamkan budaya membaca sejak dini.",
+    "analisis_opsi": {
+      "A": "Merupakan kalimat penjelas (rincian manfaat).",
+      "B": "Merupakan kalimat penjelas (rincian manfaat).",
+      "C": "Tepat! Kalimat simpulan induktif ('Oleh karena itu...') menegaskan ide pokok paragraf.",
+      "D": "Mencerminkan rincian dua kalimat awal sebagai pendukung simpulan akhir (catatan: kerap menjadi pengecoh kuat pada soal ide pokok).",
+      "E": "Tidak dibahas sebagai cara khusus di paragraf."
+    },
+    "tips": "Perhatikan konjungsi simpulan ('Oleh karena itu', 'Dengan demikian', 'Jadi') di akhir paragraf untuk menentukan ide pokok induktif.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q10"
+  },
+  {
+    "id": 379,
+    "no": 379,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - UUD 1945 (Negara Hukum & Era Digital)",
+    "soal": "Di era digital, tidak jarang suatu kasus hukum baru mendapatkan perhatian serius dan penanganan yang cepat setelah menjadi viral di media sosial. Fenomena tersebut dapat menimbulkan persepsi tertentu di masyarakat. Berdasarkan prinsip negara hukum, kondisi yang paling perlu menjadi perhatian adalah ....",
+    "opsi": {
+      "A": "Masyarakat menjadi lebih aktif menggunakan media sosial untuk mencari hiburan",
+      "B": "Penegakan hukum berpotensi dianggap tidak konsisten apabila respons lebih dipengaruhi tekanan opini publik daripada prinsip keadilan dan prosedur hukum",
+      "C": "Seluruh kasus hukum harus diselesaikan melalui media sosial sebelum diproses oleh aparat",
+      "D": "Viralitas suatu kasus merupakan syarat utama agar seseorang memperoleh keadilan",
+      "E": "Media sosial dapat menggantikan fungsi lembaga penegak hukum"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Sesuai prinsip negara hukum (Pasal 1 ayat 3 UUD 1945), aparat wajib memproses hukum secara konsisten berdasarkan fakta, bukti, dan prosedur hukum — bukan karena tekanan viralitas media sosial.",
+    "analisis_opsi": {
+      "A": "Tidak relevan dengan isu konsistensi penegakan hukum.",
+      "B": "Tepat! Risiko ketidakkonsistenan dan trial by social media mengancam prinsip rule of law.",
+      "C": "Bertentangan dengan sistem peradilan pidana resmi.",
+      "D": "Keadilan tidak boleh bergantung pada viralitas.",
+      "E": "Media sosial tidak dapat menggantikan lembaga penegak hukum."
+    },
+    "tips": "Pada soal TWK negara hukum di era digital, pilih opsi yang menegaskan prosedur hukum & keadilan objektif di atas tekanan viral.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q11"
+  },
+  {
+    "id": 380,
+    "no": 380,
+    "kategori": "TWK",
+    "subkategori": "Integritas & Negara Hukum (Pasal 1 Ayat 3 UUD 1945)",
+    "soal": "Penggunaan dokumen negara palsu seperti ijazah, paspor, atau sertifikat tanah diatur ketat dalam hukum pidana (Pasal 263/264 KUHP). Dilihat dari prinsip negara hukum (rule of law) sesuai Pasal 1 Ayat (3) UUD 1945, dampak mendasar pemalsuan dokumen negara oleh pejabat publik terhadap legitimasi tata kelola pemerintahan adalah ....",
+    "opsi": {
+      "A": "Mendorong munculnya regulasi baru yang membatasi hak pendidikan warga negara",
+      "B": "Menurunkan daya saing ekonomi nasional di tingkat internasional",
+      "C": "Mencederai kepastian hukum dan meruntuhkan kepercayaan publik (public trust) terhadap keabsahan produk hukum negara",
+      "D": "Mengakibatkan pembatalan seluruh keputusan tata usaha negara yang dibuat oleh pejabat tersebut secara otomatis tanpa proses peradilan",
+      "E": "Menyebabkan hilangnya status kewarganegaraan pelaku secara permanen"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pemalsuan dokumen negara oleh pejabat publik menghancurkan kepastian hukum serta meruntuhkan kepercayaan publik (public trust) terhadap keabsahan produk administrasi dan hukum negara.",
+    "analisis_opsi": {
+      "A": "Hak pendidikan warga tidak dibatasi oleh pemalsuan dokumen.",
+      "B": "Bukan dampak mendasar langsung pada legitimasi tata kelola hukum.",
+      "C": "Tepat! Kepastian hukum dan public trust adalah fondasi legitimasi negara hukum.",
+      "D": "Pembatalan KTUN tetap mengikuti prosedur hukum/PTUN, tidak otomatis seluruh keputusan sebelumnya batal.",
+      "E": "Pemalsuan dokumen tidak otomatis mencabut status kewarganegaraan."
+    },
+    "tips": "Integritas pejabat + pemalsuan dokumen negara selalu berdampak langsung pada kepastian hukum dan public trust.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q12"
+  },
+  {
+    "id": 381,
+    "no": 381,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Bhinneka Tunggal Ika (Kerukunan Beragama)",
+    "soal": "Toleransi dalam kehidupan antar umat beragama berarti...",
+    "opsi": {
+      "A": "Persebaran agama dapat dilakukan kepada siapa saja dan dimana saja",
+      "B": "Setiap agama memiliki tujuan dan cara ibadah yang sama kepada Tuhan",
+      "C": "Tersedianya tempat beribadah bagi semua umat beragama dan berdekatan",
+      "D": "Setiap orang boleh berganti dan berpindah agama setiap saat bila dikehendaki",
+      "E": "Menghargai aktivitas inter dan umat beragama serta pemerintah"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam konsep tri kerukunan umat beragama di Indonesia, toleransi mencakup sikap saling menghargai aktivitas intern umat beragama, antarumat beragama, serta antara umat beragama dengan pemerintah.",
+    "analisis_opsi": {
+      "A": "Penyebaran agama tetap terikat norma penghormatan & tidak memaksakan kepada pemeluk agama lain.",
+      "B": "Setiap agama memiliki ajaran dan tata cara ibadah khas yang berbeda.",
+      "C": "Pendirian rumah ibadah memiliki ketentuan tersendiri dan bukan definisi toleransi.",
+      "D": "Bukan inti definisi tri kerukunan beragama.",
+      "E": "Tepat! Mencerminkan prinsip Tri Kerukunan Umat Beragama di Indonesia."
+    },
+    "tips": "Ingat konsep Tri Kerukunan Umat Beragama: intern, antar, dan bersama pemerintah.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q13"
+  },
+  {
+    "id": 382,
+    "no": 382,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Pancasila (Keadilan Sosial)",
+    "soal": "Pemerintah berencana mengalokasikan anggaran besar untuk pembangunan jalan menuju kawasan industri baru. Namun, pada saat yang sama, banyak sekolah di daerah terpencil yang mengalami kerusakan berat dan kekurangan sarana belajar. Dalam perspektif nilai Pancasila dan tujuan pembangunan nasional, kebijakan yang paling mencerminkan keseimbangan antara pertumbuhan ekonomi dan keadilan sosial adalah ....",
+    "opsi": {
+      "A": "Mengutamakan pembangunan kawasan industri karena dapat meningkatkan penerimaan negara dalam waktu singkat.",
+      "B": "Menunda seluruh proyek ekonomi hingga seluruh sekolah di Indonesia memiliki fasilitas yang sama.",
+      "C": "Mengalokasikan anggaran secara proporsional dengan tetap memperbaiki infrastruktur pendidikan di daerah tertinggal.",
+      "D": "Menyerahkan seluruh urusan pendidikan kepada pemerintah daerah karena merupakan bentuk otonomi daerah.",
+      "E": "Memfokuskan pembangunan pada daerah yang telah maju agar pertumbuhan ekonomi nasional lebih cepat."
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Keseimbangan antara pertumbuhan ekonomi (kawasan industri) dan keadilan sosial (pendidikan daerah terpencil) diwujudkan melalui pengalokasian anggaran yang proporsional dan merata.",
+    "analisis_opsi": {
+      "A": "Terlalu mengutamakan ekonomi dan mengabaikan ketimpangan pendidikan.",
+      "B": "Menunda seluruh proyek ekonomi juga tidak realistis dan menghambat pertumbuhan.",
+      "C": "Tepat! Menggabungkan pertumbuhan ekonomi dan pemerataan pelayanan dasar secara proporsional.",
+      "D": "Melempar tanggung jawab penuh tanpa koordinasi pusat-daerah tidak tepat.",
+      "E": "Memperparah kesenjangan antara wilayah maju dan tertinggal."
+    },
+    "tips": "Dalam soal dilema kebijakan TWK, hindari opsi ekstrem 'seluruhnya' atau 'menunda total' — pilih keseimbangan proporsional.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q14"
+  },
+  {
+    "id": 383,
+    "no": 383,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Demokrasi & Akuntabilitas Publik",
+    "soal": "Dalam suatu negara, partisipasi masyarakat dalam mengawasi kebijakan publik sangat rendah. Akibatnya, banyak program pemerintah tidak dievaluasi secara kritis oleh publik. Namun, pemerintah tetap memiliki sistem pengawasan internal yang berjalan baik. Pernyataan yang tepat untuk ilustrasi tersebut adalah ....",
+    "opsi": {
+      "A": "Pengawasan masyarakat tidak diperlukan selama ada pengawasan internal pemerintah.",
+      "B": "Rendahnya partisipasi masyarakat pasti menyebabkan kegagalan seluruh program pemerintah.",
+      "C": "Pengawasan masyarakat lebih penting daripada seluruh sistem pengawasan negara.",
+      "D": "Pengawasan internal dapat membantu akuntabilitas, tetapi partisipasi masyarakat tetap penting sebagai mekanisme kontrol demokratis.",
+      "E": "Demokrasi tidak memerlukan keterlibatan masyarakat dalam kebijakan publik."
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pengawasan internal pemerintah tetap penting untuk akuntabilitas birokrasi, tetapi dalam demokrasi partisipasi masyarakat tetap dibutuhkan sebagai kontrol eksternal yang konstruktif.",
+    "analisis_opsi": {
+      "A": "Pengawasan internal saja tidak menggantikan peran kontrol publik dalam demokrasi.",
+      "B": "Terlalu absolut ('pasti menyebabkan kegagalan seluruh program').",
+      "C": "Keduanya saling melengkapi, bukan saling meniadakan.",
+      "D": "Tepat! Kombinasi pengawasan internal dan partisipasi masyarakat menjaga akuntabilitas demokratis.",
+      "E": "Bertentangan dengan prinsip dasar demokrasi."
+    },
+    "tips": "Waspadai kata ekstrem seperti 'tidak diperlukan', 'pasti seluruhnya', atau 'lebih penting daripada seluruh'.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q18"
+  },
+  {
+    "id": 384,
+    "no": 384,
+    "kategori": "TWK",
+    "subkategori": "Integritas & Tata Kelola Pemerintahan (Anti-Nepotisme)",
+    "soal": "Dalam penyelenggaraan pemerintahan, pengangkatan pejabat seharusnya didasarkan pada kompetensi, integritas, dan profesionalisme. Praktik nepotisme yang lebih mengutamakan hubungan keluarga atau kedekatan pribadi dibanding kemampuan dapat membahayakan kehidupan berbangsa dan bernegara karena ....",
+    "opsi": {
+      "A": "Dapat menyebabkan kecemburuan sosial di masyarakat",
+      "B": "Meningkatkan loyalitas aparatur terhadap pemerintah",
+      "C": "Mengurangi persaingan dalam birokrasi pemerintahan",
+      "D": "Menurunkan kualitas pelayanan publik dan merusak prinsip keadilan serta profesionalisme",
+      "E": "Mempermudah koordinasi antar pejabat negara"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Nepotisme mengabaikan sistem merit (kompetensi, integritas, profesionalisme), sehingga berdampak menurunkan kualitas pelayanan publik serta merusak prinsip keadilan.",
+    "analisis_opsi": {
+      "A": "Benar sebagian, tetapi bukan dampak struktural utama terhadap kinerja pemerintahan.",
+      "B": "Loyalitas berbasis kedekatan pribadi justru merusak profesionalisme ASN.",
+      "C": "Mengurangi persaingan sehat adalah dampak negatif, bukan hal baik.",
+      "D": "Tepat! Merusak prinsip meritokrasi, keadilan, dan mutu pelayanan publik.",
+      "E": "Justru menghambat transparansi dan koordinasi objektif."
+    },
+    "tips": "Anti-KKN dalam TWK selalu dikaitkan dengan sistem merit, keadilan, dan kualitas pelayanan publik.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q22"
+  },
+  {
+    "id": 385,
+    "no": 385,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Pancasila (Sila ke-1)",
+    "soal": "Apa makna sila pertama Pancasila?",
+    "opsi": {
+      "A": "Tuhan Yang Maha Esa",
+      "B": "Kemanusiaan yang adil dan beradab",
+      "C": "Persatuan Indonesia",
+      "D": "Keadilan sosial",
+      "E": "Musyawarah"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Sila pertama Pancasila berbunyi 'Ketuhanan Yang Maha Esa', menegaskan pengakuan bangsa Indonesia terhadap Tuhan Yang Maha Esa.",
+    "analisis_opsi": {
+      "A": "Tepat! Mencerminkan Sila ke-1 Pancasila.",
+      "B": "Isi Sila ke-2.",
+      "C": "Isi Sila ke-3.",
+      "D": "Isi Sila ke-5.",
+      "E": "Isi Sila ke-4."
+    },
+    "tips": "Pastikan hafal urutan dan makna kelima sila Pancasila.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q24"
+  },
+  {
+    "id": 386,
+    "no": 386,
+    "kategori": "TWK",
+    "subkategori": "Nasionalisme & Keragaman Budaya (Wujud Kebudayaan)",
+    "soal": "Kebudayaan rohaniah atau imaterial culture meluputi ....",
+    "opsi": {
+      "A": "karya dan cipta",
+      "B": "cipta dan rasa",
+      "C": "rasa dan karya",
+      "D": "cipta dan karsa",
+      "E": "karya dan karsa"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Dalam pembagian kebudayaan klasik pada soal PPKn/sosiologi Indonesia: kebudayaan rohaniah (imaterial culture) meliputi cipta dan rasa (serta karsa), sedangkan karya mencerminkan kebudayaan jasmaniah/material.",
+    "analisis_opsi": {
+      "A": "Mengandung 'karya' (kebudayaan material/jasmaniah).",
+      "B": "Tepat! Cipta dan rasa sama-sama merupakan unsur kebudayaan rohaniah (imaterial).",
+      "C": "Mengandung 'karya' (material).",
+      "D": "Catatan: 'cipta dan karsa' secara filosofis juga non-material; pada soal arsip BKN pasangan yang dipakai merujuk cipta dan rasa.",
+      "E": "Mengandung 'karya' (material)."
+    },
+    "tips": "Eliminasi semua opsi yang memuat kata 'karya' jika ditanya kebudayaan rohaniah/imaterial.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q26"
+  },
+  {
+    "id": 387,
+    "no": 387,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Demokrasi & Ruang Publik",
+    "soal": "Dalam sistem demokrasi, penggunaan kekuasaan untuk menekan atau mengkriminalisasi tokoh yang memiliki pandangan berbeda dengan elite politik dapat menimbulkan dampak jangka panjang bagi kehidupan berbangsa dan bernegara. Salah satu dampak yang paling berbahaya adalah ....",
+    "opsi": {
+      "A": "Meningkatnya kehati-hatian tokoh masyarakat dalam menyampaikan kritik",
+      "B": "Terciptanya stabilitas politik karena berkurangnya oposisi",
+      "C": "Munculnya rasa takut para putra terbaik bangsa untuk terlibat dalam pemerintahan",
+      "D": "Menguatnya kewibawaan pemerintah di mata masyarakat",
+      "E": "Berkurangnya dinamika politik dalam demokrasi"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Kriminalisasi terhadap perbedaan pandangan menciptakan efek gentar (chilling effect) sehingga talenta/putra terbaik bangsa enggan terlibat dalam pemerintahan dan ruang kebijakan publik.",
+    "analisis_opsi": {
+      "A": "Kurang menangkap risiko struktural jangka panjang paling berbahaya.",
+      "B": "Bukan stabilitas sehat melainkan pembungkaman demokrasi.",
+      "C": "Tepat! Dampak jangka panjang paling berbahaya menurut soal baku TWK ini adalah ketakutan SDM terbaik untuk berkontribusi.",
+      "D": "Justru meruntuhkan legitimasi dan kewibawaan pemerintah.",
+      "E": "Benar sebagian namun lebih sempit dibanding kehilangan kontribusi putra terbaik bangsa."
+    },
+    "tips": "Kriminalisasi oposisi merusak regenerasi kepemimpinan dan keberanian berpikir kritis anak bangsa.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q28"
+  },
+  {
+    "id": 388,
+    "no": 388,
+    "kategori": "TWK",
+    "subkategori": "Empat Konsensus Kebangsaan - Perbandingan Sistem Pemerintahan",
+    "soal": "Di antara pernyataan berikut yang tidak tepat berkaitan dengan sistem pemerintahan di Amerika Serikat adalah ...",
+    "opsi": {
+      "A": "Bentuk negara federasi",
+      "B": "Presiden hanya sebagai simbol negara saja",
+      "C": "Menerapkan sistem pemerintahan presidensial",
+      "D": "Terdapat pemisahan yang keras antara lembaga legislatif, eksekutif, dan yudikatif",
+      "E": "Pemilihan presiden dan wakil presiden dalam satu paket secara langsung"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Amerika Serikat menganut sistem pemerintahan presidensial: Presiden berkedudukan sekaligus sebagai kepala negara dan kepala pemerintahan (memiliki kekuasaan eksekutif penuh), BUKAN hanya simbol negara.",
+    "analisis_opsi": {
+      "A": "Benar: AS berbentuk negara federasi (serikat).",
+      "B": "Tepat sebagai pernyataan TIDAK tepat! Presiden hanya simbol negara adalah ciri sistem parlementer (kepala negara seremonial).",
+      "C": "Benar: AS menerapkan sistem presidensial.",
+      "D": "Benar: pemisahan kekuasaan tegas (checks and balances).",
+      "E": "Benar: Presiden dan Wakil Presiden dipilih dalam satu paket."
+    },
+    "tips": "Ingat ciri Presidensial: Presiden = Kepala Negara + Kepala Pemerintahan. Ciri Parlementer: Kepala Negara hanya simbol.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q29"
+  },
+  {
+    "id": 389,
+    "no": 389,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Figural - Ketidaksamaan Gambar",
+    "soal": "Manakah gambar yang memiliki prinsip, pola, atau karakteristik yang berbeda dibandingkan gambar lainnya?",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 1,
+    "pembahasan": "Perhatikan lengkungan luar pada trapesium: pada opsi A, B, C, dan D, lengkungan membungkus 2 sisi (menjangkau 3 titik sudut trapesium). Sedangkan pada opsi E, lengkungan kecil hanya menempel di 1 sisi miring (2 titik sudut) sehingga tidak sesuai pola.",
+    "analisis_opsi": {
+      "A": "Lengkungan membungkus 2 sisi (3 titik sudut).",
+      "B": "Lengkungan membungkus 2 sisi (3 titik sudut).",
+      "C": "Lengkungan membungkus 2 sisi (3 titik sudut).",
+      "D": "Lengkungan membungkus 2 sisi (3 titik sudut).",
+      "E": "Tepat! Hanya E yang lengkungannya menempel pada 1 sisi saja (2 titik sudut)."
+    },
+    "tips": "Arsip Pra-2026: pada soal ketidaksamaan gambar, hitung berapa titik sudut/sisi yang dilewati kurva sebelum melihat rotasi.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q31",
+    "image_data": "<img src='assets/bkn/bkn2026_Q31_stem_0.jpg' class='question-image-main' alt='Gambar Soal BKN 31'>"
+  },
+  {
+    "id": 390,
+    "no": 390,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Deret Angka",
+    "soal": "Suatu seri angka sebagai berikut: 5, 7, 11, 19, 35, ...., seri selanjutnya adalah ....",
+    "opsi": {
+      "A": "67, 131",
+      "B": "45, 120",
+      "C": "42, 110",
+      "D": "40, 100",
+      "E": "38, 95"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pola selisih berlipat ganda: 5 (+2) → 7 (+4) → 11 (+8) → 19 (+16) → 35 (+32) → 67 (+64) → 131.",
+    "analisis_opsi": {
+      "A": "Tepat! 35+32=67 dan 67+64=131.",
+      "B": "Selisih tidak membentuk pangkat dua.",
+      "C": "Selisih tidak sesuai pola +2, +4, +8, ...",
+      "D": "Tidak sesuai pola.",
+      "E": "Tidak sesuai pola."
+    },
+    "tips": "Cek selisih antar suku: jika 2, 4, 8, 16, maka berikutnya selalu ×2 (+32, +64).",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q32"
+  },
+  {
+    "id": 391,
+    "no": 391,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Analogi Verbal (Negara : Ibu Kota)",
+    "soal": "IRAN : TEHRAN = REPUBLIK CEKO : ....",
+    "opsi": {
+      "A": "Praha",
+      "B": "Roma",
+      "C": "Brussel",
+      "D": "Madrid",
+      "E": "Athena"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Hubungan kata adalah Negara : Ibu Kota. Ibu kota Iran adalah Tehran, maka ibu kota Republik Ceko adalah Praha.",
+    "analisis_opsi": {
+      "A": "Tepat! Praha adalah ibu kota Republik Ceko.",
+      "B": "Roma adalah ibu kota Italia.",
+      "C": "Brussel adalah ibu kota Belgia.",
+      "D": "Madrid adalah ibu kota Spanyol.",
+      "E": "Athena adalah ibu kota Yunani."
+    },
+    "tips": "Arsip Pra-2026: Analogi verbal telah digantikan Penalaran Induktif pada KepmenPAN-RB 674/2026.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q33"
+  },
+  {
+    "id": 392,
+    "no": 392,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Figural - Ketidaksamaan Gambar",
+    "soal": "Gambar yang tidak sesuai pola adalah ….",
+    "opsi": {
+      "A": "assets/bkn/bkn2026_Q35_opt_A.jpg",
+      "B": "assets/bkn/bkn2026_Q35_opt_B.jpg",
+      "C": "assets/bkn/bkn2026_Q35_opt_C.jpg",
+      "D": "assets/bkn/bkn2026_Q35_opt_D.jpg",
+      "E": "assets/bkn/bkn2026_Q35_opt_E.jpg"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 1,
+    "pembahasan": "Telusuri garis dari kaki persegi hitam (■) menuju titik sudut lalu belok ke kaki lingkaran ganda (◎) berujung panah: opsi A, B, C, dan E semuanya berbelok ke kanan (searah jarum jam / identik secara rotasi 2D). Opsi D berbelok ke kiri (berlawanan jarum jam — hasil pencerminan).",
+    "analisis_opsi": {
+      "A": "Putaran dari ■ → sudut → ◎ searah jarum jam (CW).",
+      "B": "Putaran dari ■ → sudut → ◎ searah jarum jam (CW).",
+      "C": "Putaran dari ■ → sudut → ◎ searah jarum jam (CW).",
+      "D": "Tepat! Putaran dari ■ → sudut → ◎ berlawanan jarum jam (CCW / dicerminkan).",
+      "E": "Putaran dari ■ → sudut → ◎ searah jarum jam (CW)."
+    },
+    "tips": "Arsip Pra-2026: teknik cepat gambar rotasi vs cermin — ikuti jalur simbol tetap dari titik A ke sudut ke simbol B (belok kanan vs kiri).",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q35"
+  },
+  {
+    "id": 393,
+    "no": 393,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Analogi Verbal (Nama Asli : Gelar : Daerah)",
+    "soal": ".... : Kapitan Pattimura : Maluku = Muhammad Syahab : .... : ....",
+    "opsi": {
+      "A": "Thomas Matulessy - Pangeran Diponegoro - Yogyakarta",
+      "B": "Johannes Leimena - Pangeran Diponegoro - Jawa Timur",
+      "C": "Christina Tiahahu - Tuanku Imam Bonjol - Sumatera Utara",
+      "D": "Thomas Matulessy - Tuanku Imam Bonjol - Sumatera Barat",
+      "E": "Johannes Leimena - Pangeran Diponegoro - Yogyakarta"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Pola analogi: Nama asli : Gelar pahlawan : Daerah asal. Kapitan Pattimura bernama asli Thomas Matulessy dari Maluku; Muhammad Syahab adalah nama asli Tuanku Imam Bonjol dari Sumatera Barat.",
+    "analisis_opsi": {
+      "A": "Pangeran Diponegoro bernama asli Bendara Raden Mas Ontowiryo.",
+      "B": "Johannes Leimena bukan nama asli Pattimura.",
+      "C": "Christina Tiahahu tokoh berbeda, dan Imam Bonjol dari Sumbar bukan Sumut.",
+      "D": "Tepat! Thomas Matulessy (Maluku) dan Tuanku Imam Bonjol (Sumatera Barat).",
+      "E": "Pasangan nama asli dan tokoh tidak sesuai."
+    },
+    "tips": "Arsip Pra-2026: pastikan kesesuaian ketiga ruas analogi secara berurutan.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q37"
+  },
+  {
+    "id": 394,
+    "no": 394,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Perbandingan Kuantitatif",
+    "soal": "Jika X = 2019^2 - 2018^2 dan Y = 2019 + 2018 maka...",
+    "opsi": {
+      "A": "X > Y",
+      "B": "X < Y",
+      "C": "X = Y",
+      "D": "(X+Y)^2 = X^2 + Y^2",
+      "E": "Hubungan X dan Y tidak dapat ditentukan"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Gunakan identitas selisih kuadrat a² - b² = (a - b)(a + b). Maka X = 2019² - 2018² = (2019 - 2018)(2019 + 2018) = 1 × (2019 + 2018) = Y. Jadi X = Y.",
+    "analisis_opsi": {
+      "A": "Salah, X dan Y bernilai sama.",
+      "B": "Salah, X dan Y bernilai sama.",
+      "C": "Tepat! X = 4.037 dan Y = 4.037, sehingga X = Y.",
+      "D": "Hanya berlaku jika 2XY = 0, padahal X, Y positif.",
+      "E": "Nilainya dapat ditentukan pasti."
+    },
+    "tips": "Selalu pakai rumus a² - b² = (a-b)(a+b) agar selesai dalam 2 detik!",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q39"
+  },
+  {
+    "id": 395,
+    "no": 395,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Soal Cerita (Himpunan/Venn)",
+    "soal": "Dalam suatu kelompok, terdapat 10 orang yang suka kopi dan 8 orang suka teh. Jika 3 orang suka keduanya, berapa orang yang hanya suka kopi?",
+    "opsi": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "8"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Yang hanya suka kopi = (total suka kopi) - (suka keduanya) = 10 - 3 = 7 orang.",
+    "analisis_opsi": {
+      "A": "4 bukan hasil 10 - 3.",
+      "B": "5 merupakan yang hanya suka teh (8 - 3).",
+      "C": "6 bukan hasil 10 - 3.",
+      "D": "Tepat! 10 - 3 = 7 orang hanya suka kopi.",
+      "E": "8 adalah total suka teh."
+    },
+    "tips": "Hati-hati membedakan 'suka kopi' (total lingkaran) dengan 'hanya suka kopi' (dikurangi irisan).",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q40"
+  },
+  {
+    "id": 396,
+    "no": 396,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Soal Cerita (Perbandingan Berbalik Nilai)",
+    "soal": "Sebuah pekerjaan dapat diselesaikan oleh 12 orang dalam 15 hari. Setelah bekerja 5 hari, 3 orang mengundurkan diri. Berapa hari tambahan yang diperlukan untuk menyelesaikan pekerjaan?",
+    "opsi": {
+      "A": "12",
+      "B": "13⅓",
+      "C": "15",
+      "D": "16⅔",
+      "E": "20"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Total beban kerja = 12 orang × 15 hari = 180 orang-hari. Setelah 5 hari bekerja, tersisa 12 × (15 - 5) = 120 orang-hari. Pekerja tersisa = 12 - 3 = 9 orang. Hari yang dibutuhkan untuk menyelesaikan sisa pekerjaan = 120 / 9 = 40/3 = 13⅓ hari.",
+    "analisis_opsi": {
+      "A": "Terlalu kecil, 9 × 12 = 108 < 120.",
+      "B": "Tepat! 120 / 9 = 13⅓ hari.",
+      "C": "9 × 15 = 135 > 120.",
+      "D": "Tidak sesuai beban sisa 120 orang-hari.",
+      "E": "9 × 20 = 180 (beban penuh awal, lupa dikurangi 5 hari kerja)."
+    },
+    "tips": "Rumus cepat: Sisa Hari Baru = (Pekerja Awal × Sisa Hari Awal) / Pekerja Baru = (12 × 10) / 9 = 13⅓.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q41"
+  },
+  {
+    "id": 397,
+    "no": 397,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Sinonim",
+    "soal": "Sinonim dari kata \"GIGIH\" adalah...",
+    "opsi": {
+      "A": "Malas",
+      "B": "Tekun",
+      "C": "Cepat",
+      "D": "Lambat",
+      "E": "Acuh"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Sinonim kata 'gigih' dalam KBBI adalah tekun, ulet, tetap berpegang pada pendirian.",
+    "analisis_opsi": {
+      "A": "Antonim/berlawanan.",
+      "B": "Tepat! Gigih = tekun/ulet.",
+      "C": "Tidak berkaitan.",
+      "D": "Tidak berkaitan.",
+      "E": "Tidak berkaitan."
+    },
+    "tips": "Arsip Pra-2026: Sinonim/Antonim telah dihapus dari kisi-kisi TIU 674/2026.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q42"
+  },
+  {
+    "id": 398,
+    "no": 398,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Aljabar Dasar",
+    "soal": "Jika 2x + 3 = 11, maka nilai x adalah...",
+    "opsi": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "2x + 3 = 11 → 2x = 8 → x = 4.",
+    "analisis_opsi": {
+      "A": "2(3)+3 = 9 ≠ 11.",
+      "B": "Tepat! 2(4)+3 = 11.",
+      "C": "2(5)+3 = 13 ≠ 11.",
+      "D": "2(6)+3 = 15 ≠ 11.",
+      "E": "2(7)+3 = 17 ≠ 11."
+    },
+    "tips": "Substitusi cepat nilai opsi ke persamaan bila ragu.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q44"
+  },
+  {
+    "id": 399,
+    "no": 399,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Berhitung (Aritmetika Digit)",
+    "soal": "Jika 6M5 x 7 = 4.445, maka nilai M pada perkalian tersebut adalah ….",
+    "opsi": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Bagi 4.445 dengan 7: 4.445 ÷ 7 = 635. Mencocokkan dengan bentuk 6M5, diperoleh M = 3.",
+    "analisis_opsi": {
+      "A": "Tepat! 635 × 7 = 4.445.",
+      "B": "645 × 7 = 4.515.",
+      "C": "655 × 7 = 4.585.",
+      "D": "665 × 7 = 4.655.",
+      "E": "675 × 7 = 4.725."
+    },
+    "tips": "Langsung bagi hasil akhir dengan pengali (4.445 / 7 = 635).",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q45"
+  },
+  {
+    "id": 400,
+    "no": 400,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Soal Cerita (Aritmetika Sosial)",
+    "soal": "Andri membeli kaos seharga Rp20.000 dan jika dijual akan mendapatkan keuntungan 20%. Harga jual yang ditetapkan oleh Andri kepada pembeli adalah ?",
+    "opsi": {
+      "A": "21.000",
+      "B": "22.000",
+      "C": "23.000",
+      "D": "24.000",
+      "E": "25.000"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Untung 20% × Rp20.000 = Rp4.000. Harga jual = Rp20.000 + Rp4.000 = Rp24.000.",
+    "analisis_opsi": {
+      "A": "Hanya untung 5%.",
+      "B": "Hanya untung 10%.",
+      "C": "Hanya untung 15%.",
+      "D": "Tepat! 120% × 20.000 = Rp24.000.",
+      "E": "Untung 25%."
+    },
+    "tips": "Kalikan harga beli langsung dengan (100% + %untung) = 1,2 × 20.000.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q47"
+  },
+  {
+    "id": 401,
+    "no": 401,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Soal Cerita (Persamaan Linear)",
+    "soal": "Sebuah bilangan terdiri dari dua digit. Jumlah kedua digitnya 12. Jika digit puluhan dan satuan ditukar, nilai bilangan berkurang 36. Bilangan tersebut adalah ...",
+    "opsi": {
+      "A": "57",
+      "B": "66",
+      "C": "75",
+      "D": "84",
+      "E": "93"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Misal bilangan 10a + b. Diketahui a + b = 12 dan (10a + b) - (10b + a) = 36 → 9(a - b) = 36 → a - b = 4. Menjumlahkan kedua persamaan: 2a = 16 → a = 8, b = 4. Bilangannya 84.",
+    "analisis_opsi": {
+      "A": "57 ditukar menjadi 75 (bertambah, bukan berkurang).",
+      "B": "66 ditukar tetap 66 (selisih 0).",
+      "C": "75 - 57 = 18 ≠ 36.",
+      "D": "Tepat! 8+4=12 dan 84-48=36.",
+      "E": "93 - 39 = 54 ≠ 36."
+    },
+    "tips": "Selisih bilangan 2 digit dengan kebalikannya selalu 9 × (puluhan - satuan)!",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q48"
+  },
+  {
+    "id": 402,
+    "no": 402,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Berhitung (Faktorisasi Aljabar)",
+    "soal": "Jika c + d = 16 dan ac+ad+bc+bd = 96. Maka nilai dari a+b+c+d = ?",
+    "opsi": {
+      "A": "6",
+      "B": "12",
+      "C": "18",
+      "D": "22",
+      "E": "24"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Faktorkan: ac + ad + bc + bd = a(c + d) + b(c + d) = (a + b)(c + d) = 96. Karena c + d = 16, maka a + b = 96 / 16 = 6. Oleh karena itu, a + b + c + d = 6 + 16 = 22.",
+    "analisis_opsi": {
+      "A": "6 adalah nilai (a + b) saja, belum ditambah (c + d).",
+      "B": "Salah hitung.",
+      "C": "Salah hitung.",
+      "D": "Tepat! 6 + 16 = 22.",
+      "E": "Salah hitung."
+    },
+    "tips": "Waspadai jebakan angka antara: 6 baru (a+b), soal menanyakan (a+b+c+d)!",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q49"
+  },
+  {
+    "id": 403,
+    "no": 403,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Antonim",
+    "soal": "Antonim kata Optimis adalah ...",
+    "opsi": {
+      "A": "Pesimis",
+      "B": "Apatis",
+      "C": "Fanatik",
+      "D": "Negatif",
+      "E": "Harmonis"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Antonim (lawan kata) dari 'optimis' (berpandangan penuh harapan) adalah 'pesimis' (mudah putus asa / berpandangan muram).",
+    "analisis_opsi": {
+      "A": "Tepat! Lawan kata optimis adalah pesimis.",
+      "B": "Apatis = masa bodoh.",
+      "C": "Fanatik = terlalu bersemangat/kuat terhadap keyakinan.",
+      "D": "Negatif lebih umum, lawan katanya positif.",
+      "E": "Harmonis tidak berkaitan."
+    },
+    "tips": "Arsip Pra-2026: Antonim telah dihapus dari kisi-kisi TIU 674/2026.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q51"
+  },
+  {
+    "id": 404,
+    "no": 404,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Silogisme (Modus Ponens)",
+    "soal": "Premis 1 : Jika aku pulang maka kakak akan mencuci baju. Premis 2 : Aku pulang.",
+    "opsi": {
+      "A": "Kakak bisa jadi mencuci baju",
+      "B": "Kakak mungkin akan mencuci baju",
+      "C": "Kakak tidak mencuci baju",
+      "D": "Tidak dapat ditarik kesimpulan",
+      "E": "Kakak mencuci baju"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Struktur Modus Ponens: Premis 1: P → Q ('Jika aku pulang maka kakak akan mencuci baju'). Premis 2: P ('Aku pulang'). Kesimpulan valid yang pasti benar: Q ('Kakak mencuci baju').",
+    "analisis_opsi": {
+      "A": "Melemahkan kesimpulan pasti menjadi probabilistik.",
+      "B": "Tidak pasti, padahal Modus Ponens menghasilkan kepastian.",
+      "C": "Menyanggah Q (kontradiksi).",
+      "D": "Dapat ditarik kesimpulan valid.",
+      "E": "Tepat! Modus Ponens menghasilkan Q secara pasti."
+    },
+    "tips": "Rumus Modus Ponens: (P → Q) dan P maka pasti Q.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q52"
+  },
+  {
+    "id": 405,
+    "no": 405,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Figural - Serial Gambar (Pola 3×3 Simbol)",
+    "soal": "Tentukan pola gambar berikutnya!",
+    "opsi": {
+      "A": "assets/bkn/bkn2026_Q53_opt_A.jpg",
+      "B": "assets/bkn/bkn2026_Q53_opt_B.jpg",
+      "C": "assets/bkn/bkn2026_Q53_opt_C.jpg",
+      "D": "assets/bkn/bkn2026_Q53_opt_D.jpg",
+      "E": "assets/bkn/bkn2026_Q53_opt_E.jpg"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 1,
+    "pembahasan": "Amati perubahan warna abu-abu tiap kotak dari kiri ke kanan: Baris hati (♡) bertambah arsir dari kiri (0 → 1 → 2 → 3 abu-abu). Baris belah ketupat (◇) tetap 0 abu-abu (semua putih). Baris tambah (+) berkurang arsir dari kanan (3 → 2 → 1 → 0 abu-abu). Maka kotak ke-4 memiliki 3 hati abu-abu, 0 belah ketupat abu-abu, dan 0 tanda tambah abu-abu (opsi A).",
+    "analisis_opsi": {
+      "A": "Tepat! ♡=3 abu-abu, ◇=0, +=0.",
+      "B": "Belah ketupat kiri ikut diarsir dan hati tengah putih.",
+      "C": "Belah ketupat tengah ikut diarsir.",
+      "D": "Belah ketupat kanan ikut diarsir.",
+      "E": "Pola arsir tidak konsisten."
+    },
+    "tips": "Pecah pola grid per baris: hitung jumlah arsir baris 1, baris 2, baris 3 secara terpisah.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q53",
+    "image_data": "<img src='assets/bkn/bkn2026_Q53_stem_0.jpg' class='question-image-main' alt='Gambar Soal BKN 53'>"
+  },
+  {
+    "id": 406,
+    "no": 406,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Berhitung (Identitas Aljabar)",
+    "soal": "Perhatikan soal berikut!",
+    "opsi": {
+      "A": "21",
+      "B": "23",
+      "C": "25",
+      "D": "27",
+      "E": "28"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 1,
+    "pembahasan": "Dari soal gambar: x + 1/x = 5. Kuadratkan kedua ruas: (x + 1/x)² = x² + 2(x)(1/x) + 1/x² = 25 → x² + 2 + 1/x² = 25 → x² + 1/x² = 23.",
+    "analisis_opsi": {
+      "A": "21 salah kurang (25 - 4).",
+      "B": "Tepat! 5² - 2 = 23.",
+      "C": "25 lupa dikurangi 2.",
+      "D": "27 adalah 5² + 2 (berlaku jika x - 1/x = 5).",
+      "E": "Tidak sesuai."
+    },
+    "tips": "Rumus kilat: jika x + 1/x = k maka x² + 1/x² = k² - 2.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q54",
+    "image_data": "<img src='assets/bkn/bkn2026_Q54_stem_0.jpg' class='question-image-main' alt='Gambar Soal BKN 54'>"
+  },
+  {
+    "id": 407,
+    "no": 407,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Silogisme (Logika Deduktif)",
+    "soal": "Jika Yuni dan Yani bertemu. mereka akan makan sarapan bersama. Hari ini Yuni sakit sehingga tidak bisa menemui Yani.",
+    "opsi": {
+      "A": "Yani juga sakit",
+      "B": "Yuni dan Yani tidak makan bersama",
+      "C": "Yani sarapan seorang diri",
+      "D": "Yani tidak sakit dan sarapan seorang diri",
+      "E": "Tidak dapat ditarik kesimpulan"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Bentuk logika: P → Q ('Jika Yuni dan Yani bertemu, mereka makan sarapan bersama'). Fakta: ¬P ('Yuni sakit sehingga tidak bertemu Yani'). Dalam logika deduktif formal (tanpa asumsi luar), mengingkari anteseden (¬P) tidak memungkinkan penarikan kesimpulan pasti mengenai Q (denying the antecedent fallacy).",
+    "analisis_opsi": {
+      "A": "Tidak ada premis bahwa Yani tertular sakit.",
+      "B": "Jebakan umum: secara logika formal ¬P tidak menjamin ¬Q (bisa saja makan bersama lewat video/alasan lain, atau tidak dibahas).",
+      "C": "Tidak ada informasi pasti apakah Yani sarapan sendiri.",
+      "D": "Tidak ada informasi mengenai kesehatan Yani.",
+      "E": "Tepat secara logika deduktif formal! (Catatan: beberapa bank soal lama kadang keliru memilih B.)"
+    },
+    "tips": "Waspadai jebakan 'Ingkar Anteseden': dari (P → Q) dan ¬P secara formal TIDAK dapat ditarik kesimpulan pasti.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q55"
+  },
+  {
+    "id": 408,
+    "no": 408,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Sinonim",
+    "soal": "Redum : .....",
+    "opsi": {
+      "A": "Karsa",
+      "B": "Relikui",
+      "C": "Mega",
+      "D": "Temaram",
+      "E": "Sadrah"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Catatan arsip BKN: kata 'redum' (typo ejaan dari 'redup') bersinonim dengan temaram / agak gelap / kurang terang.",
+    "analisis_opsi": {
+      "A": "Karsa = kehendak/niat.",
+      "B": "Relikui = benda peninggalan suci.",
+      "C": "Mega = awan.",
+      "D": "Tepat! Temaram bermakna agak gelap / redup.",
+      "E": "Sadrah = pasrah."
+    },
+    "tips": "Arsip Pra-2026: Sinonim tidak lagi muncul pada TIU KepmenPAN-RB 674/2026.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q56"
+  },
+  {
+    "id": 409,
+    "no": 409,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Figural - Serial Gambar (Segienam)",
+    "soal": "Tentukan gambar berikutnya!",
+    "opsi": {
+      "A": "assets/bkn/bkn2026_Q57_opt_A.jpg",
+      "B": "assets/bkn/bkn2026_Q57_opt_B.jpg",
+      "C": "assets/bkn/bkn2026_Q57_opt_C.jpg",
+      "D": "assets/bkn/bkn2026_Q57_opt_D.jpg",
+      "E": "assets/bkn/bkn2026_Q57_opt_E.jpg"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 1,
+    "pembahasan": "Pada segienam (vertex searah jarum jam: TL, TR, R, BR, BL, L), tiap langkah mempertahankan seluruh garis sebelumnya lalu menambahkan tepat 1 garis lurus baru: F1→F2 menambah vertikal kanan (TR–BR), F2→F3 menambah diagonal (R–BL), F3→F4 menambah vertikal kiri (TL–BL). Maka F5 mempertahankan seluruh 5 garis F4 (termasuk garis sudut pendek kanan-bawah) dan menambah diagonal (BR–L), yakni opsi A.",
+    "analisis_opsi": {
+      "A": "Tepat! Mempertahankan semua 5 garis F4 + menambah 1 garis diagonal BR–L.",
+      "B": "Menghilangkan garis vertikal kiri TL–BL.",
+      "C": "Menghilangkan garis pendek kanan-bawah dan vertikal kiri.",
+      "D": "Membentuk heksagram tanpa garis vertikal kiri.",
+      "E": "Menghilangkan garis pendek kanan-bawah milik F4."
+    },
+    "tips": "Cek sifat kumulatif pada soal seri garis: opsi benar harus memuat SEMUA garis frame sebelumnya + 1 garis baru.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q57",
+    "image_data": "<img src='assets/bkn/bkn2026_Q57_stem_0.jpg' class='question-image-main' alt='Gambar Soal BKN 57'>"
+  },
+  {
+    "id": 410,
+    "no": 410,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Deret Angka (Catatan Anomali Opsi BKN)",
+    "soal": "....., ....., 122, 134, 268, 280",
+    "opsi": {
+      "A": "77 dan 88",
+      "B": "68 dan 82",
+      "C": "68 dan 53",
+      "D": "99 dan 77",
+      "E": "53 dan 69"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Perhatikan 4 suku terakhir: 122 (+12) → 134 (×2) → 268 (+12) → 280. Menarik pola mundur seharusnya: 122 ÷ 2 = 61 dan 61 - 12 = 49 (pasangan 49 dan 61). Namun pada bank soal simulasi resmi BKN, pasangan '49 dan 61' TIDAK tercantum di pilihan A–E (kemungkinan salah ketik opsi oleh pembuat soal simulasi; opsi terdekat secara rentang adalah 53 dan 69).",
+    "analisis_opsi": {
+      "A": "77, 88 tidak sesuai pola (+12, ×2).",
+      "B": "68, 82 tidak sesuai pola (+12, ×2).",
+      "C": "68, 53 menurun tidak konsisten.",
+      "D": "99, 77 menurun tidak konsisten.",
+      "E": "Opsi terdekat pada bank soal simulasi BKN (catatan: hasil matematis tepat pola +12, ×2 seharusnya 49 dan 61)."
+    },
+    "tips": "Selalu verifikasi pola mundur: jika 4 angka belakang sangat rapi (+12, ×2, +12) tapi opsi tidak cocok, kemungkinan terdapat salah ketik di naskah latihan.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q58"
+  },
+  {
+    "id": 411,
+    "no": 411,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Figural - Serial Gambar (Penambahan Garis)",
+    "soal": "Pilihlah gambar yang tepat!",
+    "opsi": {
+      "A": "assets/bkn/bkn2026_Q59_opt_A.jpg",
+      "B": "assets/bkn/bkn2026_Q59_opt_B.jpg",
+      "C": "assets/bkn/bkn2026_Q59_opt_C.jpg",
+      "D": "assets/bkn/bkn2026_Q59_opt_D.jpg",
+      "E": "assets/bkn/bkn2026_Q59_opt_E.jpg"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 1,
+    "pembahasan": "Setiap langkah mempertahankan lingkaran kecil di sudut kiri atas sambil menambah 1 garis melalui pusat kotak: F1 (0 garis) → F2 (1 garis vertikal) → F3 (2 garis: vertikal + horizontal) → F4 (3 garis: vertikal + horizontal + diagonal).",
+    "analisis_opsi": {
+      "A": "Menggandakan lingkaran dan menghapus garis.",
+      "B": "Menambah garis vertikal sejajar, bukan memotong pusat.",
+      "C": "Mengubah posisi lingkaran & menghapus garis tegak/datar.",
+      "D": "Tepat! Lingkaran tetap di kiri atas + 3 garis berpotongan di pusat.",
+      "E": "Menghapus lingkaran."
+    },
+    "tips": "Cek dua aspek terpisah: elemen tetap (lingkaran kiri atas) dan elemen bertambah (+1 garis di pusat per langkah).",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q59",
+    "image_data": "<img src='assets/bkn/bkn2026_Q59_stem_0.jpg' class='question-image-main' alt='Gambar Soal BKN 59'>"
+  },
+  {
+    "id": 412,
+    "no": 412,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Analitis (Perbandingan)",
+    "soal": "Harga daging rib eye di swalayan lebih mahal daripada harga ikan tuna. Harga ikan tuna lebih mahal daripada harga sawi dan harga daging wagyu A5 paling mahal. Dapat disimpulkan bahwa...",
+    "opsi": {
+      "A": "Sawi lebih mahal daripada daging rib eye",
+      "B": "Daging rib eye lebih mahal dari daging wagyu A5",
+      "C": "Daging wagyu A5 lebih mahal dari daging rib eye",
+      "D": "Ikan tuna lebih mahal dari daging wagyu A5",
+      "E": "Sawi lebih mahal dari daging wagyu A5"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Urutan harga dari paling mahal ke paling murah: Wagyu A5 > Rib Eye > Ikan Tuna > Sawi. Maka pernyataan yang pasti benar adalah daging wagyu A5 lebih mahal daripada daging rib eye.",
+    "analisis_opsi": {
+      "A": "Salah, sawi paling murah.",
+      "B": "Salah, wagyu A5 paling mahal.",
+      "C": "Tepat! Wagyu A5 > Rib Eye.",
+      "D": "Salah, wagyu A5 > tuna.",
+      "E": "Salah, wagyu A5 > sawi."
+    },
+    "tips": "Tuliskan urutan menggunakan tanda '>' satu baris lalu cocokkan tiap opsi.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q60"
+  },
+  {
+    "id": 413,
+    "no": 413,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Verbal - Sinonim",
+    "soal": "Kata yang memiliki makna sama dengan 'Bijak' adalah...",
+    "opsi": {
+      "A": "Bodoh",
+      "B": "Arif",
+      "C": "Rakut",
+      "D": "Bijaksana",
+      "E": "Bohong"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Kata 'bijak' secara langsung bersinonim erat dengan 'bijaksana' (juga beririsan dengan 'arif' dalam KBBI, sehingga soal ini tergolong ambigu di bank latihan lama).",
+    "analisis_opsi": {
+      "A": "Antonim.",
+      "B": "Arif juga bersinonim dalam KBBI, menjadi pengecoh kuat pada bank soal lama.",
+      "C": "Tidak berkaitan.",
+      "D": "Tepat! Bentuk turunan langsung yang paling identik maknanya adalah 'bijaksana'.",
+      "E": "Tidak berkaitan."
+    },
+    "tips": "Arsip Pra-2026: Sinonim tidak lagi diujikan pada TIU KepmenPAN-RB 674/2026.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q64"
+  },
+  {
+    "id": 414,
+    "no": 414,
+    "kategori": "TIU",
+    "subkategori": "Kemampuan Numerik - Soal Cerita (Permutasi Siklis)",
+    "soal": "Meja makan terdiri atas 6 kursi yang disusun secara melingkar. Berapa banyak cara untuk mengatur duduk orang-orang di meja makan tersebut?",
+    "opsi": {
+      "A": "120",
+      "B": "240",
+      "C": "360",
+      "D": "540",
+      "E": "720"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "has_image": 0,
+    "pembahasan": "Banyak cara menyusun n objek berbeda secara melingkar (permutasi siklis) adalah (n - 1)!. Untuk n = 6 kursi melingkar: (6 - 1)! = 5! = 5 × 4 × 3 × 2 × 1 = 120 cara.",
+    "analisis_opsi": {
+      "A": "Tepat! (6-1)! = 5! = 120.",
+      "B": "240 salah hitung.",
+      "C": "360 salah hitung.",
+      "D": "540 salah hitung.",
+      "E": "720 adalah 6! (permutasi garis lurus, bukan melingkar)."
+    },
+    "tips": "Ingat beda garis lurus (n!) vs meja melingkar/siklis ((n-1)!).",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q65"
+  },
+  {
+    "id": 415,
+    "no": 415,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme & Integritas (Bela Negara)",
+    "soal": "Menurut saya sikap yang harus ditunjukkan oleh seorang prajurit adalah ...",
+    "opsi": {
+      "A": "Mengikuti perintah atasan secara loyal",
+      "B": "Berintegritas dan memberikan nilai lebih",
+      "C": "Bersikap jujur dan profesional",
+      "D": "Menciptakan hubungan baik dengan rekan kerja",
+      "E": "Menyelesaikan tugas tepat waktu"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "has_image": 0,
+    "pembahasan": "Aspek profesionalisme + integritas bernilai maksimal saat seseorang tidak hanya jujur/loyal tetapi juga memberi nilai lebih yang terukur.",
+    "analisis_opsi": {
+      "A": "Skor 4: loyalitas penting, namun kurang menonjolkan inisiatif nilai lebih.",
+      "B": "Skor 5: berintegritas sekaligus memberikan nilai lebih.",
+      "C": "Skor 3: positif namun lebih umum.",
+      "D": "Skor 2: baik tetapi kurang spesifik menjawab tugas utama.",
+      "E": "Skor 1: standar minimum."
+    },
+    "tips": "Pilih opsi yang memadukan integritas dan kontribusi nilai lebih.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q66"
+  },
+  {
+    "id": 416,
+    "no": 416,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme (Komitmen Pengembangan Diri)",
+    "soal": "Anda baru saja menikah. kemudian Anda mendapat beasiswa dan di bulan yang sama harus berangkat ke luar negeri. Maka cara Anda menanggapi keputusan ini dengan cara ...",
+    "opsi": {
+      "A": "Mengajak pasangan dengan biaya pribadi",
+      "B": "Melobi penyedia beasiswa untuk mengundur keberangkatan",
+      "C": "Berangkat ke luar negeri dan memberi pengertian pada pasangan",
+      "D": "Mengundurkan diri",
+      "E": "Melobi beasiswa agar memindah kuliah ke dalam negeri"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "has_image": 0,
+    "pembahasan": "Mengambil peluang beasiswa sambil berkomunikasi baik dan memberi pengertian kepada pasangan menunjukkan komitmen profesional dan kematangan emosi.",
+    "analisis_opsi": {
+      "A": "Skor 4: solusi baik jika keuangan mencukupi.",
+      "B": "Skor 3: mengundur jadwal berisiko kehilangan kesempatan.",
+      "C": "Skor 5: tetap berangkat memenuhi komitmen dengan komunikasi harmonis.",
+      "D": "Skor 1: melepas kesempatan besar tanpa solusi.",
+      "E": "Skor 2: kurang realistis pada skema beasiswa luar negeri."
+    },
+    "tips": "Cari opsi yang menjaga profesionalisme/komitmen sekaligus komunikasi terbuka dengan keluarga.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q69"
+  },
+  {
+    "id": 417,
+    "no": 417,
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja & Integritas (Bantuan Akademik)",
+    "soal": "Teman lama Anda ingin Anda membantunya mengurus penelitihan untuk tugas akhirnya. Maka yang Anda dapat lakukan untuk teman Anda adalah ...",
+    "opsi": {
+      "A": "Menyarankan agar meminta bantuan teman yang lain",
+      "B": "Mencoba melancarkan urusannya",
+      "C": "Membantunya menyebarkan angket",
+      "D": "Membantu memanipulasi angket bila tidak mendapatkan izin dari tempat yang ia teliti",
+      "E": "Mengisi angket tanpa sepengetahuan teman karena tidak ingin mengurus izin penelitian"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "has_image": 0,
+    "pembahasan": "Membantu menyebarkan angket adalah dukungan nyata, legal, dan tetap menjaga integritas penelitian ilmiah tanpa manipulasi.",
+    "analisis_opsi": {
+      "A": "Skor 3: pasif mengalihkan.",
+      "B": "Skor 4: suportif namun frasa 'melancarkan' kurang spesifik.",
+      "C": "Skor 5: bantuan konkret, etis, dan profesional.",
+      "D": "Skor 1: manipulasi data melanggar integritas.",
+      "E": "Skor 2: mengisi tanpa izin merusak keabsahan data."
+    },
+    "tips": "Selalu tolak manipulasi data meski untuk membantu teman dekat.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q70"
+  },
+  {
+    "id": 418,
+    "no": 418,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme (Tanggung Jawab Jabatan)",
+    "soal": "Sebagai junior manager di kantor Anda. Anda diberikan tugas yang menurut Anda terlalu ringan. maka Anda akan ...",
+    "opsi": {
+      "A": "Menolaknya karena malu",
+      "B": "Mengerjakannya dengan baik",
+      "C": "Mengerjakannya asal - asalan",
+      "D": "Melapor pada atasan agar diberi pekerjaan yang lebih pantas",
+      "E": "Keluar dari pekerjaan"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 4,
+      "E": 1
+    },
+    "has_image": 0,
+    "pembahasan": "Tugas ringan tetap wajib diselesaikan dengan kualitas terbaik sebagai wujud profesionalisme dan tanggung jawab.",
+    "analisis_opsi": {
+      "A": "Skor 2: menolak tugas merusak profesionalisme.",
+      "B": "Skor 5: mengerjakan dengan baik apa pun skalanya.",
+      "C": "Skor 3: bekerja asal-asalan tidak profesional.",
+      "D": "Skor 4: proaktif baik tetapi terkesan belum menyelesaikan amanah awal.",
+      "E": "Skor 1: keputusan ekstrem."
+    },
+    "tips": "Selesaikan dulu setiap amanah tugas dengan standar terbaik.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q74"
+  },
+  {
+    "id": 419,
+    "no": 419,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme & Adaptasi (Kebijakan Organisasi)",
+    "soal": "Karena suatu hal. tunjangan bulanan Anda sebagai pegawai dialihkan ke fasilitas internet dan lainnya. Dengan kebijakan baru ini Anda akan ...",
+    "opsi": {
+      "A": "Marah - marah",
+      "B": "Menurunkan performa kinerja",
+      "C": "Berusaha mencari pendapatan lain tanpa mengganggu pekerjaan dan tugas utama",
+      "D": "Menerima keputusan tersebut dan membuat perencanaan keuangan",
+      "E": "Mengajukan mutasi"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    },
+    "has_image": 0,
+    "pembahasan": "Menerima kebijakan organisasi secara dewasa serta menyesuaikan perencanaan keuangan pribadi menunjukkan adaptasi dan ketahanan diri.",
+    "analisis_opsi": {
+      "A": "Skor 1: emosional dan tidak solutif.",
+      "B": "Skor 2: menurunkan kinerja merugikan diri dan organisasi.",
+      "C": "Skor 4: cukup positif namun kurang menekankan penerimaan kebijakan.",
+      "D": "Skor 5: adaptif dan bijak mengelola keuangan.",
+      "E": "Skor 3: menghindari masalah."
+    },
+    "tips": "Saat menghadapi kebijakan baru kantor, utamakan sikap menerima konstruktif + penyesuaian diri.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q77"
+  },
+  {
+    "id": 420,
+    "no": 420,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme & Integritas (Teladan di Lingkungan Kerja)",
+    "soal": "Atasan anda merupakan orang yang suka tidak masuk kantor. Maka Anda ...",
+    "opsi": {
+      "A": "Tidak akan mencontohnya",
+      "B": "Tidak suka dengan sikapnya",
+      "C": "Memberikan nasihat kepadanya",
+      "D": "Mengingatkan dia agar bisa lebih rajin",
+      "E": "Mengajak semua staf menirunya"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    },
+    "has_image": 0,
+    "pembahasan": "Menjaga disiplin pribadi dengan tidak mencontoh perilaku buruk atasan adalah bentuk integritas dan profesionalisme paling tepat.",
+    "analisis_opsi": {
+      "A": "Skor 5: tetap menjaga integritas dan disiplin diri.",
+      "B": "Skor 3: hanya menyimpan ketidaksukaan tanpa tindakan konstruktif.",
+      "C": "Skor 4: niat baik, tetapi perlu etika hierarki komunikasi.",
+      "D": "Skor 2: cara langsung bisa kurang etis.",
+      "E": "Skor 1: ikut menyebarkan pelanggaran disiplin."
+    },
+    "tips": "Fokus menjaga integritas diri sendiri dibanding bereaksi emosional pada atasan.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q80"
+  },
+  {
+    "id": 421,
+    "no": 421,
+    "kategori": "TKP",
+    "subkategori": "Adaptasi terhadap Perkembangan TIK",
+    "soal": "Dalam menghadapi perubahan teknologi saya akan...",
+    "opsi": {
+      "A": "Mengabaikannya",
+      "B": "Belajar mengikuti",
+      "C": "Menolak belajar",
+      "D": "Menyuruh orang lain mengerjakan",
+      "E": "Meminta orang lain"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 2,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 4
+    },
+    "has_image": 0,
+    "pembahasan": "Menghadapi perkembangan teknologi, sikap terbaik ASN adalah terbuka dan aktif belajar mengikutinya secara bijak.",
+    "analisis_opsi": {
+      "A": "Skor 2: pasif mengabaikan.",
+      "B": "Skor 5: aktif belajar mengikuti perkembangan TIK.",
+      "C": "Skor 1: menolak perubahan.",
+      "D": "Skor 3: melemparkan tanggung jawab.",
+      "E": "Skor 4: lebih halus tetapi masih bergantung pada orang lain."
+    },
+    "tips": "Pada aspek TIK TKP, selalu pilih opsi aktif belajar dan memanfaatkan teknologi.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q82"
+  },
+  {
+    "id": 422,
+    "no": 422,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme & Kemandirian (Pengambilan Keputusan)",
+    "soal": "Agar orang tua anda setuju membelikan Anda laptop baru, maka Anda akan ...",
+    "opsi": {
+      "A": "Menjelaskan kondisi anda sekarang sehingga mereka tergerak untuk membelikan anda laptop",
+      "B": "Merengek - rengek seharian",
+      "C": "Meminta kakak anda untuk menyampaikan maksud anda itu kepada orang tua",
+      "D": "Menyerahkan uang tabungan anda agar bisa membeli laptop dan meminta orang tua untuk melengkapi kekurangannya",
+      "E": "Meminjam laptop kakak anda saja"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 3
+    },
+    "has_image": 0,
+    "pembahasan": "Menunjukkan kontribusi tabungan sendiri lalu mengajak dukungan menunjukkan kemandirian, usaha, dan komunikasi dewasa.",
+    "analisis_opsi": {
+      "A": "Skor 4: komunikatif, namun belum menunjukkan kontribusi usaha sendiri.",
+      "B": "Skor 1: tidak dewasa.",
+      "C": "Skor 2: tidak menyampaikan langsung.",
+      "D": "Skor 5: menunjukkan tanggung jawab dan inisiatif finansial pribadi.",
+      "E": "Skor 3: solusi jangka pendek."
+    },
+    "tips": "Pilih opsi yang menunjukkan usaha/kontribusi pribadi lebih dulu sebelum meminta bantuan.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q86"
+  },
+  {
+    "id": 423,
+    "no": 423,
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja & Sosial Budaya (Resolusi Konflik Tim)",
+    "soal": "Ketika ada dua pendapat berbeda dalam tim. saya akan...",
+    "opsi": {
+      "A": "Memaksakan pendapat sendiri",
+      "B": "Mencari jalan tengah",
+      "C": "Mengundurkan diri dari tim",
+      "D": "Memihak salah satu",
+      "E": "Acuh tak acuh"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 2,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 4
+    },
+    "has_image": 0,
+    "pembahasan": "Ketika terjadi perbedaan pendapat dalam tim, mencari jalan tengah (musyawarah/mufakat) menjaga kolaborasi dan keharmonisan.",
+    "analisis_opsi": {
+      "A": "Skor 2: egois dan memicu konflik.",
+      "B": "Skor 5: solutif menjaga persatuan tim.",
+      "C": "Skor 1: lari dari masalah.",
+      "D": "Skor 3: berpotensi membelah tim.",
+      "E": "Skor 4: netral tetapi pasif (catatan: skor riil bergantung bobot BKN)."
+    },
+    "tips": "Konflik tim = utamakan musyawarah mencari jalan tengah/win-win solution.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q89"
+  },
+  {
+    "id": 424,
+    "no": 424,
+    "kategori": "TKP",
+    "subkategori": "Integritas & Anti-KKN (Penolakan Gratifikasi)",
+    "soal": "Tim saya diberi iming - iming imbalan yang cukup besar dari suatu kantor yang kami audit. sikap saya sebagai anggota tim adalah ...",
+    "opsi": {
+      "A": "Menerima asal ketua tim mengijinkan",
+      "B": "Menolak apabila yang lain juga menolak",
+      "C": "Memberi masukan ke ketua tim agar menolak imbalan tersebut",
+      "D": "Mendatangi pimpinan kentor dan menjelaskan bahwa hal tersebut tidak benar",
+      "E": "Menunggu petunjuk atasan"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "has_image": 0,
+    "pembahasan": "Sebagai anggota tim, langkah berintegritas dan sesuai struktur koordinasi adalah mengingatkan ketua tim untuk tegas menolak imbalan/gratifikasi.",
+    "analisis_opsi": {
+      "A": "Skor 1: menerima gratifikasi melanggar hukum.",
+      "B": "Skor 2: integritas tidak boleh bergantung pada sikap orang lain.",
+      "C": "Skor 5: tegas menolak sekaligus menjaga koordinasi tim.",
+      "D": "Skor 4: tegas benar, namun lebih tepat dikoordinasikan melalui ketua tim terlebih dahulu.",
+      "E": "Skor 3: ragu-ragu menunggu petunjuk."
+    },
+    "tips": "Kasus gratifikasi tim: tolak tegas dan aktif mengajak/mengingatkan tim menolak.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q92"
+  },
+  {
+    "id": 425,
+    "no": 425,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme (Resiliensi & Evaluasi Diri)",
+    "soal": "Ketika saya kalah dalam suatu kompetisi. hal yang saya lakukan adalah ...",
+    "opsi": {
+      "A": "Berputus asa",
+      "B": "Menyesal kenapa saya bisa gagal",
+      "C": "Melakukan introspeksi dan melangkah ke depan",
+      "D": "Melakukan penenangan diri kemudian bergerak kedepan",
+      "E": "Menceritakan masalah kita ke orang lain agar terasa lebih ringan"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "has_image": 0,
+    "pembahasan": "Melakukan introspeksi untuk menemukan penyebab kekurangan lalu melangkah maju mencerminkan semangat perbaikan berkelanjutan.",
+    "analisis_opsi": {
+      "A": "Skor 1: menyerah.",
+      "B": "Skor 2: larut dalam penyesalan.",
+      "C": "Skor 5: reflektif (introspeksi) dan bangkit maju.",
+      "D": "Skor 4: baik namun tanpa evaluasi akar masalah.",
+      "E": "Skor 3: sebatas berbagi cerita."
+    },
+    "tips": "Saat menghadapi kegagalan: introspeksi/evaluasi → perbaiki → melangkah maju.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q93"
+  },
+  {
+    "id": 426,
+    "no": 426,
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja & Profesionalisme (Sportivitas)",
+    "soal": "Anda mengetahui ada kompetisi untuk nominasi pegawai berprestasi di kantor Anda. maka sikap Anda akan ...",
+    "opsi": {
+      "A": "Mempersiapkan diri untuk memenangkan kompetisi itu",
+      "B": "Mengajak rekan - rekan anda untuk turut serta dalam kompetisi itu",
+      "C": "Berusaha menjaga agar informasi tersebut jangan sampai diketahui oleh rekan - rekan anda",
+      "D": "Ikut serta dalam kompetisi itu jika saya tidak sibuk",
+      "E": "Menghubungi pimpinan anda bahwa sebaiknya anda saja yang dipilih"
+    },
+    "kunci": "B",
+    "bobot": {
+      "A": 4,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 2
+    },
+    "has_image": 0,
+    "pembahasan": "Mengajak rekan-rekan turut berpartisipasi mendorong budaya kompetitif sehat, keterbukaan informasi, dan kolaborasi organisasi.",
+    "analisis_opsi": {
+      "A": "Skor 4: kompetitif positif namun kurang menonjolkan semangat berbagi.",
+      "B": "Skor 5: suportif, jujur, dan membangun kompetisi sehat.",
+      "C": "Skor 1: tidak sportif menyembunyikan informasi.",
+      "D": "Skor 3: kurang antusias.",
+      "E": "Skor 2: tidak sportif melobi pimpinan."
+    },
+    "tips": "Kompetisi internal kantor = dukung keterbukaan dan kompetisi sehat bersama rekan.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q94"
+  },
+  {
+    "id": 427,
+    "no": 427,
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja (Kolaborasi Pemecahan Masalah)",
+    "soal": "Ketika banyak kendala terjadi dalam menyelesaikan tugas oleh tim kerja. maka biasanya saya akan ...",
+    "opsi": {
+      "A": "Menunggu perintah dari ketua tim",
+      "B": "Menunggu ada yang berinisiatif untuk menyelesaikannya",
+      "C": "Menyelesaikannya sendiri",
+      "D": "Mengajak semua rekan setim untuk duduk bersama membahas masalah itu",
+      "E": "Merasa pesimis jika target tim kerja anda akan berhasil dicapai dengan baik"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "has_image": 0,
+    "pembahasan": "Mengajak seluruh anggota tim duduk bersama membahas kendala menggabungkan kepemimpinan inisiatif dan kolaborasi.",
+    "analisis_opsi": {
+      "A": "Skor 2: terlalu pasif menunggu.",
+      "B": "Skor 3: pasif.",
+      "C": "Skor 4: berinisiatif tetapi mengabaikan sinergi tim.",
+      "D": "Skor 5: kolaboratif dan solutif melibatkan semua pihak.",
+      "E": "Skor 1: pesimis."
+    },
+    "tips": "Kendala tugas TIM diselesaikan bersama TIM lewat koordinasi aktif, bukan dipendam sendiri.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q96"
+  },
+  {
+    "id": 428,
+    "no": 428,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme & Integritas (Disiplin Kerja)",
+    "soal": "Bagaimana sikap Anda di kantor?",
+    "opsi": {
+      "A": "Bekerja dengan santai sambil sesekali membuka sosial media",
+      "B": "Bekerja dengan giat ketika diawasi",
+      "C": "Bekerja sambil sesekali mengakses situs online shop",
+      "D": "Berpura - pura bekerja dengan tekun",
+      "E": "Bekerja dengan giat baik diawasi maupun tidak"
+    },
+    "kunci": "E",
+    "bobot": {
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "D": 4,
+      "E": 5
+    },
+    "has_image": 0,
+    "pembahasan": "Konsistensi bekerja giat baik saat diawasi maupun tidak mencerminkan integritas dan etos kerja tinggi.",
+    "analisis_opsi": {
+      "A": "Skor 2: kurang fokus bekerja.",
+      "B": "Skor 3: tidak konsisten.",
+      "C": "Skor 1: menyalahgunakan waktu kerja.",
+      "D": "Skor 4: semu/tidak tulus.",
+      "E": "Skor 5: etos kerja tulus dan konsisten tanpa bergantung pengawasan."
+    },
+    "tips": "Integritas di kantor = konsisten produktif saat diawasi maupun tidak diawasi.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q97"
+  },
+  {
+    "id": 429,
+    "no": 429,
+    "kategori": "TKP",
+    "subkategori": "Pelayanan Publik (Perbaikan Berkelanjutan)",
+    "soal": "Dalam sebuah survey konsumen. rating tertinggi untuk pelayanan terbaik jatuh kepada Anda. Maka Anda menyikapi pujian tersebut dengan cara ...",
+    "opsi": {
+      "A": "Mentraktir teman - teman anda yang lain",
+      "B": "Menerima penghargaan tersebut dengan penuh suka cita",
+      "C": "Senantiasa bersyukur pada Tuhan",
+      "D": "Bersyukur pada Tuhan dan berusaha bekerja lebih baik lagi",
+      "E": "Sangat terharu karena tidak menyangka akan terpilih"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "has_image": 0,
+    "pembahasan": "Bersyukur atas penghargaan sekaligus berkomitmen meningkatkan kualitas pelayanan lebih baik mencerminkan sikap rendah hati dan continuous improvement.",
+    "analisis_opsi": {
+      "A": "Skor 2: sebatas perayaan.",
+      "B": "Skor 3: positif tetapi berhenti di rasa senang.",
+      "C": "Skor 4: bersyukur baik, tetapi belum menyebut peningkatan kinerja.",
+      "D": "Skor 5: bersyukur dan terus memperbaiki mutu layanan.",
+      "E": "Skor 1: kurang berorientasi peningkatan layanan."
+    },
+    "tips": "Pelayanan publik terbaik selalu menambahkan unsur 'berusaha lebih baik lagi / perbaikan berkelanjutan'.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q98"
+  },
+  {
+    "id": 430,
+    "no": 430,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme (Loyalitas vs Batas Tugas)",
+    "soal": "Sebagai asisten pribadi. Anda mendapat tugas untuk menjaga anak atasan Anda. karena beliau yang sedang bertugas di luar kota. sedangkan Anda tidak terlalu menyukai keadaan yang berisik. maka Anda akan ...",
+    "opsi": {
+      "A": "Menolak permintaan atasan",
+      "B": "Pura - pura ada janji",
+      "C": "Pasrah",
+      "D": "Menuruti perintah atasan dengan berat hati",
+      "E": "Menitipkannya pada pembantu"
+    },
+    "kunci": "D",
+    "bobot": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    },
+    "has_image": 0,
+    "pembahasan": "Catatan arsip BKN: pada skenario lama ini, menuruti perintah atasan lebih diutamakan daripada berbohong/menolak kasar (meski secara prinsip ASN modern tugas pribadi di luar tupoksi perlu dikomunikasikan profesional).",
+    "analisis_opsi": {
+      "A": "Skor 3: penolakan langsung kurang mencerminkan keluwesan pada soal lama.",
+      "B": "Skor 1: berbohong tidak berintegritas.",
+      "C": "Skor 2: pasif.",
+      "D": "Skor 5: menjalankan amanah pada konteks soal arsip BKN (meski catatan 'dengan berat hati').",
+      "E": "Skor 4: melimpahkan ke pihak ketiga."
+    },
+    "tips": "Hindari alasan bohong ('pura-pura ada janji') pada semua soal TKP.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q100"
+  },
+  {
+    "id": 431,
+    "no": 431,
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja (Peran Aktif dalam Tim)",
+    "soal": "Ketika bekerja sama dalam tim saya lebih suka...",
+    "opsi": {
+      "A": "Menunggu arahan",
+      "B": "Diam saja",
+      "C": "Berperan aktif",
+      "D": "bekerja sebagian saja",
+      "E": "Tidur siang"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "has_image": 0,
+    "pembahasan": "Berperan aktif adalah kunci keberhasilan kerja sama tim.",
+    "analisis_opsi": {
+      "A": "Skor 4: kooperatif tetapi pasif menunggu arahan.",
+      "B": "Skor 2: tidak berkontribusi.",
+      "C": "Skor 5: proaktif berkontribusi dalam tim.",
+      "D": "Skor 3: kontribusi setengah hati.",
+      "E": "Skor 1: mengabaikan tugas."
+    },
+    "tips": "Dalam kerja tim selalu pilih peran aktif dan kolaboratif.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q106"
+  },
+  {
+    "id": 432,
+    "no": 432,
+    "kategori": "TKP",
+    "subkategori": "Pelayanan Publik (Kenyamanan & Keselamatan Pengunjung)",
+    "soal": "Hujan yang turun membuat lantai kantor menjadi licin dan kotor. Maka agar pelanggan merasa nyaman yang perlu Anda lakukan adalah ...",
+    "opsi": {
+      "A": "Menjaga kebersihan lantai agar tetep kering",
+      "B": "Membuat jalur darurat agar pelanggan tetap nyaman",
+      "C": "Menyediakan tempat penitipan alas kaki",
+      "D": "Memasang kardus di sepanjang jalan agar lantai tetap kering",
+      "E": "Melarang setiap karyawan atau pengunjung masuk kantor dalam keadaan basah"
+    },
+    "kunci": "A",
+    "bobot": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "has_image": 0,
+    "pembahasan": "Menjaga kebersihan lantai agar tetap kering adalah solusi langsung terhadap akar masalah (lantai licin) demi kenyamanan dan keselamatan pelanggan.",
+    "analisis_opsi": {
+      "A": "Skor 5: langsung mengatasi akar masalah secara rapi dan aman.",
+      "B": "Skor 4: membantu namun tidak mengeringkan lantai.",
+      "C": "Skor 3: mencegah kotor tapi lantai basah tetap berisiko.",
+      "D": "Skor 2: kurang rapi dan berisiko tersandung.",
+      "E": "Skor 1: melarang pengunjung menghambat pelayanan publik."
+    },
+    "tips": "Pilih tindakan pelayanan publik yang langsung menyelesaikan masalah tanpa menghalangi akses warga.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q109"
+  },
+  {
+    "id": 433,
+    "no": 433,
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme (Komitmen Sampai Akhir)",
+    "soal": "Jika Anda mengetahui Anda akan mendapatkan PHK. maka Anda akan ...",
+    "opsi": {
+      "A": "Malas - malasan",
+      "B": "Bekerja seperti biasa",
+      "C": "Bekerja dengan lebih giat agar meninggalkan kesan yang baik",
+      "D": "Bekerja dengan giat agar dilirik atasan",
+      "E": "Bekerja semampunya"
+    },
+    "kunci": "C",
+    "bobot": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 2
+    },
+    "has_image": 0,
+    "pembahasan": "Tetap bekerja lebih giat demi meninggalkan kesan profesional yang baik menunjukkan tanggung jawab dan kematangan sikap hingga akhir masa tugas.",
+    "analisis_opsi": {
+      "A": "Skor 1: tidak profesional.",
+      "B": "Skor 3: standar saja.",
+      "C": "Skor 5: komitmen tulus meninggalkan reputasi profesional.",
+      "D": "Skor 4: motif kurang tulus.",
+      "E": "Skor 2: performa menurun."
+    },
+    "tips": "Profesionalisme sejati terlihat dari konsistensi kinerja meski di situasi kurang menyenangkan.",
+    "sumber_nama": "Simulasi Resmi CAT BKN v2.0 (28 Des 2026 - cat.bkn.go.id)",
+    "sumber_url": "https://cat.bkn.go.id/simulasi",
+    "sumber_halaman": "Sesi SKD 110 Soal (28 Des 2026)",
+    "sumber_no_soal": "BKN2026-Q110"
   }
 ];

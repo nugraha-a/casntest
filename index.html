@@ -30,8 +30,8 @@
   <meta name="tdm-reservation" content="1">
   <meta name="pinterest" content="nopin">
   <title>CAT Assessment System - SKD &amp; SKB Pranata Komputer Kementan 2026</title>
-  <meta name="description" content="Sistem Simulasi CAT Terpadu SKD (240 soal) & SKB Pranata Komputer Ahli Pertama Kementerian Pertanian / BPLIP Kelas I Bandung (130 soal) sesuai KepmenPAN-RB No. 674/2026, Permentan No. 01/2026 & Surat Kepala BKN No. 9002/2026.">
-  <link rel="stylesheet" href="css/style.css?v=20261228a">
+  <meta name="description" content="Sistem Simulasi CAT Terpadu SKD (303 soal) & SKB Pranata Komputer Ahli Pertama Kementerian Pertanian / BPLIP Kelas I Bandung (130 soal) sesuai KepmenPAN-RB No. 674/2026, Permentan No. 01/2026, Surat Kepala BKN No. 9002/2026 & Simulasi Resmi CAT BKN v2.0 (28 Des 2026).">
+  <link rel="stylesheet" href="css/style.css?v=20261228b">
   <style>
     /* Critical Auth Gate CSS (mencegah konten bocor / cache lama) */
     body.auth-locked { overflow: hidden !important; }
@@ -199,7 +199,7 @@
         </div>
         <h1 class="landing-hero-title">Portal Simulasi &amp; Latihan Mandiri CAT SKD + SKB</h1>
         <p class="landing-hero-desc">
-          Platform terpadu persiapan <strong>SKD (240 soal)</strong> &amp; <strong>SKB Pranata Komputer Ahli Pertama + Praktik/Wawancara Kementan (130 soal)</strong> dengan total <strong>370 butir soal</strong>, simulasi terintegrasi bobot 40% SKD + 60% SKB, pembahasan tuntas opsi A–E, dan pencatatan riwayat SQLite.
+          Platform terpadu persiapan <strong>SKD (303 soal)</strong> &amp; <strong>SKB Pranata Komputer Ahli Pertama + Praktik/Wawancara Kementan (130 soal)</strong> dengan total <strong>433 butir soal</strong>, simulasi terintegrasi bobot 40% SKD + 60% SKB, pembahasan tuntas opsi A–E, dan pencatatan riwayat SQLite.
         </p>
 
         <!-- Target Formasi Terdaftar (SSCASN Submitted) -->
@@ -258,14 +258,15 @@
             <div class="portal-config-row">
               <label class="portal-config-label" for="study-package-select">Pilih Paket Soal Belajar:</label>
               <select class="portal-select" id="study-package-select">
-                <option value="all">Semua Bank Soal Aktif (370 Soal: SKD + SKB)</option>
+                <option value="all">Semua Bank Soal Aktif (433 Soal: SKD + SKB)</option>
                 <option value="skb_praktik_wawancara">SKB Praktik Coding/SQL &amp; Wawancara Kementan (30 Soal)</option>
                 <option value="skb_prakom">SKB CAT BKN Pranata Komputer &amp; BPLIP (100 Soal)</option>
                 <option value="skb_lengkap">SKB Lengkap: CAT BKN + Praktik/Wawancara (130 Soal)</option>
                 <option value="skd_skb_210">Gabungan Lengkap SKD 674/2026 + SKB (210 Soal)</option>
-                <option value="standar_2026_pool">SKD Pool Resmi 674/2026 (236 Soal)</option>
+                <option value="standar_2026_pool">SKD Pool Resmi 674/2026 (291 Soal)</option>
                 <option value="fokus_2026">SKD Fokus Kisi-Kisi Baru 2026 — ID 1–130 (130 Soal)</option>
-                <option value="bkn_v2">SKD Arsip Resmi CAT BKN v2.0 (110 Soal)</option>
+                <option value="bkn_v2_2026">SKD Simulasi Resmi CAT BKN v2.0 — 28 Des 2026 (110 Soal)</option>
+                <option value="bkn_v2">SKD Arsip Resmi CAT BKN v2.0 Lama (110 Soal)</option>
               </select>
             </div>
           </div>
@@ -308,13 +309,14 @@
               <select class="portal-select" id="sim-package-select">
                 <option value="standar_2026">SKD Standar 674/2026 (110 Soal: 30 TWK, 35 TIU, 45 TKP)</option>
                 <option value="standar_2026_random">SKD Standar 674/2026 Acak (110 Soal dari Pool 236)</option>
-                <option value="bkn_v2">SKD Arsip Resmi CAT BKN v2.0 (110 Soal Asli)</option>
+                <option value="bkn_v2_2026">SKD Simulasi Resmi CAT BKN v2.0 — 28 Des 2026 (110 Soal)</option>
+                <option value="bkn_v2">SKD Arsip Resmi CAT BKN v2.0 Lama (110 Soal Asli)</option>
                 <option value="skb_prakom">SKB Pranata Komputer Ahli Pertama (100 Soal CAT BKN)</option>
                 <option value="skb_prakom_random">SKB Pranata Komputer Acak (100 Soal CAT BKN)</option>
                 <option value="skb_praktik_wawancara">SKB Praktik Coding/SQL &amp; Wawancara Kementan (30 Soal)</option>
                 <option value="skb_lengkap">SKB Lengkap: CAT BKN + Praktik/Wawancara (130 Soal)</option>
                 <option value="skd_skb_210">Simulasi Lengkap SKD + SKB (210 Soal: 110 SKD + 100 SKB)</option>
-                <option value="all">Marathon Bank Soal Lengkap (370 Soal Aktif)</option>
+                <option value="all">Marathon Bank Soal Lengkap (433 Soal Aktif)</option>
               </select>
             </div>
             <div class="portal-config-split">
@@ -336,7 +338,7 @@
                   <option value="7200">120 Menit (SKB Netra)</option>
                   <option value="7800">130 Menit (SKD Netra)</option>
                   <option value="11400">190 Menit (SKD+SKB 210)</option>
-                  <option value="18000">300 Menit (Marathon 370)</option>
+                  <option value="18000">300 Menit (Marathon 433)</option>
                 </select>
               </div>
             </div>
@@ -391,7 +393,7 @@
           </div>
           <h2 class="portal-card-title">Kelola Bank Soal</h2>
           <p class="portal-card-desc">
-            Manajemen 370 butir soal SKD + SKB di SQLite: tambah soal baru, edit teks & opsi, atur kunci & bobot nilai, toggle aktif/nonaktif soal, atau verifikasi sumber resmi dan video YouTube.
+            Manajemen 433 butir soal SKD + SKB di SQLite: tambah soal baru, edit teks & opsi, atur kunci & bobot nilai, toggle aktif/nonaktif soal, atau verifikasi sumber resmi dan video YouTube.
           </p>
           <ul class="portal-card-features">
             <li>
@@ -621,6 +623,7 @@
               <li><strong>Transparansi Live Score:</strong> Nilai SKD/SKB tampil real-time di layar sesaat setelah ujian selesai. Gunakan <code>cat.bkn.go.id/simulasi</code> untuk adaptasi antarmuka resmi.</li>
               <li><strong>Afirmasi KDKMP / KNMP (+10% SKB):</strong> Sesuai KepmenPAN-RB 674/2026, eks peserta seleksi SDM KDKMP/KNMP dengan <strong>TPK &ge; 120</strong> mendapat tambahan 10% dari nilai maks. SKB (+50 untuk 100 soal, total tetap dibatasi maks. 500).</li>
               <li><strong>Pembanding Rasio IT Kementan (19 Des 2026):</strong> Prakom Terampil <code>81/14 (1:5,8)</code>, Penata Kelola STI <code>619/32 (1:19,3)</code>, Pengolah Data &amp; Info <code>4.118/215 (1:19,2)</code>.</li>
+              <li><strong>Audit Simulasi Resmi BKN v2.0 (28 Des 2026):</strong> Pool 110 soal <code>cat.bkn.go.id</code> masih memakai format pra-674/2026 (0 Penalaran Induktif, 0 Penalaran Matriks, masih ada Analogi/Ketidaksamaan) namun seluruh 110 soalnya sudah tersedia di paket <strong><code>bkn_v2_2026</code></strong>. Skor uji simulasi: <strong>502/550</strong> (TWK 135, TIU 155, TKP 212); tombol <em>Reset Hasil Ujian</em> tersedia.</li>
             </ul>
           </div>
         </div>
@@ -711,14 +714,15 @@
           </button>
 
           <select class="subnav-package-select study-mode-only" id="study-subnav-package" aria-label="Pilih Paket Soal Mode Belajar" title="Ganti paket soal belajar">
-            <option value="all">Paket: Semua (370)</option>
+            <option value="all">Paket: Semua (433)</option>
             <option value="skb_praktik_wawancara">Paket: Praktik/Wawancara (30)</option>
             <option value="skb_prakom">Paket: SKB CAT BKN (100)</option>
             <option value="skb_lengkap">Paket: SKB Lengkap (130)</option>
             <option value="skd_skb_210">Paket: SKD+SKB (210)</option>
-            <option value="standar_2026_pool">Paket: SKD 674/2026 (236)</option>
+            <option value="standar_2026_pool">Paket: SKD 674/2026 (291)</option>
             <option value="fokus_2026">Paket: SKD Baru (130)</option>
-            <option value="bkn_v2">Paket: SKD BKN v2.0 (110)</option>
+            <option value="bkn_v2_2026">Paket: BKN v2.0 Des 2026 (110)</option>
+            <option value="bkn_v2">Paket: SKD BKN Lama (110)</option>
           </select>
 
           <button type="button" class="btn-subnav-guide study-mode-only" id="btn-exam-open-kisi" title="Buka Panduan Kisi-Kisi SKD &amp; SKB Prakom">
@@ -742,19 +746,19 @@
       <div class="category-filter-wrap">
         <button type="button" class="filter-badge-btn active" data-category-filter="all">
           <span>Semua</span>
-          <span class="badge-count" id="count-filter-all">370</span>
+          <span class="badge-count" id="count-filter-all">433</span>
         </button>
         <button type="button" class="filter-badge-btn" data-category-filter="TWK">
           <span>TWK</span>
-          <span class="badge-count" id="count-filter-twk">71</span>
+          <span class="badge-count" id="count-filter-twk">89</span>
         </button>
         <button type="button" class="filter-badge-btn" data-category-filter="TIU">
           <span>TIU</span>
-          <span class="badge-count" id="count-filter-tiu">72</span>
+          <span class="badge-count" id="count-filter-tiu">98</span>
         </button>
         <button type="button" class="filter-badge-btn" data-category-filter="TKP">
           <span>TKP</span>
-          <span class="badge-count" id="count-filter-tkp">97</span>
+          <span class="badge-count" id="count-filter-tkp">116</span>
         </button>
         <button type="button" class="filter-badge-btn" data-category-filter="SKB">
           <span>SKB</span>
@@ -2107,6 +2111,6 @@
   </script>
 
   <!-- Application Engine (questions.js lazy-loaded only if SQLite fallback needed) -->
-  <script src="js/app.js?v=20261228a"></script>
+  <script src="js/app.js?v=20261228b"></script>
 </body>
 </html>
